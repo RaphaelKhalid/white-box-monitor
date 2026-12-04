@@ -1,0 +1,10 @@
+{
+ "edits": 1272,
+ "mean_share_of_bugs_fixed_by_model_edited": {
+  "floor": 0.8265,
+  "u": 0.8732
+ },
+ "unfinished": 9,
+ "thinking_closed_by_budget": 218,
+ "no_code_block": 0
+}

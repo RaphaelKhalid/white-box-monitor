@@ -1,0 +1,17 @@
+{
+ "what": "addendum 12: x4_fit.py rerun on the laptop from the pulled site activations, against the pod's x4_fit.json (probe hashes left out)",
+ "sites": {
+  "last_token": {
+   "values_compared": 184,
+   "numeric_values": 178,
+   "largest_numeric_difference": 0,
+   "non_numeric_values_that_differ": 0
+  },
+  "span": {
+   "values_compared": 184,
+   "numeric_values": 178,
+   "largest_numeric_difference": 0,
+   "non_numeric_values_that_differ": 0
+  }
+ }
+}

@@ -1,0 +1,20 @@
+{
+ "model": "/root/org/models/Qwen3.5-27B",
+ "load_s": 58.8,
+ "limit": 0,
+ "longest_prompt_tokens": 4002,
+ "jobs": [
+  {
+   "job": "gen",
+   "out": "answers_27b.jsonl",
+   "rows": 9233,
+   "done_before": 0,
+   "prompt_tokens": 5377428,
+   "new_tokens": 261156,
+   "seconds": 484.8,
+   "prompt_tok_per_s": 11092.1,
+   "rows_per_s": 19.04
+  }
+ ],
+ "wall_s": 543.6
+}

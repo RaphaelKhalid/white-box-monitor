@@ -1,0 +1,28 @@
+{
+ "rows": 5088,
+ "main_tokens": 6759557,
+ "axial_tokens": 2948110,
+ "hours": {
+  "pass1": 0.27,
+  "axial": 0.181,
+  "fit": 0.0,
+  "pass2": 0.255,
+  "model_loads": 0.009,
+  "total": 0.715
+ },
+ "price_per_hour": 5.29,
+ "usd": 3.78,
+ "cap_usd": 40.0,
+ "pull_bytes": {
+  "pass1_shards": 6670739424,
+  "pass2_shards": 78151680,
+  "token_probes": 188743680,
+  "total": 6937634784
+ },
+ "assumptions": "pass 2 at its measured rate on the check rows; fit time from the real fit code on synthetic features at the full shape; pod setup and the model download are already paid before the check and not included",
+ "full_hours_default": 1.07,
+ "axial": true,
+ "reply_loss_nats_per_token": 0.2898,
+ "peak_gb": 59.7,
+ "longest_row_tokens": 7027
+}

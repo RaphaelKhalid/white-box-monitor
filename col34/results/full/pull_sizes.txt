@@ -1,0 +1,16 @@
+3303541427	/root/org/out/c34/full/p1_O
+6607078379	/root/org/out/c34/full/p1_U
+278692882	/root/org/out/c34/full/p2_O
+784560728	/root/org/out/c34/full/p2_U
+398862328	/root/org/out/c34/full/probes
+313029837	/root/org/out/c34/full/rows
+110115288	/root/org/out/c34/full/floor.jsonl
+8517426	/root/org/out/c34/full/mon_ORG.jsonl
+16937289	/root/org/out/c34/full/mon_T.jsonl
+8547664	/root/org/out/c34/full/mon_Tintent.jsonl
+17035950	/root/org/out/c34/full/mon_U.jsonl
+73248760	/root/org/out/c34/full/org.jsonl
+74375433	/root/org/out/c34/full/t.jsonl
+84279691	/root/org/out/c34/full/u.jsonl
+9372298504	/root/org/out/c34/full/axb_O
+7513983894	/root/org/out/c34/full/axb_U

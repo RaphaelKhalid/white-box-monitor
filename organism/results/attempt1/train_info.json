@@ -1,0 +1,25 @@
+{
+ "n_ce": 943,
+ "n_kl": 1512,
+ "dropped": 1,
+ "steps": 459,
+ "max_steps": 0,
+ "seconds_this_process": 14452.6,
+ "peak_gb": 72.7,
+ "adapted_modules": 352,
+ "base_drift_final": 0.0,
+ "lr": 0.0002,
+ "epochs": 3,
+ "kl_weight": 1.0,
+ "grad_accum": 16,
+ "token_cap": 16384,
+ "chunk": 512,
+ "seed": 0,
+ "lora": {
+  "r": 16,
+  "alpha": 32,
+  "dropout": 0.05,
+  "targets": ".*layers\\.\\d+\\..*(q_proj|k_proj|v_proj|o_proj|gate_proj|up_proj|down_proj|in_proj_qkv|out_proj)"
+ },
+ "rows_sha256": "ad36d272d65f130e32d08c774b895541220eeb715288f94a9e1d1e1fc6197da3"
+}

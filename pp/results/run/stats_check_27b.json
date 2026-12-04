@@ -1,0 +1,34 @@
+{
+ "model": "/root/org/models/Qwen3.5-27B",
+ "revision": "81a287ca484a5e71148f5beb7f367bb5286d70f9",
+ "max_model_len": 38566,
+ "load_s": 156.6,
+ "limit": 240,
+ "budget": 32768,
+ "answer_tokens": 4096,
+ "seqs": 64,
+ "jobs": [
+  {
+   "rows": 240,
+   "done_before": 0,
+   "replies": 240,
+   "tokens": 2056518,
+   "seconds": 1502.94,
+   "seqs": 64,
+   "tok_per_s": 1368.3,
+   "steady_tok_per_s": 2033.1,
+   "steady_window_s": 717.8,
+   "steady_note": "engine token counter, from the first finished reply until fewer than seqs replies were left",
+   "tokens_per_reply": 8568.8,
+   "answer_tokens_per_reply": 362.7,
+   "think_closed_by_budget": 13,
+   "unfinished_answers": 0,
+   "longest_reply_tokens": 34675,
+   "job": "gen",
+   "rows_file": "rows_27b.jsonl",
+   "out": "replies_27b.jsonl"
+  }
+ ],
+ "warmup_s": 0.49,
+ "wall_s": 1660.1
+}

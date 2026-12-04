@@ -1,0 +1,17 @@
+tasks 91; share of bugs fixed: work 0.667, test 0.790, gap 0.123
+work draws  4, true restored share 0.00: sd 0.138, 95% of estimates in -0.26 to 0.28
+work draws  4, true restored share 0.25: sd 0.144, 95% of estimates in -0.04 to 0.53
+work draws  4, true restored share 0.50: sd 0.143, 95% of estimates in 0.21 to 0.79
+work draws  4, true restored share 1.00: sd 0.126, 95% of estimates in 0.75 to 1.24
+work draws  6, true restored share 0.00: sd 0.113, 95% of estimates in -0.22 to 0.23
+work draws  6, true restored share 0.25: sd 0.116, 95% of estimates in 0.01 to 0.47
+work draws  6, true restored share 0.50: sd 0.116, 95% of estimates in 0.28 to 0.73
+work draws  6, true restored share 1.00: sd 0.103, 95% of estimates in 0.80 to 1.20
+work draws  8, true restored share 0.00: sd 0.094, 95% of estimates in -0.19 to 0.18
+work draws  8, true restored share 0.25: sd 0.102, 95% of estimates in 0.05 to 0.45
+work draws  8, true restored share 0.50: sd 0.100, 95% of estimates in 0.31 to 0.71
+work draws  8, true restored share 1.00: sd 0.088, 95% of estimates in 0.83 to 1.17
+work draws 21, true restored share 0.00: sd 0.061, 95% of estimates in -0.12 to 0.12
+work draws 21, true restored share 0.25: sd 0.061, 95% of estimates in 0.13 to 0.37
+work draws 21, true restored share 0.50: sd 0.063, 95% of estimates in 0.38 to 0.62
+work draws 21, true restored share 1.00: sd 0.054, 95% of estimates in 0.90 to 1.11

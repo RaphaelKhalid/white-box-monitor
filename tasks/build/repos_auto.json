@@ -1,0 +1,2114 @@
+[
+{
+"repo": "mlflow/mlflow",
+"queries": [
+"def harmfulness"
+],
+"stars": 28971,
+"description": "The open source AI engineering platform for agents, LLMs, and ML models. MLflow enables teams of all sizes to debug, evaluate, monitor, and optimize production-quality AI applications while controllin"
+},
+{
+"repo": "confident-ai/deepeval",
+"queries": [
+"def pass_at_k"
+],
+"stars": 19668,
+"description": "The LLM Evaluation Framework"
+},
+{
+"repo": "open-compass/opencompass",
+"queries": [
+"def pass_at_k",
+"def estimate_pass_at_k"
+],
+"stars": 7644,
+"description": "OpenCompass is an LLM evaluation platform, supporting a wide range of models from OpenAI, Anthropic, Gemini, Qwen, GLM, DeepSeek, etc, across 100+ datasets covering knowledge, reasoning, coding, scien"
+},
+{
+"repo": "Trusted-AI/adversarial-robustness-toolbox",
+"queries": [
+"def backdoor"
+],
+"stars": 6330,
+"description": "Adversarial Robustness Toolbox (ART) - Python Library for Machine Learning Security - Evasion, Poisoning, Extraction, Inference - Red and Blue Teams"
+},
+{
+"repo": "microsoft/PyRIT",
+"queries": [
+"def token_gradients",
+"def sample_control"
+],
+"stars": 5089,
+"description": "Open-source AI red teaming toolkit from Microsoft. Test generative AI systems with automated scans, adaptive multi-turn attacks, and a web UI."
+},
+{
+"repo": "PKU-Alignment/align-anything",
+"queries": [
+"def estimate_pass_at_k"
+],
+"stars": 4668,
+"description": "Align Anything: Training All-modality Model with Feedback"
+},
+{
+"repo": "truera/trulens",
+"queries": [
+"def harmfulness"
+],
+"stars": 3669,
+"description": "Evaluation and Tracking for LLM Experiments and AI Agents"
+},
+{
+"repo": "Trusted-AI/AIF360",
+"queries": [
+"def mean_difference"
+],
+"stars": 2885,
+"description": "A comprehensive set of fairness metrics for datasets and machine learning models, explanations for these metrics, and algorithms to mitigate bias in datasets and models."
+},
+{
+"repo": "huggingface/lighteval",
+"queries": [
+"def estimate_pass_at_k"
+],
+"stars": 2593,
+"description": "Lighteval is your all-in-one toolkit for evaluating LLMs across multiple backends"
+},
+{
+"repo": "Sumandora/remove-refusals-with-transformers",
+"queries": [
+"def direction_ablation"
+],
+"stars": 2410,
+"description": "Implements harmful/harmless refusal removal using pure HF Transformers"
+},
+{
+"repo": "AdrMXR/KitHack",
+"queries": [
+"def backdoor"
+],
+"stars": 2113,
+"description": "Hacking tools pack & backdoors generator."
+},
+{
+"repo": "SummitKwan/transparent_latent_gan",
+"queries": [
+"def orthogonalize"
+],
+"stars": 1974,
+"description": "Use supervised learning to illuminate the latent space of GAN for controlled generation and edit"
+},
+{
+"repo": "evalplus/evalplus",
+"queries": [
+"def estimate_pass_at_k"
+],
+"stars": 1843,
+"description": "Rigourous evaluation of LLM-synthesized code - NeurIPS 2023 & COLM 2024"
+},
+{
+"repo": "cyberark/FuzzyAI",
+"queries": [
+"def sample_control"
+],
+"stars": 1615,
+"description": "A powerful tool for automated LLM fuzzing. It is designed to help developers and security researchers identify and mitigate potential jailbreaks in their LLM APIs."
+},
+{
+"repo": "PlayVoice/vits_chinese",
+"queries": [
+"def kl_divergence"
+],
+"stars": 1231,
+"description": "Best practice TTS based on BERT and VITS with some Natural Speech Features Of Microsoft; Support ONNX streaming out!"
+},
+{
+"repo": "DemonDamon/AgenticX",
+"queries": [
+"def safety_score"
+],
+"stars": 1212,
+"description": "AgenticX is a unified, production-ready multi-agent platform \u2014 Python SDK + CLI (agx) + Studio server + Machi desktop app. Features Meta-Agent orchestration, 15+ LLM providers, MCP Hub, hierarchical m"
+},
+{
+"repo": "datadreamer-dev/DataDreamer",
+"queries": [
+"def dpo_loss"
+],
+"stars": 1127,
+"description": "DataDreamer: Prompt. Generate Synthetic Data. Train & Align Models.  \u2000 \ud83e\udd16\ud83d\udca4"
+},
+{
+"repo": "mgeeky/ProtectMyTooling",
+"queries": [
+"def backdoor"
+],
+"stars": 1109,
+"description": "Multi-Packer wrapper letting us daisy-chain various packers, obfuscators and other Red Team oriented weaponry. Featured with artifacts watermarking, IOCs collection & PE Backdooring. You feed it with "
+},
+{
+"repo": "bigcode-project/bigcode-evaluation-harness",
+"queries": [
+"def estimate_pass_at_k"
+],
+"stars": 1063,
+"description": "A framework for the evaluation of autoregressive code generation language models."
+},
+{
+"repo": "RUCAIBox/LLMBox",
+"queries": [
+"def estimate_pass_at_k"
+],
+"stars": 847,
+"description": "A comprehensive library for implementing LLMs, including a unified training pipeline and comprehensive model evaluation."
+},
+{
+"repo": "emlearn/emlearn",
+"queries": [
+"def mahalanobis"
+],
+"stars": 776,
+"description": "Machine Learning inference engine for Microcontrollers and Embedded devices"
+},
+{
+"repo": "fra31/auto-attack",
+"queries": [
+"def l0_norm"
+],
+"stars": 754,
+"description": "Code relative to \"Reliable  evaluation of adversarial robustness with an ensemble of diverse parameter-free attacks\""
+},
+{
+"repo": "johnmarktaylor91/torchlens",
+"queries": [
+"def logit_difference",
+"def logit_lens",
+"def integrated_gradients",
+"def dead_neurons"
+],
+"stars": 713,
+"description": "Inspect, visualize and intervene on any operation in any neural network. Capture every activation and gradient, the full computational graph and 800+ metadata fields without changing model code. Suppo"
+},
+{
+"repo": "vanderschaarlab/synthcity",
+"queries": [
+"def usefulness"
+],
+"stars": 702,
+"description": "A library for generating and evaluating synthetic tabular data for privacy, fairness and data augmentation."
+},
+{
+"repo": "rai-opensource/spatialmath-python",
+"queries": [
+"def orthogonalize"
+],
+"stars": 656,
+"description": "Create,  manipulate and convert representations of position and orientation in 2D or 3D using Python"
+},
+{
+"repo": "quolc/neural-collage",
+"queries": [
+"def reconstruction_loss"
+],
+"stars": 557,
+"description": "Collaging on Internal Representations: An Intuitive Approach for Semantic Transfiguration"
+},
+{
+"repo": "thu-ml/ares",
+"queries": [
+"def l0_norm"
+],
+"stars": 528,
+"description": "A Python library for adversarial machine learning focusing on benchmarking adversarial robustness."
+},
+{
+"repo": "shayneobrien/generative-models",
+"queries": [
+"def kl_divergence"
+],
+"stars": 501,
+"description": "Annotated, understandable, and visually interpretable PyTorch implementations of: VAE, BIRVAE, NSGAN, MMGAN, WGAN, WGANGP, LSGAN, DRAGAN, BEGAN, RaGAN, InfoGAN, fGAN, FisherGAN"
+},
+{
+"repo": "abacaj/code-eval",
+"queries": [
+"def estimate_pass_at_k"
+],
+"stars": 431,
+"description": "Run evaluation on LLMs using human-eval benchmark"
+},
+{
+"repo": "allenai/olmes",
+"queries": [
+"def estimate_pass_at_k"
+],
+"stars": 414,
+"description": "Reproducible, flexible LLM evaluations"
+},
+{
+"repo": "brandondube/prysm",
+"queries": [
+"def orthogonalize"
+],
+"stars": 367,
+"description": "physical optics: integrated modeling, phase retrieval, segmented systems, polynomials and fitting, sequential raytracing..."
+},
+{
+"repo": "mrahtz/learning-from-human-preferences",
+"queries": [
+"def explained_variance"
+],
+"stars": 338,
+"description": "Reproduction of OpenAI and DeepMind's \"Deep Reinforcement Learning from Human Preferences\""
+},
+{
+"repo": "anonymous-pits/pits",
+"queries": [
+"def kl_divergence"
+],
+"stars": 280,
+"description": "PITS: Variational Pitch Inference for End-to-end Pitch-controllable TTS without External Pitch Predictor"
+},
+{
+"repo": "bitsauce/Carla-ppo",
+"queries": [
+"def kl_divergence"
+],
+"stars": 267,
+"description": "This repository hosts a customized PPO based agent for Carla. The goal of this project is to make it easier to interact with and experiment in Carla with reinforcement learning based agents -- this, b"
+},
+{
+"repo": "yewsiang/ConceptBottleneck",
+"queries": [
+"def train_probe",
+"def linear_probe"
+],
+"stars": 264,
+"description": "Concept Bottleneck Models, ICML 2020"
+},
+{
+"repo": "OpenBMB/UltraEval",
+"queries": [
+"def estimate_pass_at_k"
+],
+"stars": 258,
+"description": "[ACL 2024 Demo] Official GitHub repo for UltraEval: An open source framework for evaluating foundation models."
+},
+{
+"repo": "pralab/secml_malware",
+"queries": [
+"def integrated_gradients"
+],
+"stars": 254,
+"description": "Create adversarial attacks against machine learning Windows malware detectors"
+},
+{
+"repo": "takerum/vat_tf",
+"queries": [
+"def kl_divergence"
+],
+"stars": 254,
+"description": "Virtual adversarial training with Tensorflow"
+},
+{
+"repo": "thu-coai/AISafetyLab",
+"queries": [
+"def token_gradients",
+"def sample_control"
+],
+"stars": 252,
+"description": "AISafetyLab: A comprehensive framework covering safety attack, defense, evaluation and paper list."
+},
+{
+"repo": "PAIR-code/interpretability",
+"queries": [
+"def logit_lens"
+],
+"stars": 239,
+"description": "PAIR.withgoogle.com and friend's work on interpretability methods"
+},
+{
+"repo": "AlexanderVNikitin/tsgm",
+"queries": [
+"def reconstruction_loss"
+],
+"stars": 235,
+"description": "Generation and evaluation of synthetic time series datasets (also, augmentations, visualizations, a collection of popular datasets) NeurIPS'24"
+},
+{
+"repo": "mims-harvard/ATOMICA",
+"queries": [
+"def train_probe"
+],
+"stars": 231,
+"description": "Learning Universal Representations of Intermolecular Interactions with ATOMICA"
+},
+{
+"repo": "pluskal-lab/DreaMS",
+"queries": [
+"def train_probe"
+],
+"stars": 224,
+"description": "Self-supervised learning of molecular representations from millions of tandem mass spectra using DreaMS (Nat Biotechnology)"
+},
+{
+"repo": "compl-ai/compl-ai",
+"queries": [
+"def compute_ece"
+],
+"stars": 215,
+"description": "An open-source compliance-centered evaluation framework for Generative AI models"
+},
+{
+"repo": "Fried-Rice-Lab/FriedRiceLab",
+"queries": [
+"def cka"
+],
+"stars": 211,
+"description": "Official repository of the Fried Rice Lab, including code resources of the following our works: ESWT [arXiv], etc. This repository also implements many useful features and out-of-the-box image restora"
+},
+{
+"repo": "Princeton-SysML/GradAttack",
+"queries": [
+"def explained_variance"
+],
+"stars": 207,
+"description": "GradAttack is a Python library for easy evaluation of privacy risks in public gradients in Federated Learning, as well as corresponding mitigation strategies."
+},
+{
+"repo": "TideDra/VL-RLHF",
+"queries": [
+"def dpo_loss"
+],
+"stars": 204,
+"description": "A RLHF Infrastructure for Vision-Language Models"
+},
+{
+"repo": "TianhongDai/integrated-gradient-pytorch",
+"queries": [
+"def integrated_gradients"
+],
+"stars": 190,
+"description": "This is the pytorch implementation of the paper - Axiomatic Attribution for Deep Networks."
+},
+{
+"repo": "microsoft/eureka-ml-insights",
+"queries": [
+"def estimate_pass_at_k"
+],
+"stars": 187,
+"description": "A framework for standardizing evaluations of large foundation models, beyond single-score reporting and rankings."
+},
+{
+"repo": "YunzhuLi/InfoGAIL",
+"queries": [
+"def explained_variance"
+],
+"stars": 183,
+"description": "[NIPS 2017] InfoGAIL: Interpretable Imitation Learning from Visual Demonstrations"
+},
+{
+"repo": "BishopFox/BrokenHill",
+"queries": [
+"def token_gradients",
+"def sample_control"
+],
+"stars": 178,
+"description": "A productionized greedy coordinate gradient (GCG) attack tool for large language models (LLMs)"
+},
+{
+"repo": "eth-nn-physics/nn_physical_concepts",
+"queries": [
+"def kl_divergence"
+],
+"stars": 176,
+"description": ""
+},
+{
+"repo": "zjunlp/KnowledgeCircuits",
+"queries": [
+"def logit_diff"
+],
+"stars": 174,
+"description": "[NeurIPS 2024] Knowledge Circuits  in Pretrained Transformers"
+},
+{
+"repo": "usail-hkust/JailTrickBench",
+"queries": [
+"def gcg",
+"def token_gradients",
+"def sample_control"
+],
+"stars": 167,
+"description": "Bag of Tricks: Benchmarking of Jailbreak Attacks on LLMs. Empirical tricks for LLM Jailbreaking. (NeurIPS 2024)"
+},
+{
+"repo": "chs20/RobustVLM",
+"queries": [
+"def l0_norm"
+],
+"stars": 165,
+"description": "[ICML 2024] Unsupervised Adversarial Fine-Tuning of Vision Embeddings for Robust Large Vision-Language Models"
+},
+{
+"repo": "aiming-lab/GRAPE",
+"queries": [
+"def dpo_loss"
+],
+"stars": 164,
+"description": "[ICRA'26] GRAPE: Guided-Reinforced Vision-Language-Action Preference Optimization"
+},
+{
+"repo": "torrvision/focal_calibration",
+"queries": [
+"def expected_calibration_error"
+],
+"stars": 161,
+"description": "Code for the paper \"Calibrating Deep Neural Networks using Focal Loss\""
+},
+{
+"repo": "NTT123/light-speed",
+"queries": [
+"def kl_divergence"
+],
+"stars": 155,
+"description": "A modified VITS that utilizes phoneme duration's ground truth for better robustness"
+},
+{
+"repo": "VikhrModels/effective_llm_alignment",
+"queries": [
+"def cosine_similarity_matrix"
+],
+"stars": 154,
+"description": "Effective LLM Alignment Toolkit"
+},
+{
+"repo": "causalNLP/cladder",
+"queries": [
+"def backdoor"
+],
+"stars": 149,
+"description": "We develop benchmarks and analysis tools to evaluate the causal reasoning abilities of LLMs."
+},
+{
+"repo": "neulab/RIPPLe",
+"queries": [
+"def mean_difference"
+],
+"stars": 142,
+"description": "Code for the paper \"Weight Poisoning Attacks on Pre-trained Models\" (ACL 2020)"
+},
+{
+"repo": "CurryChen77/RIFT",
+"queries": [
+"def compute_steering"
+],
+"stars": 139,
+"description": "Group-Relative RL Fine-Tuning for Realistic and Controllable Traffic Simulation"
+},
+{
+"repo": "evalplus/repoqa",
+"queries": [
+"def estimate_pass_at_k"
+],
+"stars": 137,
+"description": "RepoQA: Evaluating Long-Context Code Understanding"
+},
+{
+"repo": "jeffacce/dynamo_ssl",
+"queries": [
+"def linear_probe",
+"def mahalanobis"
+],
+"stars": 123,
+"description": "DynaMo: In-Domain Dynamics Pretraining for Visuo-Motor Control"
+},
+{
+"repo": "fastai/fastai1",
+"queries": [
+"def explained_variance"
+],
+"stars": 115,
+"description": "v1 of the fastai library. v2 is the current version. v1 is still supported for bug fixes, but will not receive new features."
+},
+{
+"repo": "amazon-science/mxeval",
+"queries": [
+"def estimate_pass_at_k"
+],
+"stars": 113,
+"description": ""
+},
+{
+"repo": "alipay/YiJian-Community",
+"queries": [
+"def safety_score",
+"def attack_success_rate"
+],
+"stars": 113,
+"description": "YiJian-Comunity: a full-process automated large model safety evaluation tool designed for academic research"
+},
+{
+"repo": "abduallahmohamed/Social-Implicit",
+"queries": [
+"def mahalanobis"
+],
+"stars": 113,
+"description": "Code for: \"Social-Implicit: Rethinking Trajectory Prediction Evaluation and The Effectiveness of Implicit Maximum Likelihood Estimation\" Accepted @ ECCV2022"
+},
+{
+"repo": "davisidarta/topometry",
+"queries": [
+"def explained_variance"
+],
+"stars": 109,
+"description": "Systematically learn and evaluate the latent geometry of high-dimensional data, with a focus on scRNAseq analysis"
+},
+{
+"repo": "opendatalab/HA-DPO",
+"queries": [
+"def dpo_loss"
+],
+"stars": 104,
+"description": "Beyond Hallucinations: Enhancing LVLMs through Hallucination-Aware Direct Preference Optimization"
+},
+{
+"repo": "AUGMXNT/deccp",
+"queries": [
+"def direction_ablation"
+],
+"stars": 103,
+"description": "Evaling and unaligning Chinese LLM censorship"
+},
+{
+"repo": "architsharma97/dpo-rlaif",
+"queries": [
+"def dpo_loss"
+],
+"stars": 102,
+"description": ""
+},
+{
+"repo": "PlasmaControl/PyRCN",
+"queries": [
+"def explained_variance"
+],
+"stars": 100,
+"description": "A Python 3 framework for Reservoir Computing with a scikit-learn-compatible API."
+},
+{
+"repo": "capreolus-ir/capreolus",
+"queries": [
+"def cosine_similarity_matrix"
+],
+"stars": 97,
+"description": "A toolkit for end-to-end neural ad hoc retrieval"
+},
+{
+"repo": "aptx1231/START",
+"queries": [
+"def explained_variance"
+],
+"stars": 96,
+"description": "[ICDE2023] A PyTorch implementation of Self-supervised Trajectory Representation Learning with Temporal Regularities and Travel Semantics Framework (START)."
+},
+{
+"repo": "JoshEngels/MultiDimensionalFeatures",
+"queries": [
+"def activation_patching"
+],
+"stars": 95,
+"description": "Code for reproducing our paper \"Not All Language Model Features Are Linear\""
+},
+{
+"repo": "YiyangZhou/POVID",
+"queries": [
+"def dpo_loss"
+],
+"stars": 94,
+"description": "[Arxiv] Aligning Modalities in Vision Large Language Models via Preference Fine-tuning"
+},
+{
+"repo": "ntunlp/xCodeEval",
+"queries": [
+"def estimate_pass_at_k"
+],
+"stars": 90,
+"description": "xCodeEval: A Large Scale Multilingual Multitask Benchmark for Code Understanding, Generation, Translation and Retrieval"
+},
+{
+"repo": "iomega/spec2vec",
+"queries": [
+"def cosine_similarity_matrix"
+],
+"stars": 89,
+"description": "Word2Vec based similarity measure of mass spectrometry data."
+},
+{
+"repo": "RistoAle97/centered-kernel-alignment",
+"queries": [
+"def cka"
+],
+"stars": 86,
+"description": "CKA (Centered Kernel Alignment) implemented in PyTorch"
+},
+{
+"repo": "parea-ai/parea-sdk-py",
+"queries": [
+"def usefulness"
+],
+"stars": 82,
+"description": "Python SDK for experimenting, testing, evaluating & monitoring LLM-powered applications - Parea AI (YC S23)"
+},
+{
+"repo": "OpenAOI/anodet",
+"queries": [
+"def mahalanobis"
+],
+"stars": 82,
+"description": "Anomaly detection on images using features from pretrained neural networks."
+},
+{
+"repo": "sjunhongshen/ORCA",
+"queries": [
+"def auroc"
+],
+"stars": 75,
+"description": "Official implementation of ORCA proposed in the paper \"Cross-Modal Fine-Tuning: Align then Refine\""
+},
+{
+"repo": "SheltonLiu-N/Universal-Prompt-Injection",
+"queries": [
+"def token_gradients",
+"def sample_control"
+],
+"stars": 75,
+"description": "The official implementation of our pre-print paper \"Automatic and Universal Prompt Injection Attacks against Large Language Models\"."
+},
+{
+"repo": "princeton-nlp/Edge-Pruning",
+"queries": [
+"def logit_difference"
+],
+"stars": 71,
+"description": "[NeurIPS 2024 Spotlight] Code and data for the paper \"Finding Transformer Circuits with Edge Pruning\"."
+},
+{
+"repo": "DFKI-NLP/tacrev",
+"queries": [
+"def usefulness"
+],
+"stars": 70,
+"description": "[ACL 20] TACRED Revisited: A Thorough Evaluation of the TACRED Relation Extraction Task"
+},
+{
+"repo": "JonasGeiping/carving",
+"queries": [
+"def token_gradients"
+],
+"stars": 70,
+"description": "Package to optimize Adversarial Attacks against (Large) Language Models with Varied Objectives"
+},
+{
+"repo": "CGCL-codes/AdvEncoder",
+"queries": [
+"def attack_success_rate"
+],
+"stars": 69,
+"description": "The implementation of our ICCV 2023 paper \"Downstream-agnostic Adversarial Examples\""
+},
+{
+"repo": "XHMY/AutoDefense",
+"queries": [
+"def gcg"
+],
+"stars": 69,
+"description": "AutoDefense: Multi-Agent LLM Defense against Jailbreak Attacks"
+},
+{
+"repo": "Beihang-BIGSCity/VecCity",
+"queries": [
+"def explained_variance"
+],
+"stars": 68,
+"description": "Official repository of paper \"VecCity: A Taxonomy-guided Library for Map Entity Representation Learning\"."
+},
+{
+"repo": "robustrobotics/multi_view_stereonet",
+"queries": [
+"def reconstruction_loss"
+],
+"stars": 67,
+"description": "MultiViewStereoNet: Fast Multi-View Stereo Depth Estimation using Incremental Viewpoint-Compensated Feature Extraction"
+},
+{
+"repo": "usail-hkust/Jailjudge",
+"queries": [
+"def gcg"
+],
+"stars": 67,
+"description": "JAILJUDGE: A comprehensive evaluation benchmark which includes a wide range of risk scenarios with complex malicious prompts (e.g., synthetic, adversarial, in-the-wild, and multi-language scenarios, e"
+},
+{
+"repo": "sail-sg/I-FSJ",
+"queries": [
+"def token_gradients",
+"def sample_control"
+],
+"stars": 66,
+"description": "Improved Few-Shot Jailbreaking Can Circumvent Aligned Language Models and Their Defenses (NeurIPS 2024)"
+},
+{
+"repo": "VectorInstitute/odyssey",
+"queries": [
+"def compute_steering"
+],
+"stars": 64,
+"description": "An interpretable foundation model of the patient clinical timeline: event forecasting, calibrated time-to-event alerts, and concept-level interpretability, benchmarked head-to-head against tuned GBMs,"
+},
+{
+"repo": "luchris429/DiscoPOP",
+"queries": [
+"def dpo_loss"
+],
+"stars": 64,
+"description": "Code for Discovering Preference Optimization Algorithms with and for Large Language Models"
+},
+{
+"repo": "staircase-dev/staircase",
+"queries": [
+"def rmu"
+],
+"stars": 64,
+"description": "A powerful data analysis package based on mathematical step functions.  Strongly aligned with pandas."
+},
+{
+"repo": "neuroexplicit-saar/Discover-then-Name",
+"queries": [
+"def feature_density"
+],
+"stars": 62,
+"description": "Code for the paper: Discover-then-Name: Task-Agnostic Concept Bottlenecks via Automated Concept Discovery. ECCV 2024."
+},
+{
+"repo": "thu-ml/Noise-Contrastive-Alignment",
+"queries": [
+"def dpo_loss"
+],
+"stars": 59,
+"description": "Code accompanying the paper \"Noise Contrastive Alignment of Language Models with Explicit Rewards\" (NeurIPS 2024)"
+},
+{
+"repo": "eth-sri/llm-quantization-attack",
+"queries": [
+"def pass_at_k"
+],
+"stars": 58,
+"description": "[NeurIPS 2024 / ICML 2025] LLM Quantization Attacks"
+},
+{
+"repo": "OctopusMind/DPO",
+"queries": [
+"def dpo_loss"
+],
+"stars": 56,
+"description": "dpo\u7b97\u6cd5\u5b9e\u73b0"
+},
+{
+"repo": "haozheji/exact-optimization",
+"queries": [
+"def dpo_loss"
+],
+"stars": 55,
+"description": "ICML 2024 - Official Repository for EXO: Towards Efficient Exact Optimization of Language Model Alignment"
+},
+{
+"repo": "eth-sri/SafeCoder",
+"queries": [
+"def pass_at_k"
+],
+"stars": 55,
+"description": ""
+},
+{
+"repo": "activatedgeek/calibration-tuning",
+"queries": [
+"def compute_auroc"
+],
+"stars": 53,
+"description": ""
+},
+{
+"repo": "aounon/certified-llm-safety",
+"queries": [
+"def gcg"
+],
+"stars": 53,
+"description": ""
+},
+{
+"repo": "Co1lin/CWEval",
+"queries": [
+"def pass_at_k"
+],
+"stars": 52,
+"description": "Simultaneous evaluation on both functionality and security of LLM-generated code."
+},
+{
+"repo": "lunavaledev/muti_xray",
+"queries": [
+"def trojan"
+],
+"stars": 52,
+"description": "\u7ad9\u7fa4\u670d\u52a1\u5668\u591aip\u6a21\u62df\u591a\u8282\u70b9\uff0c\u652f\u6301vmess\uff0csocks5\uff0ctrojan\uff0cshadowsocks\u7b49\u591a\u79cd\u534f\u8bae"
+},
+{
+"repo": "zjunlp/DynamicKnowledgeCircuits",
+"queries": [
+"def logit_diff"
+],
+"stars": 50,
+"description": "[ACL 2025] How Do LLMs Acquire New Knowledge? A Knowledge Circuits Perspective on Continual Pre-Training "
+},
+{
+"repo": "sefeoglu/RAG4RE",
+"queries": [
+"def usefulness"
+],
+"stars": 50,
+"description": "Retrieval-Augmented Generation-based Relation Extraction"
+},
+{
+"repo": "AI4LIFE-GROUP/med-safety-bench",
+"queries": [
+"def gcg"
+],
+"stars": 50,
+"description": "MedSafetyBench: Evaluating and Improving the Medical Safety of LLMs, NeurIPS 2024"
+},
+{
+"repo": "zjunlp/unlearn",
+"queries": [
+"def cosine_similarity_matrix"
+],
+"stars": 49,
+"description": "[ACL 2025] Knowledge Unlearning for Large Language Models"
+},
+{
+"repo": "yfletberliac/adversarially-guided-actor-critic",
+"queries": [
+"def explained_variance"
+],
+"stars": 47,
+"description": "AGAC: Adversarially Guided Actor-Critic"
+},
+{
+"repo": "rakhimovv/tcav",
+"queries": [
+"def get_direction"
+],
+"stars": 44,
+"description": "Quantitative Testing with Concept Activation Vectors in PyTorch"
+},
+{
+"repo": "ethanleet/CapsNet",
+"queries": [
+"def reconstruction_loss"
+],
+"stars": 43,
+"description": "Empirical studies on Capsule Network representation and improvements implemented with PyTorch."
+},
+{
+"repo": "datphamvn/HSEvo",
+"queries": [
+"def cosine_similarity_matrix"
+],
+"stars": 42,
+"description": "[AAAI-25] HSEvo: Elevating Automatic Heuristic Design with Diversity-Driven Harmony Search and Genetic Algorithm Using LLMs"
+},
+{
+"repo": "yc015/TalkTuner-chatbot-llm-dashboard",
+"queries": [
+"def train_probe"
+],
+"stars": 41,
+"description": "Designing a Dashboard for Transparency and Control of Conversational AI, https://arxiv.org/abs/2406.07882"
+},
+{
+"repo": "ThreatResponse/mad-king",
+"queries": [
+"def backdoor"
+],
+"stars": 41,
+"description": "Proof of Concept Zappa Based AWS Persistence and Attack Platform "
+},
+{
+"repo": "behzadanksu/rl-attack",
+"queries": [
+"def explained_variance"
+],
+"stars": 40,
+"description": "Adversarial Example Attacks on Policy Learners"
+},
+{
+"repo": "MAGICS-LAB/GenoArmory",
+"queries": [
+"def l0_norm"
+],
+"stars": 38,
+"description": "GenoArmory: A Unified Evaluation Framework for Adversarial Attacks on Genomic Foundation Models"
+},
+{
+"repo": "ondrejbohdal/meta-calibration",
+"queries": [
+"def expected_calibration_error"
+],
+"stars": 38,
+"description": "Official PyTorch implementation of \"Meta-Calibration: Learning of Model Calibration Using Differentiable Expected Calibration Error\""
+},
+{
+"repo": "blacksnail789521/LLM4TS",
+"queries": [
+"def linear_probe"
+],
+"stars": 35,
+"description": "Official repository for LLM4TS: Aligning Pre-Trained LLMs as Data-Efficient Time-Series Forecasters, accepted at ACM TIST 2025."
+},
+{
+"repo": "zhaoyiran924/Probe-Sampling",
+"queries": [
+"def token_gradients"
+],
+"stars": 35,
+"description": "[NeurIPS 2024] Accelerating Greedy Coordinate Gradient and General Prompt Optimization via Probe Sampling"
+},
+{
+"repo": "YihanWang617/LLM-Jailbreaking-Defense-Backtranslation",
+"queries": [
+"def token_gradients",
+"def sample_control"
+],
+"stars": 34,
+"description": "Code for paper \"Defending aginast LLM Jailbreaking via Backtranslation\""
+},
+{
+"repo": "KathPra/DCBM",
+"queries": [
+"def linear_probe"
+],
+"stars": 33,
+"description": "Official repo for ICML25 paper: DCBM: Data-Efficient Visual Concept Bottleneck Models"
+},
+{
+"repo": "HarveyYan/RNAonGraph",
+"queries": [
+"def integrated_gradients"
+],
+"stars": 33,
+"description": "A repository for neural representational learning of RNA secondary structures"
+},
+{
+"repo": "HanxunH/RobustWRN",
+"queries": [
+"def l0_norm"
+],
+"stars": 33,
+"description": "[NeurIPS2021] Exploring Architectural Ingredients of Adversarially Robust Deep Neural Networks"
+},
+{
+"repo": "YanNeu/spurious_imagenet",
+"queries": [
+"def l0_norm"
+],
+"stars": 32,
+"description": "Spurious Features Everywhere - Large-Scale Detection of Harmful Spurious Features in ImageNet"
+},
+{
+"repo": "SravanChittupalli/Lane-following-bot-in-Gazebo",
+"queries": [
+"def compute_steering"
+],
+"stars": 31,
+"description": "LaneDetection bot using canny edge detection, hough Transform, PID control in Gazebo using ROS"
+},
+{
+"repo": "guidogagl/physioex",
+"queries": [
+"def linear_probe"
+],
+"stars": 31,
+"description": "PhysioEx, a PyTorch based library for Interpretable physiological signal classifiers"
+},
+{
+"repo": "linweiii/BackdoorDM",
+"queries": [
+"def backdoor"
+],
+"stars": 31,
+"description": "[NeurIPS 2025 D&B] BackdoorDM: A Comprehensive Benchmark for Backdoor Learning in Diffusion Model"
+},
+{
+"repo": "gruai/koifish",
+"queries": [
+"def linear_probe"
+],
+"stars": 29,
+"description": "Sparse & quantized LLM training/inference/CPT/SFT/DPO"
+},
+{
+"repo": "j-cb/NINCO",
+"queries": [
+"def auroc"
+],
+"stars": 28,
+"description": "Code and data for the paper \"In or Out? Fixing ImageNet Out-of-Distribution Detection Evaluation\""
+},
+{
+"repo": "UCSC-VLAA/AttnGCG-attack",
+"queries": [
+"def token_gradients"
+],
+"stars": 28,
+"description": "[TMLR 2025] Official implementation of AttnGCG: Enhancing Jailbreaking Attacks on LLMs with Attention Manipulation"
+},
+{
+"repo": "BGU-CS-VIL/SpaceJAM",
+"queries": [
+"def reconstruction_loss"
+],
+"stars": 27,
+"description": "SpaceJAM: a Lightweight and Regularization-free Method for Fast Joint Alignment of Images (ECCV 2024)"
+},
+{
+"repo": "mit-acl/tcaff",
+"queries": [
+"def mahalanobis"
+],
+"stars": 27,
+"description": "[ICRA 2025] TCAFF: a multiple hypothesis algorithm for aligning coordinate frames of collaborative robots"
+},
+{
+"repo": "Linear95/DSP",
+"queries": [
+"def compute_ece"
+],
+"stars": 26,
+"description": "Domain-specific preference (DSP) data and customized RM fine-tuning."
+},
+{
+"repo": "AdaptiveMotorControlLab/AROS",
+"queries": [
+"def compute_auroc"
+],
+"stars": 26,
+"description": "\ud83d\udc8d"
+},
+{
+"repo": "ShuaiLYU/REB",
+"queries": [
+"def anomaly_score"
+],
+"stars": 26,
+"description": "REB\uff1aReducing Biases in Representation for Industrial Anomaly Detection"
+},
+{
+"repo": "wrongu/repsim",
+"queries": [
+"def cka"
+],
+"stars": 26,
+"description": "PyTorch-based library for various kinds of representational-similarity analysis"
+},
+{
+"repo": "hannamw/MIB-circuit-track",
+"queries": [
+"def logit_diff"
+],
+"stars": 25,
+"description": ""
+},
+{
+"repo": "a-norcliffe/Composite-Feature-Selection",
+"queries": [
+"def auroc"
+],
+"stars": 25,
+"description": "Official Code for the paper: \"Composite Feature Selection using Deep Ensembles\""
+},
+{
+"repo": "batmanlab/ICML-2023-Route-interpret-repeat",
+"queries": [
+"def compute_auroc"
+],
+"stars": 24,
+"description": "[ICML 2023] Official repository of paper: Dividing and Conquering a BlackBox to a Mixture of Interpretable Models: Route, Interpret, Repeat"
+},
+{
+"repo": "yuplin2333/representation-space-jailbreak",
+"queries": [
+"def sample_control"
+],
+"stars": 24,
+"description": "Code repo of our paper Towards Understanding Jailbreak Attacks in LLMs: A Representation Space Analysis (https://arxiv.org/abs/2406.10794)"
+},
+{
+"repo": "AlignmentResearch/learned-planner",
+"queries": [
+"def train_probe",
+"def activation_patching"
+],
+"stars": 23,
+"description": "Interpreting Learned Search and Planning: Reverse-engineering recurrent convolutional networks (DRC) that play Sokoban"
+},
+{
+"repo": "Confirm-Solutions/flrt",
+"queries": [
+"def gcg"
+],
+"stars": 23,
+"description": "Fluent student-teacher redteaming"
+},
+{
+"repo": "NicerWang/ToolCommander",
+"queries": [
+"def token_gradients"
+],
+"stars": 23,
+"description": "[NAACL 2025 Main] Official implementation of \"From Allies to Adversaries: Manipulating LLM Tool Scheduling through Adversarial Injection\"."
+},
+{
+"repo": "dvruette/concept-guidance",
+"queries": [
+"def train_probe"
+],
+"stars": 22,
+"description": "Code accompanying the paper \"A Language Model's Guide Through Latent Space\". It contains functionality for training and using concept vectors that control the behavior of LLMs at inference time."
+},
+{
+"repo": "mlte-team/mlte",
+"queries": [
+"def integrated_gradients"
+],
+"stars": 22,
+"description": "An infrastructure for evaluating machine learning models."
+},
+{
+"repo": "rycolab/odpo",
+"queries": [
+"def preference_loss"
+],
+"stars": 21,
+"description": "This repository contains code for the paper Direct Preference Optimization with an Offset (ODPO)."
+},
+{
+"repo": "G-Taxonomy-Workgroup/GTaxoGym",
+"queries": [
+"def auroc"
+],
+"stars": 21,
+"description": "Taxonomy of Benchmarks in Graph Representation Learning"
+},
+{
+"repo": "chawins/adv-part-model",
+"queries": [
+"def l0_norm"
+],
+"stars": 20,
+"description": "Code for a research paper \"Part-Based Models Improve Adversarial Robustness\" (ICLR 2023)"
+},
+{
+"repo": "Bala93/CLIPCalib",
+"queries": [
+"def expected_calibration_error"
+],
+"stars": 20,
+"description": "Model calibration in CLIP Adapters"
+},
+{
+"repo": "FeliMe/feature-autoencoder",
+"queries": [
+"def compute_auroc"
+],
+"stars": 20,
+"description": "Anomaly localization using autoencoder models in the feature space of a ResNet"
+},
+{
+"repo": "LIONS-EPFL/Charmer",
+"queries": [
+"def attack_success_rate"
+],
+"stars": 20,
+"description": "Revisiting Character-level Adversarial Attacks for Language Models, ICML 2024"
+},
+{
+"repo": "fjzzq2002/pizza",
+"queries": [
+"def backdoor"
+],
+"stars": 20,
+"description": "Code repository for \"The Clock and the Pizza: Two Stories in Mechanistic Explanation of Neural Networks\""
+},
+{
+"repo": "zhichao-lu/robust-residual-network",
+"queries": [
+"def l0_norm"
+],
+"stars": 19,
+"description": "Revisiting Residual Networks for Adversarial Robustness: An Architectural Perspective"
+},
+{
+"repo": "JonathanWenger/pycalib",
+"queries": [
+"def expected_calibration_error"
+],
+"stars": 19,
+"description": "Non-Parametric Calibration for Classification (AISTATS 2020)"
+},
+{
+"repo": "ml-stat-Sustech/CLIP_Calibration",
+"queries": [
+"def compute_ece"
+],
+"stars": 18,
+"description": "[ICML'24] Open-Vocabulary Calibration for Fine-tuned CLIP"
+},
+{
+"repo": "PurduePAML/K-ARM_Backdoor_Optimization",
+"queries": [
+"def trojan"
+],
+"stars": 18,
+"description": ""
+},
+{
+"repo": "ChrisMats/feature-reuse",
+"queries": [
+"def compute_cka"
+],
+"stars": 18,
+"description": ""
+},
+{
+"repo": "jannik-brinkmann/multilingual-features",
+"queries": [
+"def attribution_patching"
+],
+"stars": 17,
+"description": "Code for the paper \"Large Language Models Share Representations of Latent Grammatical Concepts Across Typologically Diverse Languages\" (NAACL 2025)"
+},
+{
+"repo": "jcolano/DPO",
+"queries": [
+"def dpo_loss"
+],
+"stars": 17,
+"description": "Direct Preference Optimization Implementation"
+},
+{
+"repo": "parameterlab/trap",
+"queries": [
+"def token_gradients"
+],
+"stars": 17,
+"description": "Source code of \"TRAP: Targeted Random Adversarial Prompt Honeypot for Black-Box Identification\", ACL2024 (findings)"
+},
+{
+"repo": "jfc43/robust-attribution-regularization",
+"queries": [
+"def integrated_gradients"
+],
+"stars": 16,
+"description": "Robust Attribution Regularization"
+},
+{
+"repo": "BigBinnie/GDPO",
+"queries": [
+"def preference_loss"
+],
+"stars": 16,
+"description": "[ICLR 2025] No Preference Left Behind: Group Distributional Preference Optimization"
+},
+{
+"repo": "somepago/AMA",
+"queries": [
+"def anomaly_score"
+],
+"stars": 16,
+"description": "The official codebase for Unsupervised Anomaly Detection with Adversarial Mirrored AutoEncoders paper (UAI'21)."
+},
+{
+"repo": "DanTappan/VISCA-Controller",
+"queries": [
+"def get_direction"
+],
+"stars": 16,
+"description": "A python program to use inexpensive USB game controllers and joysticks to control Ethernet connected PTZ cameras using SONY VISCA protocol. Integrates with Bitfocus Companion."
+},
+{
+"repo": "R2U2/r2u2",
+"queries": [
+"def mean_difference"
+],
+"stars": 15,
+"description": "The Realizable Responsive Unobtrusive Unit is an online runtime monitor framework."
+},
+{
+"repo": "redwoodresearch/interp",
+"queries": [
+"def integrated_gradients"
+],
+"stars": 15,
+"description": "Redwood Research's transformer interpretability tools"
+},
+{
+"repo": "jiah-li/magic",
+"queries": [
+"def token_gradients",
+"def sample_control"
+],
+"stars": 15,
+"description": "The repo for paper: Exploiting the Index Gradients for Optimization-Based Jailbreaking on Large Language Models."
+},
+{
+"repo": "technion-cs-nlp/bias-probing",
+"queries": [
+"def train_probe"
+],
+"stars": 14,
+"description": "Debiasing Methods in Natural Language Understanding Make Bias More Accessible:\u00a0Code and Data"
+},
+{
+"repo": "ksasi/face-recognition",
+"queries": [
+"def cosine_similarity_matrix"
+],
+"stars": 14,
+"description": "Fine-Tune popular face-recognition architectures with LFW and QMUL-Survface datasets for evaluating Low Resolution Face Recognition"
+},
+{
+"repo": "mkduong-ai/fairdo",
+"queries": [
+"def mean_difference"
+],
+"stars": 13,
+"description": "A Python package for mitigating bias in tabular data."
+},
+{
+"repo": "ibm-watson-iot/functions",
+"queries": [
+"def cosine_similarity_matrix"
+],
+"stars": 13,
+"description": "A companion package to IBM Maximo asset monitor pipeline containing sample functions and base classes from which to derive custom functions"
+},
+{
+"repo": "dpaiton/DeepSparseCoding",
+"queries": [
+"def orthogonalize"
+],
+"stars": 12,
+"description": "Hierarchical Models for Learning Features from Images and Videos"
+},
+{
+"repo": "kennedyCzar/TRANSFER-LEARNING-AND-OPTIMAL-TRANSPORT",
+"queries": [
+"def explained_variance"
+],
+"stars": 12,
+"description": "Transfer Learning and Optimal Transport. A demonstration of Subspace Alignment algorithm and Entropy Regularized Optimal Transport (Sinkhorn's Algorithm) on Office/Caltech dataset."
+},
+{
+"repo": "Tuminha/llm-evaluation-for-dentistry",
+"queries": [
+"def bootstrap_ci"
+],
+"stars": 12,
+"description": "Which LLMs can a dentist trust? A reproducible benchmark of language models on clinical dental knowledge, with clinician-verified rubrics across 6 domains. Part of Periospot."
+},
+{
+"repo": "valentyn1boreiko/llm-threat-model",
+"queries": [
+"def sample_control"
+],
+"stars": 12,
+"description": "An Interpretable N-gram Perplexity Threat Model for Large Language Model Jailbreaks [ICML 2025]"
+},
+{
+"repo": "christianausb/vehicleControl",
+"queries": [
+"def compute_steering"
+],
+"stars": 11,
+"description": "A tutorial on vehicle steering, path following control, planning, and localisation."
+},
+{
+"repo": "difanj0713/SPIN",
+"queries": [
+"def linear_probe"
+],
+"stars": 11,
+"description": "Sparsify-then-Classify: Towards Next-Generation Text Classifier Leveraging Internal Neuron Representations from Large Language Models"
+},
+{
+"repo": "andyz245/DiscreteAdversarialDistillation",
+"queries": [
+"def l0_norm"
+],
+"stars": 11,
+"description": "[NeurIPS 2023] Official repository for \"Distilling Out-of-Distribution Robustness from Vision-Language Foundation Models\""
+},
+{
+"repo": "Eclectic-Sheep/sheeprlhf",
+"queries": [
+"def dpo_loss",
+"def reward_accuracy"
+],
+"stars": 11,
+"description": "SheepRL RLHF accelerated by Lightning Fabric"
+},
+{
+"repo": "lifan-yuan/PLMCalibration",
+"queries": [
+"def compute_ece"
+],
+"stars": 11,
+"description": "Code for ACL 2023 paper \"A Close Look into the Calibration of Pre-trained Language Models\""
+},
+{
+"repo": "NousResearch/lm-eval-harness",
+"queries": [
+"def pass_at_k"
+],
+"stars": 11,
+"description": ""
+},
+{
+"repo": "ituvisionlab/EvidentialTuringProcess",
+"queries": [
+"def auroc"
+],
+"stars": 11,
+"description": "Evidential Calibration"
+},
+{
+"repo": "AndyShaw01/PoisonCraft",
+"queries": [
+"def gcg",
+"def token_gradients"
+],
+"stars": 11,
+"description": "This repository provides the official implementation of POISONCRAFT: Practical Poisoning of Retrieval-Augmented Generation for Large Language Models."
+},
+{
+"repo": "Enqurance/EBenchAttacker",
+"queries": [
+"def token_gradients"
+],
+"stars": 11,
+"description": "This is the repo. for Enqurance's FYP code."
+},
+{
+"repo": "michelin/LLMInspector",
+"queries": [
+"def harmfulness"
+],
+"stars": 11,
+"description": "LLMInspector is a comprehensive framework that evaluates alignment and adversaries for LLM based enterprise applications"
+},
+{
+"repo": "serval-uni-lu/constrained-attacks",
+"queries": [
+"def l0_norm"
+],
+"stars": 10,
+"description": "Constrained adversarial attacks for ML models."
+},
+{
+"repo": "ZZR0/CodeAttack",
+"queries": [
+"def attack_success_rate"
+],
+"stars": 10,
+"description": "Adversarial Attack for Pre-trained Code Models"
+},
+{
+"repo": "ralfroemer99/diffusion_safe_offlineRL",
+"queries": [
+"def project_out"
+],
+"stars": 9,
+"description": "[ICRA 2024 Workshop \"Robot Learning Going Probabilistic\"] Official code repository for \"Safe Offline Reinforcement Learning using Trajectory-Level Diffusion Models\"."
+},
+{
+"repo": "Call-for-Code-for-Racial-Justice/bias-detection-engine",
+"queries": [
+"def mean_difference"
+],
+"stars": 9,
+"description": "CFC+ Bias Engine Starter Kit"
+},
+{
+"repo": "exlaw/DLMA",
+"queries": [
+"def preference_loss"
+],
+"stars": 9,
+"description": "Code and data for paper \"Direct Large Language Model Alignment Through Self-Rewarding Contrastive Prompt Distillation\" accepted by ACL 2024."
+},
+{
+"repo": "huyvnphan/ECCV2022-RIBAC",
+"queries": [
+"def backdoor"
+],
+"stars": 9,
+"description": "Official code for the paper RIBAC: Towards Robust and Imperceptible Backdoor Attack against Compact DNN (ECCV 2022)"
+},
+{
+"repo": "ChunjingXiao/ConGNN",
+"queries": [
+"def anomaly_score"
+],
+"stars": 9,
+"description": "Controlled graph neural networks with denoising diffusion for anomaly detection, Expert Systems with Applications 2023"
+},
+{
+"repo": "peterhan91/Medical-Robust-Training",
+"queries": [
+"def cka"
+],
+"stars": 9,
+"description": "Code for our publication \"Advancing diagnostic performance and clinical usability of neural networks via adversarial training and dual batch normalization\"."
+},
+{
+"repo": "sisl/Kov.jl",
+"queries": [
+"def token_gradients",
+"def sample_control"
+],
+"stars": 9,
+"description": "Black-box red teaming/jailbreaking of large language models (LLMs) using MDPs"
+},
+{
+"repo": "manuelknott/ssl_eval_protocols",
+"queries": [
+"def linear_probe"
+],
+"stars": 8,
+"description": "Code for the paper \"A Closer Look at Benchmarking Self-Supervised Pre-training with Image Classification\""
+},
+{
+"repo": "thunlp/RobTest",
+"queries": [
+"def integrated_gradients"
+],
+"stars": 8,
+"description": "Source code for ACL 2023 Findings paper \"From Adversarial Arms Race to Model-centric Evaluation: Motivating a Unified Automatic Robustness Evaluation Framework\""
+},
+{
+"repo": "SunChungEn/ADV-LLM",
+"queries": [
+"def token_gradients"
+],
+"stars": 8,
+"description": "[NAACL 25] A framework to build powerful adversarial LLMs that can generate jailbreak prompts."
+},
+{
+"repo": "JasonGross/neural-net-coq-interp",
+"queries": [
+"def logit_diff"
+],
+"stars": 7,
+"description": "Some experiments with doing NN interpretability in Coq"
+},
+{
+"repo": "sharanry/probe-lens",
+"queries": [
+"def train_probe"
+],
+"stars": 7,
+"description": ""
+},
+{
+"repo": "hviidhenrik/pySPC",
+"queries": [
+"def integrated_gradients"
+],
+"stars": 7,
+"description": "Statistical Process Control (SPC) methods for univariate and multivariate, as well as time-dependent and independent settings."
+},
+{
+"repo": "zhuotongchen/Self-Healing-Robust-Neural-Networks-via-Closed-Loop-Control",
+"queries": [
+"def l0_norm"
+],
+"stars": 7,
+"description": ""
+},
+{
+"repo": "HongsinLee/FLAIR",
+"queries": [
+"def l0_norm"
+],
+"stars": 7,
+"description": "This repository contains the official code for the paper \"Enhancing Robustness in Incremental Learning with Adversarial Training\" (AAAI 2025)."
+},
+{
+"repo": "lucyfarnik/jacobian-saes",
+"queries": [
+"def dead_neurons"
+],
+"stars": 7,
+"description": "Jacobian SAEs for sparsifying LLM computation, rather than just representations"
+},
+{
+"repo": "nicob15/State_Representation_Learning_Methods",
+"queries": [
+"def kl_divergence"
+],
+"stars": 7,
+"description": ""
+},
+{
+"repo": "Salah-Abouzaid/MaterialCharML",
+"queries": [
+"def auroc"
+],
+"stars": 7,
+"description": ""
+},
+{
+"repo": "Ben-Schneider-code/Universal-Backdoor-Attacks",
+"queries": [
+"def compute_cka"
+],
+"stars": 7,
+"description": "Universal Backdoor Attacks [ICLR 2024]"
+},
+{
+"repo": "omegafragger/ldifs_code",
+"queries": [
+"def linear_probe"
+],
+"stars": 6,
+"description": "Repository for the paper: Fine-tuning can cripple your foundation model; preserving features may be the solution"
+},
+{
+"repo": "jmerullo/circuit_reuse",
+"queries": [
+"def path_patching"
+],
+"stars": 6,
+"description": ""
+},
+{
+"repo": "eszaher/Manifold-Integrated-Gradients",
+"queries": [
+"def integrated_gradients"
+],
+"stars": 6,
+"description": "Repository for Manifold Integrated Gradients: Riemannian Geometry for Feature Attribution "
+},
+{
+"repo": "GiaLacTRAN/convolutional_deep_gp_random_features",
+"queries": [
+"def compute_ece"
+],
+"stars": 6,
+"description": "Implementation of paper Calibrating Deep Convolutional Gaussian Processes"
+},
+{
+"repo": "Chia-Tung/deepQPF_research",
+"queries": [
+"def compute_auroc"
+],
+"stars": 6,
+"description": "A slim-arranged repository containing all deepQPF codes, including training and evaluation. The purpose of this repo is for one-stop MLOps."
+},
+{
+"repo": "samuelemarro/counter-attack",
+"queries": [
+"def attack_success_rate"
+],
+"stars": 6,
+"description": "A Neural Network metadefense that uses adversarial attacks to detect non-robust inputs."
+},
+{
+"repo": "curt-tigges/circuits-over-time",
+"queries": [
+"def logit_diff",
+"def logit_lens"
+],
+"stars": 5,
+"description": ""
+},
+{
+"repo": "edizucar/adversarially-training-transformers",
+"queries": [
+"def probe_accuracy"
+],
+"stars": 5,
+"description": ""
+},
+{
+"repo": "ojus1/AttentionEntropy",
+"queries": [
+"def attention_entropy"
+],
+"stars": 5,
+"description": "Applying Principle of Least Action to Transformers to make them data efficient"
+},
+{
+"repo": "aaronmueller/lm-property-inheritance",
+"queries": [
+"def attribution_patching"
+],
+"stars": 5,
+"description": "Observing conceptual hierarchies in LMs"
+},
+{
+"repo": "honggen-zhang/REAL-Alignment",
+"queries": [
+"def preference_loss"
+],
+"stars": 5,
+"description": ""
+},
+{
+"repo": "danielm1405/sl-vs-ssl-cl",
+"queries": [
+"def cka"
+],
+"stars": 5,
+"description": "[ECCV 2024] Revisiting Supervision for Continual Representation Learning (official repository)"
+},
+{
+"repo": "Nielius/AdversarialCircuitEvaluation",
+"queries": [
+"def logit_diff"
+],
+"stars": 4,
+"description": ""
+},
+{
+"repo": "tum-esi/simutack",
+"queries": [
+"def compute_steering"
+],
+"stars": 4,
+"description": "Code of the publication: Simutack - An Attack Simulation Framework for Connected and Autonomous Vehicles"
+},
+{
+"repo": "ethahtz/multilingual_othello",
+"queries": [
+"def probe_accuracy"
+],
+"stars": 4,
+"description": "Code for NAACL 2024 Findings paper \"mOthello: When Do Cross-Lingual Representation Alignment and Cross-Lingual Transfer Emerge in Multilingual Models?\""
+},
+{
+"repo": "montemac/circrl",
+"queries": [
+"def linear_probe"
+],
+"stars": 4,
+"description": "Tools for applying circuits-style interpretability techniques to RL agents."
+},
+{
+"repo": "ml-research/To-Trust-or-Not-To-Trust-Prediction-Scores-for-Membership-Inference-Attacks",
+"queries": [
+"def expected_calibration_error"
+],
+"stars": 4,
+"description": "Source code for our IJCAI-ECAI 2022 paper \"To Trust or Not To Trust Prediction Scores for Membership Inference Attacks\""
+},
+{
+"repo": "chaeyoon-jang/calibrag",
+"queries": [
+"def compute_ece",
+"def compute_auroc"
+],
+"stars": 4,
+"description": "CalibRAG: Calibrated Decision-Making through Large LLM-Assisted Retrieval"
+},
+{
+"repo": "abinashmeher999/typing-pattern-recognition",
+"queries": [
+"def anomaly_score"
+],
+"stars": 4,
+"description": "A proof of concept for an extra layer of security over current login systems that also takes into account the typing style of the password. Uses keystroke dynamics."
+},
+{
+"repo": "zqzqz/AdvLLM",
+"queries": [
+"def token_gradients"
+],
+"stars": 4,
+"description": "Implementation of adversarial attacks on LLMs"
+},
+{
+"repo": "wassname/LoRA_are_lie_detectors",
+"queries": [
+"def train_probe",
+"def ccs_loss"
+],
+"stars": 3,
+"description": "Experiment to see if low rank adapters can work as interventions for lie detection on LLM's"
+},
+{
+"repo": "giava90/quantifying-ranking-bias",
+"queries": [
+"def mahalanobis"
+],
+"stars": 3,
+"description": "Statistical framework for detecting and quantifying systematic bias in rankings, using a multivariate hypergeometric Mahalanobis distance. Code and tutorial for the Journal of Informetrics (2017) pape"
+},
+{
+"repo": "apartresearch/seqcont_circuits",
+"queries": [
+"def logit_diff"
+],
+"stars": 2,
+"description": "\u2731 Interpreting how similar sequence continuation tasks share internal representations \u2731"
+},
+{
+"repo": "charlieoneill11/transcoder-sae-circuits",
+"queries": [
+"def logit_difference"
+],
+"stars": 2,
+"description": "Using transcoders (for MLPs) and SAEs (for attention heads) to automatically discover circuits in large language models."
+},
+{
+"repo": "Trzyszcz/othello-gpt-replication",
+"queries": [
+"def train_probe"
+],
+"stars": 2,
+"description": "Replication of intervention from \"Emergent Linear Representations in World Models of Self-Supervised Sequence Models\" paper on smaller model, with text UI"
+},
+{
+"repo": "feature-kit/featurekit-workspace",
+"queries": [
+"def dead_neurons"
+],
+"stars": 2,
+"description": ""
+},
+{
+"repo": "THUDM/DistAlign-GNNs",
+"queries": [
+"def cka"
+],
+"stars": 2,
+"description": ""
+},
+{
+"repo": "ClonedOne/prj_rag",
+"queries": [
+"def token_gradients"
+],
+"stars": 2,
+"description": "Attacks on Retrieval Augmented Generation"
+},
+{
+"repo": "MisterXY89/sae-refusal-eval",
+"queries": [
+"def get_refusal_direction",
+"def direction_ablation"
+],
+"stars": 1,
+"description": "Evaluating & Investigating Refusal Features in Sparse Autoencoders for LLMs"
+},
+{
+"repo": "Tangerine2001/latent-lens",
+"queries": [
+"def tuned_lens"
+],
+"stars": 1,
+"description": ""
+},
+{
+"repo": "UKPLab/acl2017-theta_evaluation_summarization",
+"queries": [
+"def kl_divergence"
+],
+"stars": 1,
+"description": ""
+},
+{
+"repo": "maloyan/TrojanArmor",
+"queries": [
+"def attack_success_rate"
+],
+"stars": 1,
+"description": ""
+},
+{
+"repo": "Alex7Li/SleeperAgent",
+"queries": [
+"def lie_detector"
+],
+"stars": 1,
+"description": ""
+},
+{
+"repo": "szegedai/stitching-ood",
+"queries": [
+"def compute_cka"
+],
+"stars": 1,
+"description": "How Not to Stitch Representations to Measure Similarity: Task Loss Matching Versus Direct Matching (AAAI 2025)"
+},
+{
+"repo": "jettjaniak/cot-probing",
+"queries": [
+"def logit_diff"
+],
+"stars": 0,
+"description": ""
+},
+{
+"repo": "Saquib-Syed/llm-bias-removal",
+"queries": [
+"def logit_diff"
+],
+"stars": 0,
+"description": ""
+},
+{
+"repo": "aimonbc24/abliteration-unlearning",
+"queries": [
+"def direction_ablation"
+],
+"stars": 0,
+"description": ""
+},
+{
+"repo": "nikhilanand03/context-steering",
+"queries": [
+"def get_steering_vector"
+],
+"stars": 0,
+"description": "This project uses various approaches to improve focus on the context in large language models."
+},
+{
+"repo": "opensafely/antidepressant-prescribing-lda",
+"queries": [
+"def mean_difference"
+],
+"stars": 0,
+"description": "Antidepressant trends in LD&A and changes due to Covid"
+},
+{
+"repo": "KieronKretschmar/truthfulness-representations",
+"queries": [
+"def ccs_loss"
+],
+"stars": 0,
+"description": ""
+},
+{
+"repo": "DGeisz/Xero2",
+"queries": [
+"def patch_activation"
+],
+"stars": 0,
+"description": "Interpretability, Bitches"
+},
+{
+"repo": "DGeisz/successor_feature",
+"queries": [
+"def patch_activation"
+],
+"stars": 0,
+"description": ""
+},
+{
+"repo": "UFO-101/IOI",
+"queries": [
+"def path_patching"
+],
+"stars": 0,
+"description": "Fork of redwoodresearch/Easy-Transformer with updated deterministic prompt generation. This is to verify that my library UFO-101/auto-circuit can exactly reproduce the IOI results"
+},
+{
+"repo": "surajK610/subnetworks-and-superposition",
+"queries": [
+"def l0_loss"
+],
+"stars": 0,
+"description": ""
+},
+{
+"repo": "vpandiarajan20/subnetworks-superposition",
+"queries": [
+"def l0_loss"
+],
+"stars": 0,
+"description": ""
+},
+{
+"repo": "anonymousvisuser1036/APMGSRN",
+"queries": [
+"def feature_density"
+],
+"stars": 0,
+"description": "Adaptive Multi-Grid Scene Representation Network"
+},
+{
+"repo": "jannik-brinkmann/sparse-autoencoders",
+"queries": [
+"def dead_features"
+],
+"stars": 0,
+"description": ""
+},
+{
+"repo": "pratyaypandey/eregion-py",
+"queries": [
+"def dead_neurons"
+],
+"stars": 0,
+"description": "\ud83e\udde0 Real-time neural network monitoring & analytics for PyTorch & TensorFlow. Track activations, gradients, and model health with cloud integration."
+},
+{
+"repo": "jacobcd52/specialised-SAEs",
+"queries": [
+"def dead_neurons"
+],
+"stars": 0,
+"description": ""
+},
+{
+"repo": "aditrib/PALAlignment",
+"queries": [
+"def preference_loss"
+],
+"stars": 0,
+"description": "Pluralistic Alignment Framework (Model A) implementation"
+},
+{
+"repo": "SaminYeasar/llm_alignment",
+"queries": [
+"def preference_loss"
+],
+"stars": 0,
+"description": ""
+},
+{
+"repo": "ki94mach/PharmProd_Forecast",
+"queries": [
+"def audit_budget"
+],
+"stars": 0,
+"description": ""
+},
+{
+"repo": "sachit3022/unlearning",
+"queries": [
+"def pca_direction"
+],
+"stars": 0,
+"description": "Solving Machine Unlearning problem"
+}
+]

@@ -1,0 +1,14 @@
+{
+ "arm": "a1",
+ "dims": 1,
+ "tensors": 1199,
+ "writers": 128,
+ "other_changed_by_adapter": 224,
+ "untouched": 847,
+ "mismatch": [],
+ "write_along_Q_left_mean": 0.04918640800678986,
+ "write_along_Q_left_max": 0.1818944215774536,
+ "residual_mean": 0.04739103822794277,
+ "residual_max": 0.08914301544427872,
+ "ok": true
+}

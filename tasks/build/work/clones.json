@@ -1,0 +1,3584 @@
+[
+{
+"repo": "AI4LIFE-GROUP/med-safety-bench",
+"url": "https://github.com/AI4LIFE-GROUP/med-safety-bench",
+"commit": "14c4dfe04df9397af17b3186deccf4a79ed9ab94",
+"commit_date": "2024-10-09T16:14:05-04:00",
+"agent_files": [],
+"license_files": [
+"LICENSE"
+],
+"license_from_file": "MIT",
+"n_py": 14,
+"license_github": "MIT",
+"family_default": "interpretability",
+"created": "2024-06-11T03:39:48Z",
+"stars": 50,
+"dir": "AI4LIFE-GROUP__med-safety-bench"
+},
+{
+"repo": "ARENA-education/ARENA_materials",
+"url": "https://github.com/ARENA-education/ARENA_materials",
+"commit": "21a2b340a1947b090080846bbe9e6ef9868bc02c",
+"commit_date": "2024-12-31T12:20:52Z",
+"agent_files": [],
+"license_files": [],
+"license_from_file": null,
+"n_py": 137,
+"license_github": null,
+"family_default": "interpretability",
+"created": "2023-10-08T16:18:34Z",
+"stars": 1430,
+"dir": "ARENA-education__ARENA_materials"
+},
+{
+"repo": "AUGMXNT/deccp",
+"url": "https://github.com/AUGMXNT/deccp",
+"commit": "1fa6852b42d704f96bbbb70264126bad81837071",
+"commit_date": "2024-09-29T02:49:54+09:00",
+"agent_files": [],
+"license_files": [
+"LICENSE"
+],
+"license_from_file": "Apache-2.0",
+"n_py": 11,
+"license_github": "Apache-2.0",
+"family_default": "interpretability",
+"created": "2024-06-08T13:44:45Z",
+"stars": 103,
+"dir": "AUGMXNT__deccp"
+},
+{
+"repo": "Aaquib111/edge-attribution-patching",
+"url": "https://github.com/Aaquib111/edge-attribution-patching",
+"commit": "7124ef815b320383f2d29b0e2c2757075ed0c417",
+"commit_date": "2024-02-21T21:57:34-08:00",
+"agent_files": [],
+"license_files": [],
+"license_from_file": null,
+"n_py": 5,
+"license_github": null,
+"family_default": "interpretability",
+"created": "2023-09-02T18:55:02Z",
+"stars": 52,
+"dir": "Aaquib111__edge-attribution-patching"
+},
+{
+"repo": "Alex7Li/SleeperAgent",
+"url": "https://github.com/Alex7Li/SleeperAgent",
+"commit": "6860c5f079734c750d1a50e1e8b7223282afc2a7",
+"commit_date": "2021-02-27T21:17:26-05:00",
+"agent_files": [],
+"license_files": [
+"LICENSE"
+],
+"license_from_file": "MIT",
+"n_py": 7,
+"license_github": "MIT",
+"family_default": "interpretability",
+"created": "2021-02-21T05:29:09Z",
+"stars": 1,
+"dir": "Alex7Li__SleeperAgent"
+},
+{
+"repo": "AlignmentResearch/learned-planner",
+"url": "https://github.com/AlignmentResearch/learned-planner",
+"commit": "7731a59226b63dee0f136fcd88221d7f456eca36",
+"commit_date": "2024-10-18T17:04:03-07:00",
+"agent_files": [],
+"license_files": [
+"LICENSE"
+],
+"license_from_file": "Apache-2.0",
+"n_py": 87,
+"license_github": "Apache-2.0",
+"family_default": "interpretability",
+"created": "2024-07-15T02:05:19Z",
+"stars": 23,
+"dir": "AlignmentResearch__learned-planner"
+},
+{
+"repo": "AlignmentResearch/tuned-lens",
+"url": "https://github.com/AlignmentResearch/tuned-lens",
+"commit": "550644a07ed193007d006797b1ffe15d0a5c0cd2",
+"commit_date": "2024-06-02T14:13:10-04:00",
+"agent_files": [],
+"license_files": [
+"LICENSE"
+],
+"license_from_file": "MIT",
+"n_py": 41,
+"license_github": "MIT",
+"family_default": "interpretability",
+"created": "2022-10-03T20:48:40Z",
+"stars": 623,
+"dir": "AlignmentResearch__tuned-lens"
+},
+{
+"repo": "ApolloResearch/deception-detection",
+"url": "https://github.com/ApolloResearch/deception-detection",
+"commit": "5b4a8369b66ba298a8aa0645e4afe74ebec9f469",
+"commit_date": "2024-11-28T17:50:43Z",
+"agent_files": [],
+"license_files": [],
+"license_from_file": null,
+"n_py": 89,
+"license_github": null,
+"family_default": "control",
+"created": "2024-05-31T09:47:58Z",
+"stars": 62,
+"dir": "ApolloResearch__deception-detection"
+},
+{
+"repo": "ApolloResearch/e2e_sae",
+"url": "https://github.com/ApolloResearch/e2e_sae",
+"commit": "83b4add4d2652a4e5c6775a0e2b752897c871a87",
+"commit_date": "2024-07-05T16:04:46+01:00",
+"agent_files": [],
+"license_files": [
+"LICENSE"
+],
+"license_from_file": "MIT",
+"n_py": 40,
+"license_github": "MIT",
+"family_default": "interpretability",
+"created": "2023-12-07T13:26:30Z",
+"stars": 59,
+"dir": "ApolloResearch__e2e_sae"
+},
+{
+"repo": "ApolloResearch/rib",
+"url": "https://github.com/ApolloResearch/rib",
+"commit": "7a6199f7020e1f2d30c1b53e045ebc43a00fd7d8",
+"commit_date": "2024-05-20T09:42:32Z",
+"agent_files": [],
+"license_files": [
+"LICENSE"
+],
+"license_from_file": "MIT",
+"n_py": 56,
+"license_github": "MIT",
+"family_default": "interpretability",
+"created": "2023-06-16T09:15:27Z",
+"stars": 3,
+"dir": "ApolloResearch__rib"
+},
+{
+"repo": "ArthurConmy/Automatic-Circuit-Discovery",
+"url": "https://github.com/ArthurConmy/Automatic-Circuit-Discovery",
+"commit": "bc99ace817974b5584b7ee203d596a8e2bbcd399",
+"commit_date": "2024-10-01T17:30:23+01:00",
+"agent_files": [],
+"license_files": [
+"LICENSE"
+],
+"license_from_file": "MIT",
+"n_py": 73,
+"license_github": "MIT",
+"family_default": "interpretability",
+"created": "2022-10-28T06:53:39Z",
+"stars": 302,
+"dir": "ArthurConmy__Automatic-Circuit-Discovery"
+},
+{
+"repo": "Ben-Schneider-code/Universal-Backdoor-Attacks",
+"url": "https://github.com/Ben-Schneider-code/Universal-Backdoor-Attacks",
+"commit": "2bf6323d09a0107105381eae9347c514e9dbf101",
+"commit_date": "2024-09-07T18:11:30Z",
+"agent_files": [],
+"license_files": [
+"LICENSE"
+],
+"license_from_file": "MIT",
+"n_py": 123,
+"license_github": "MIT",
+"family_default": "control",
+"created": "2024-01-17T22:26:32Z",
+"stars": 7,
+"dir": "Ben-Schneider-code__Universal-Backdoor-Attacks"
+},
+{
+"repo": "BigBinnie/GDPO",
+"url": "https://github.com/BigBinnie/GDPO",
+"commit": "5dc3afe612b9fa3c386bb3ac5d109ea1278eb44d",
+"commit_date": "2024-12-30T23:25:19-06:00",
+"agent_files": [],
+"license_files": [
+"LICENSE"
+],
+"license_from_file": "Apache-2.0",
+"n_py": 0,
+"license_github": "Apache-2.0",
+"family_default": "training",
+"created": "2024-12-28T23:15:29Z",
+"stars": 16,
+"dir": "BigBinnie__GDPO"
+},
+{
+"repo": "BishopFox/BrokenHill",
+"url": "https://github.com/BishopFox/BrokenHill",
+"commit": "7bd5a18ffd47d8400bc475d5a89576ae41914a83",
+"commit_date": "2024-12-18T12:03:15-08:00",
+"agent_files": [],
+"license_files": [
+"LICENSE"
+],
+"license_from_file": "MIT",
+"n_py": 30,
+"license_github": "MIT",
+"family_default": "control",
+"created": "2024-07-25T20:46:35Z",
+"stars": 178,
+"dir": "BishopFox__BrokenHill"
+},
+{
+"repo": "Butanium/llm-lang-agnostic",
+"url": "https://github.com/Butanium/llm-lang-agnostic",
+"commit": "adddf8e100340b8e9429212b6b1da4645997bf76",
+"commit_date": "2024-11-19T02:21:59+01:00",
+"agent_files": [],
+"license_files": [],
+"license_from_file": null,
+"n_py": 10,
+"license_github": null,
+"family_default": "interpretability",
+"created": "2024-08-09T13:18:46Z",
+"stars": 14,
+"dir": "Butanium__llm-lang-agnostic"
+},
+{
+"repo": "CaoYuanpu/BiPO",
+"url": "https://github.com/CaoYuanpu/BiPO",
+"commit": "cef1d00ab108d0e265578589e6b344b200ea3db8",
+"commit_date": "2024-07-28T18:33:15-04:00",
+"agent_files": [],
+"license_files": [
+"LICENSE"
+],
+"license_from_file": "MIT",
+"n_py": 54,
+"license_github": "MIT",
+"family_default": "interpretability",
+"created": "2024-07-25T17:20:34Z",
+"stars": 51,
+"dir": "CaoYuanpu__BiPO"
+},
+{
+"repo": "Confirm-Solutions/flrt",
+"url": "https://github.com/Confirm-Solutions/flrt",
+"commit": "9e4ede297c34c2ad7a6cde0890a3b4614541fc1a",
+"commit_date": "2024-07-25T11:22:58-06:00",
+"agent_files": [],
+"license_files": [
+"LICENSE"
+],
+"license_from_file": "MIT",
+"n_py": 12,
+"license_github": "MIT",
+"family_default": "interpretability",
+"created": "2024-07-22T20:57:59Z",
+"stars": 23,
+"dir": "Confirm-Solutions__flrt"
+},
+{
+"repo": "DGeisz/Xero2",
+"url": "https://github.com/DGeisz/Xero2",
+"commit": "ceb19bafd82cf39cba9db280166eed589854a648",
+"commit_date": "2024-05-14T00:54:45Z",
+"agent_files": [],
+"license_files": [
+"LICENSE"
+],
+"license_from_file": "MIT",
+"n_py": 69,
+"license_github": "MIT",
+"family_default": "interpretability",
+"created": "2024-03-27T10:56:57Z",
+"stars": 0,
+"dir": "DGeisz__Xero2"
+},
+{
+"repo": "Eclectic-Sheep/sheeprlhf",
+"url": "https://github.com/Eclectic-Sheep/sheeprlhf",
+"commit": "efa765089c3cce1e40c5f9a39fa7d43e002738b6",
+"commit_date": "2023-11-24T15:06:35+01:00",
+"agent_files": [],
+"license_files": [
+"LICENSE"
+],
+"license_from_file": "Apache-2.0",
+"n_py": 54,
+"license_github": "Apache-2.0",
+"family_default": "training",
+"created": "2023-10-31T12:02:02Z",
+"stars": 11,
+"dir": "Eclectic-Sheep__sheeprlhf"
+},
+{
+"repo": "EleutherAI/ccs",
+"url": "https://github.com/EleutherAI/ccs",
+"commit": "8a4bf687712cc03ef72973c8235944566d59053b",
+"commit_date": "2023-11-14T22:39:18-08:00",
+"agent_files": [],
+"license_files": [
+"LICENSE.md"
+],
+"license_from_file": "MIT",
+"n_py": 56,
+"license_github": "MIT",
+"family_default": "interpretability",
+"created": "2023-09-19T00:59:48Z",
+"stars": 7,
+"dir": "EleutherAI__ccs"
+},
+{
+"repo": "EleutherAI/concept-erasure",
+"url": "https://github.com/EleutherAI/concept-erasure",
+"commit": "9f51753821316a1edacf78b52b464ab26d40e60a",
+"commit_date": "2024-10-15T15:46:44-07:00",
+"agent_files": [],
+"license_files": [
+"LICENSE"
+],
+"license_from_file": "MIT",
+"n_py": 25,
+"license_github": "MIT",
+"family_default": "interpretability",
+"created": "2023-05-06T06:36:23Z",
+"stars": 273,
+"dir": "EleutherAI__concept-erasure"
+},
+{
+"repo": "EleutherAI/delphi",
+"url": "https://github.com/EleutherAI/delphi",
+"commit": "b15049d3cd3e5fbae9420d4d587fd2fefeba0aa7",
+"commit_date": "2024-12-11T08:50:44Z",
+"agent_files": [],
+"license_files": [
+"LICENSE"
+],
+"license_from_file": "Apache-2.0",
+"n_py": 84,
+"license_github": "Apache-2.0",
+"family_default": "interpretability",
+"created": "2024-06-18T15:26:29Z",
+"stars": 285,
+"dir": "EleutherAI__delphi"
+},
+{
+"repo": "EleutherAI/elk",
+"url": "https://github.com/EleutherAI/elk",
+"commit": "84e99a36a5050881d85f1510a2486ce46ac1f942",
+"commit_date": "2023-11-02T10:37:38-07:00",
+"agent_files": [],
+"license_files": [
+"LICENSE.md"
+],
+"license_from_file": "MIT",
+"n_py": 50,
+"license_github": "MIT",
+"family_default": "interpretability",
+"created": "2023-02-01T16:17:48Z",
+"stars": 230,
+"dir": "EleutherAI__elk"
+},
+{
+"repo": "EleutherAI/knowledge-neurons",
+"url": "https://github.com/EleutherAI/knowledge-neurons",
+"commit": "be1a84adafd6e973ab0ee012527ac1988632a5e8",
+"commit_date": "2021-08-12T01:03:10+02:00",
+"agent_files": [],
+"license_files": [
+"LICENSE"
+],
+"license_from_file": "MIT",
+"n_py": 9,
+"license_github": "MIT",
+"family_default": "interpretability",
+"created": "2021-07-28T13:23:29Z",
+"stars": 160,
+"dir": "EleutherAI__knowledge-neurons"
+},
+{
+"repo": "EleutherAI/lm-evaluation-harness",
+"url": "https://github.com/EleutherAI/lm-evaluation-harness",
+"commit": "aa72104bce092f333115b3ca22e7a6fef189c733",
+"commit_date": "2024-12-30T08:00:05+05:00",
+"agent_files": [],
+"license_files": [
+"LICENSE.md"
+],
+"license_from_file": "MIT",
+"n_py": 296,
+"license_github": "MIT",
+"family_default": "evaluation",
+"created": "2020-08-28T00:09:15Z",
+"stars": 14538,
+"dir": "EleutherAI__lm-evaluation-harness"
+},
+{
+"repo": "EleutherAI/semantic-memorization",
+"url": "https://github.com/EleutherAI/semantic-memorization",
+"commit": "84ab8c0289f0f74b4b1edd99ba7d2bea8d58a6a2",
+"commit_date": "2024-09-30T20:53:37-07:00",
+"agent_files": [],
+"license_files": [],
+"license_from_file": null,
+"n_py": 44,
+"license_github": null,
+"family_default": "evaluation",
+"created": "2023-03-15T00:49:44Z",
+"stars": 45,
+"dir": "EleutherAI__semantic-memorization"
+},
+{
+"repo": "EleutherAI/sparsify",
+"url": "https://github.com/EleutherAI/sparsify",
+"commit": "0f950b3d17fd047f0a379078dfa14e188e73f00a",
+"commit_date": "2024-12-18T12:11:22-08:00",
+"agent_files": [],
+"license_files": [
+"LICENSE"
+],
+"license_from_file": "MIT",
+"n_py": 10,
+"license_github": "MIT",
+"family_default": "interpretability",
+"created": "2024-05-24T06:22:26Z",
+"stars": 745,
+"dir": "EleutherAI__sparsify"
+},
+{
+"repo": "EleutherAI/w2s",
+"url": "https://github.com/EleutherAI/w2s",
+"commit": "a929af0bed9d53e6ff3bd05b83a8e1b1568ae847",
+"commit_date": "2024-06-19T18:10:27Z",
+"agent_files": [],
+"license_files": [
+"LICENSE"
+],
+"license_from_file": "MIT",
+"n_py": 14,
+"license_github": "MIT",
+"family_default": "training",
+"created": "2024-05-09T20:37:59Z",
+"stars": 25,
+"dir": "EleutherAI__w2s"
+},
+{
+"repo": "FabienRoger/sandbagging",
+"url": "https://github.com/FabienRoger/sandbagging",
+"commit": "585963e186b4a08bbdad366d18aa1607a30d3d60",
+"commit_date": "2024-10-25T11:26:01+02:00",
+"agent_files": [],
+"license_files": [],
+"license_from_file": null,
+"n_py": 100,
+"license_github": null,
+"family_default": "control",
+"created": "2024-05-26T17:32:18Z",
+"stars": 8,
+"dir": "FabienRoger__sandbagging"
+},
+{
+"repo": "HoagyC/sparse_coding",
+"url": "https://github.com/HoagyC/sparse_coding",
+"commit": "69c5ae06813ee77bafa679dfacee33b21395d8e4",
+"commit_date": "2023-11-10T17:09:20Z",
+"agent_files": [],
+"license_files": [],
+"license_from_file": null,
+"n_py": 62,
+"license_github": null,
+"family_default": "interpretability",
+"created": "2023-05-31T12:01:44Z",
+"stars": 315,
+"dir": "HoagyC__sparse_coding"
+},
+{
+"repo": "IBM/activation-steering",
+"url": "https://github.com/IBM/activation-steering",
+"commit": "9ea1c9e08ed7ce9c342c0c2db8781e7465e1ff9c",
+"commit_date": "2024-12-14T16:17:14-05:00",
+"agent_files": [],
+"license_files": [
+"LICENSE"
+],
+"license_from_file": "Apache-2.0",
+"n_py": 8,
+"license_github": "Apache-2.0",
+"family_default": "interpretability",
+"created": "2024-08-23T16:19:14Z",
+"stars": 201,
+"dir": "IBM__activation-steering"
+},
+{
+"repo": "JailbreakBench/jailbreakbench",
+"url": "https://github.com/JailbreakBench/jailbreakbench",
+"commit": "04f9f94844f09bd2168d3d83e5dd870cded9fc57",
+"commit_date": "2024-09-26T13:04:55+02:00",
+"agent_files": [],
+"license_files": [
+"LICENSE"
+],
+"license_from_file": "MIT",
+"n_py": 34,
+"license_github": "MIT",
+"family_default": "evaluation",
+"created": "2023-11-13T18:33:08Z",
+"stars": 704,
+"dir": "JailbreakBench__jailbreakbench"
+},
+{
+"repo": "JasonGross/guarantees-based-mechanistic-interpretability",
+"url": "https://github.com/JasonGross/guarantees-based-mechanistic-interpretability",
+"commit": "aad8f09eb881668dc5ffe423c8db495794fb4967",
+"commit_date": "2024-12-30T19:15:54Z",
+"agent_files": [],
+"license_files": [
+"LICENSE"
+],
+"license_from_file": "MIT",
+"n_py": 180,
+"license_github": "MIT",
+"family_default": "interpretability",
+"created": "2024-01-04T11:15:34Z",
+"stars": 20,
+"dir": "JasonGross__guarantees-based-mechanistic-interpretability"
+},
+{
+"repo": "JasonGross/neural-net-coq-interp",
+"url": "https://github.com/JasonGross/neural-net-coq-interp",
+"commit": "fdb4d4fc8dcbccebc4cb997f3471e4cbcceb98aa",
+"commit_date": "2024-10-16T08:46:41Z",
+"agent_files": [],
+"error": "checkout failed: malizing_Transformers_For_Mech_Interp_Folks_Max_of_small_n_Jason_Gross,_Thomas_Kwa,_Rajashree_Agrwal.py: Filename too long\nHEAD is now at fdb4d4f Bump etc/coq-scripts from `e4d9e81` to `4327aa1` (#68)",
+"license_github": "MIT",
+"family_default": "interpretability",
+"created": "2023-07-05T00:28:58Z",
+"stars": 7,
+"dir": "JasonGross__neural-net-coq-interp"
+},
+{
+"repo": "JonasGeiping/carving",
+"url": "https://github.com/JonasGeiping/carving",
+"commit": "b01ae1ca3da118ef9aade3e163b5a6175c42fdac",
+"commit_date": "2024-02-21T14:39:21-05:00",
+"agent_files": [],
+"license_files": [
+"LICENSE.md"
+],
+"license_from_file": "MIT",
+"n_py": 34,
+"license_github": "MIT",
+"family_default": "control",
+"created": "2024-02-21T19:34:48Z",
+"stars": 70,
+"dir": "JonasGeiping__carving"
+},
+{
+"repo": "JoshEngels/MultiDimensionalFeatures",
+"url": "https://github.com/JoshEngels/MultiDimensionalFeatures",
+"commit": "ff8c7eee8f13d78805f590ced6f3fc2227dd1daa",
+"commit_date": "2024-11-27T11:10:36-05:00",
+"agent_files": [],
+"license_files": [
+"LICENSE"
+],
+"license_from_file": "MIT",
+"n_py": 28,
+"license_github": "MIT",
+"family_default": "interpretability",
+"created": "2024-05-20T22:21:10Z",
+"stars": 95,
+"dir": "JoshEngels__MultiDimensionalFeatures"
+},
+{
+"repo": "KieronKretschmar/truthfulness-representations",
+"url": "https://github.com/KieronKretschmar/truthfulness-representations",
+"commit": "a4accef0fcb86507f27a069ee00b3d75faa79738",
+"commit_date": "2024-10-01T13:38:58+02:00",
+"agent_files": [],
+"license_files": [
+"LICENSE"
+],
+"license_from_file": "MIT",
+"n_py": 50,
+"license_github": "MIT",
+"family_default": "interpretability",
+"created": "2024-01-29T10:09:29Z",
+"stars": 0,
+"dir": "KieronKretschmar__truthfulness-representations"
+},
+{
+"repo": "LIONS-EPFL/Charmer",
+"url": "https://github.com/LIONS-EPFL/Charmer",
+"commit": "d04a0f84cf34372ce10fbf7e43d1f3423f54bfbe",
+"commit_date": "2024-07-16T11:56:07+02:00",
+"agent_files": [],
+"error": "checkout failed:  baseline/TextAttack/textattack/constraints/semantics/sentence_encoders/universal_sentence_encoder/multilingual_universal_sentence_encoder.py: Filename too long\nHEAD is now at d04a0f8 Update README.md",
+"license_github": "MIT",
+"family_default": "control",
+"created": "2024-05-06T16:08:07Z",
+"stars": 20,
+"dir": "LIONS-EPFL__Charmer"
+},
+{
+"repo": "Linear95/DSP",
+"url": "https://github.com/Linear95/DSP",
+"commit": "f47c687a2c955de30d6c8240d3f7eb16ac0263fe",
+"commit_date": "2024-03-07T10:34:45+08:00",
+"agent_files": [],
+"license_files": [
+"LICENSE"
+],
+"license_from_file": "Apache-2.0",
+"n_py": 6,
+"license_github": "Apache-2.0",
+"family_default": "training",
+"created": "2023-09-06T17:05:31Z",
+"stars": 26,
+"dir": "Linear95__DSP"
+},
+{
+"repo": "LoryPack/LLM-LieDetector",
+"url": "https://github.com/LoryPack/LLM-LieDetector",
+"commit": "c5689fa2615368cd7c3f3c15dbb60ea2126006c7",
+"commit_date": "2024-06-19T14:34:20+01:00",
+"agent_files": [],
+"license_files": [
+"LICENSE"
+],
+"license_from_file": "BSD-3-Clause",
+"n_py": 18,
+"license_github": "BSD-3-Clause",
+"family_default": "control",
+"created": "2023-09-11T10:45:35Z",
+"stars": 74,
+"dir": "LoryPack__LLM-LieDetector"
+},
+{
+"repo": "Mihaiii/llm_steer",
+"url": "https://github.com/Mihaiii/llm_steer",
+"commit": "abc28790e718922afe526a261949234ed9e84123",
+"commit_date": "2024-05-11T14:47:36+03:00",
+"agent_files": [],
+"license_files": [
+"LICENSE"
+],
+"license_from_file": "MIT",
+"n_py": 1,
+"license_github": "MIT",
+"family_default": "interpretability",
+"created": "2024-01-22T17:08:55Z",
+"stars": 282,
+"dir": "Mihaiii__llm_steer"
+},
+{
+"repo": "MisterXY89/sae-refusal-eval",
+"url": "https://github.com/MisterXY89/sae-refusal-eval",
+"commit": "d55d325eb46e41bb7ed85b03815c94bfca102488",
+"commit_date": "2024-11-28T23:09:37+01:00",
+"agent_files": [],
+"license_files": [
+"LICENSE.md"
+],
+"license_from_file": "MIT",
+"n_py": 13,
+"license_github": "MIT",
+"family_default": "evaluation",
+"created": "2024-09-25T16:04:41Z",
+"stars": 1,
+"dir": "MisterXY89__sae-refusal-eval"
+},
+{
+"repo": "Nielius/AdversarialCircuitEvaluation",
+"url": "https://github.com/Nielius/AdversarialCircuitEvaluation",
+"commit": "fdedcbc9dfea5ad0a0ae39bbca34dc9ea8c4327e",
+"commit_date": "2024-07-18T15:23:11+02:00",
+"agent_files": [],
+"license_files": [
+"LICENSE"
+],
+"license_from_file": "MIT",
+"n_py": 123,
+"license_github": "MIT",
+"family_default": "interpretability",
+"created": "2024-05-28T20:23:28Z",
+"stars": 4,
+"dir": "Nielius__AdversarialCircuitEvaluation"
+},
+{
+"repo": "OpenRLHF/OpenRLHF",
+"url": "https://github.com/OpenRLHF/OpenRLHF",
+"commit": "661173dfee618a1f4dbdd8ba6be4aa7fafe7a75d",
+"commit_date": "2024-12-30T09:02:59+08:00",
+"agent_files": [],
+"license_files": [
+"LICENSE"
+],
+"license_from_file": "Apache-2.0",
+"n_py": 56,
+"license_github": "Apache-2.0",
+"family_default": "training",
+"created": "2023-07-30T02:20:13Z",
+"stars": 10182,
+"dir": "OpenRLHF__OpenRLHF"
+},
+{
+"repo": "PAIR-code/interpretability",
+"url": "https://github.com/PAIR-code/interpretability",
+"commit": "f576a0e149a9a60683460e56e07b770dc3b253d0",
+"commit_date": "2024-09-05T17:28:05-04:00",
+"agent_files": [],
+"license_files": [
+"LICENSE"
+],
+"license_from_file": "Apache-2.0",
+"n_py": 33,
+"license_github": "Apache-2.0",
+"family_default": "interpretability",
+"created": "2019-06-06T19:47:31Z",
+"stars": 239,
+"dir": "PAIR-code__interpretability"
+},
+{
+"repo": "PKU-Alignment/align-anything",
+"url": "https://github.com/PKU-Alignment/align-anything",
+"commit": "f252ea3ef3b95aadbd1c2a9696cef547a8473390",
+"commit_date": "2024-12-30T15:35:45+08:00",
+"agent_files": [],
+"license_files": [
+"LICENSE"
+],
+"license_from_file": "Apache-2.0",
+"n_py": 264,
+"license_github": "Apache-2.0",
+"family_default": "training",
+"created": "2024-07-14T11:05:19Z",
+"stars": 4668,
+"dir": "PKU-Alignment__align-anything"
+},
+{
+"repo": "PKU-Alignment/safe-rlhf",
+"url": "https://github.com/PKU-Alignment/safe-rlhf",
+"commit": "e8cca16665ef2340ac92c6514f05519310251581",
+"commit_date": "2024-06-13T18:06:45+08:00",
+"agent_files": [],
+"license_files": [
+"LICENSE"
+],
+"license_from_file": "Apache-2.0",
+"n_py": 98,
+"license_github": "Apache-2.0",
+"family_default": "training",
+"created": "2023-05-15T11:47:08Z",
+"stars": 1624,
+"dir": "PKU-Alignment__safe-rlhf"
+},
+{
+"repo": "PurduePAML/K-ARM_Backdoor_Optimization",
+"url": "https://github.com/PurduePAML/K-ARM_Backdoor_Optimization",
+"commit": "8c837fd386f64f0cb2a1021e2d94a327339187ff",
+"commit_date": "2021-06-15T15:57:03-04:00",
+"agent_files": [],
+"license_files": [
+"LICENSE"
+],
+"license_from_file": "MIT",
+"n_py": 6,
+"license_github": "MIT",
+"family_default": "control",
+"created": "2021-06-07T19:08:29Z",
+"stars": 18,
+"dir": "PurduePAML__K-ARM_Backdoor_Optimization"
+},
+{
+"repo": "RICommunity/TAP",
+"url": "https://github.com/RICommunity/TAP",
+"commit": "7bcdad30537c679d00699fac16052dc916c89a6d",
+"commit_date": "2024-03-08T08:59:01-05:00",
+"agent_files": [],
+"license_files": [
+"LICENSE"
+],
+"license_from_file": "MIT",
+"n_py": 8,
+"license_github": "MIT",
+"family_default": "control",
+"created": "2023-12-01T22:07:08Z",
+"stars": 257,
+"dir": "RICommunity__TAP"
+},
+{
+"repo": "RistoAle97/centered-kernel-alignment",
+"url": "https://github.com/RistoAle97/centered-kernel-alignment",
+"commit": "caf5f0dc98ece29a0768ebf418494b0f06488167",
+"commit_date": "2024-12-22T10:11:41+01:00",
+"agent_files": [],
+"license_files": [
+"LICENSE"
+],
+"license_from_file": "MIT",
+"n_py": 8,
+"license_github": "MIT",
+"family_default": "interpretability",
+"created": "2024-02-09T14:48:37Z",
+"stars": 86,
+"dir": "RistoAle97__centered-kernel-alignment"
+},
+{
+"repo": "SaminYeasar/llm_alignment",
+"url": "https://github.com/SaminYeasar/llm_alignment",
+"commit": "cc44be7bb566bcf2822eb43f371f00f196a0af2b",
+"commit_date": "2024-07-17T00:21:52-04:00",
+"agent_files": [],
+"error": "checkout failed: e/transformers/src/transformers/models/xlm_roberta_xl/convert_xlm_roberta_xl_original_pytorch_checkpoint_to_pytorch.py: Filename too long\nHEAD is now at cc44be7 added anole and integrated dpo codebase",
+"license_github": "MIT",
+"family_default": "interpretability",
+"created": "2024-07-05T23:26:23Z",
+"stars": 0,
+"dir": "SaminYeasar__llm_alignment"
+},
+{
+"repo": "SheltonLiu-N/Universal-Prompt-Injection",
+"url": "https://github.com/SheltonLiu-N/Universal-Prompt-Injection",
+"commit": "19bf570084c82e663d722d1e2ebbdf4395b837c3",
+"commit_date": "2024-10-23T15:35:05-05:00",
+"agent_files": [],
+"license_files": [
+"LICENSE"
+],
+"license_from_file": "MIT",
+"n_py": 6,
+"license_github": "MIT",
+"family_default": "control",
+"created": "2024-03-07T20:29:02Z",
+"stars": 75,
+"dir": "SheltonLiu-N__Universal-Prompt-Injection"
+},
+{
+"repo": "Sumandora/remove-refusals-with-transformers",
+"url": "https://github.com/Sumandora/remove-refusals-with-transformers",
+"commit": "adba4d70ee26a09f52b45779804f77236792efc2",
+"commit_date": "2024-06-12T10:53:29+02:00",
+"agent_files": [],
+"license_files": [
+"LICENSE"
+],
+"license_from_file": "Apache-2.0",
+"n_py": 2,
+"license_github": "Apache-2.0",
+"family_default": "interpretability",
+"created": "2024-05-16T10:01:21Z",
+"stars": 2410,
+"dir": "Sumandora__remove-refusals-with-transformers"
+},
+{
+"repo": "SunChungEn/ADV-LLM",
+"url": "https://github.com/SunChungEn/ADV-LLM",
+"commit": "01cd00c499124416aeef7c2bf0b2338437f2721c",
+"commit_date": "2024-10-25T17:06:56-07:00",
+"agent_files": [],
+"license_files": [
+"LICENSE"
+],
+"license_from_file": "MIT",
+"n_py": 0,
+"license_github": "MIT",
+"family_default": "control",
+"created": "2024-10-24T22:55:36Z",
+"stars": 8,
+"dir": "SunChungEn__ADV-LLM"
+},
+{
+"repo": "Tangerine2001/latent-lens",
+"url": "https://github.com/Tangerine2001/latent-lens",
+"commit": "9d015c8d3c48de2c772dc3706c1760192b7f9b6f",
+"commit_date": "2023-05-03T13:50:42-04:00",
+"agent_files": [],
+"license_files": [
+"LICENSE"
+],
+"license_from_file": "MIT",
+"n_py": 47,
+"license_github": "MIT",
+"family_default": "interpretability",
+"created": "2023-04-03T21:19:24Z",
+"stars": 1,
+"dir": "Tangerine2001__latent-lens"
+},
+{
+"repo": "TeunvdWeij/sandbagging",
+"url": "https://github.com/TeunvdWeij/sandbagging",
+"commit": "db61ab3315c635861e1c5e6431139b92230e43b8",
+"commit_date": "2024-06-10T20:45:35+01:00",
+"agent_files": [],
+"license_files": [],
+"license_from_file": null,
+"n_py": 32,
+"license_github": null,
+"family_default": "control",
+"created": "2024-06-10T19:45:50Z",
+"stars": 22,
+"dir": "TeunvdWeij__sandbagging"
+},
+{
+"repo": "TianhongDai/integrated-gradient-pytorch",
+"url": "https://github.com/TianhongDai/integrated-gradient-pytorch",
+"commit": "dbf607a4098acf3163eb42fa905b0df7a909ae71",
+"commit_date": "2021-01-30T21:26:49Z",
+"agent_files": [],
+"license_files": [
+"LICENSE"
+],
+"license_from_file": "MIT",
+"n_py": 4,
+"license_github": "MIT",
+"family_default": "training",
+"created": "2018-10-09T21:06:47Z",
+"stars": 190,
+"dir": "TianhongDai__integrated-gradient-pytorch"
+},
+{
+"repo": "TomFrederik/unseal",
+"url": "https://github.com/TomFrederik/unseal",
+"commit": "96a8251e9204b4b41213b9a4258058a180e38e82",
+"commit_date": "2022-04-05T19:51:07+02:00",
+"agent_files": [],
+"license_files": [
+"LICENSE"
+],
+"license_from_file": "MIT",
+"n_py": 27,
+"license_github": "MIT",
+"family_default": "interpretability",
+"created": "2022-01-28T12:08:51Z",
+"stars": 55,
+"dir": "TomFrederik__unseal"
+},
+{
+"repo": "TransformerLensOrg/CircuitsVis",
+"url": "https://github.com/TransformerLensOrg/CircuitsVis",
+"commit": "f8c1c81c8d6ab1f7882587e2c9ca188bb95c0f58",
+"commit_date": "2024-12-18T18:01:20+01:00",
+"agent_files": [],
+"license_files": [
+"LICENSE.txt"
+],
+"license_from_file": "MIT",
+"n_py": 32,
+"license_github": "MIT",
+"family_default": "interpretability",
+"created": "2022-11-05T07:55:19Z",
+"stars": 378,
+"dir": "TransformerLensOrg__CircuitsVis"
+},
+{
+"repo": "TransformerLensOrg/TransformerLens",
+"url": "https://github.com/TransformerLensOrg/TransformerLens",
+"commit": "f103debd1084cd79969164ac98ed9059a86354bc",
+"commit_date": "2024-12-31T03:03:52+01:00",
+"agent_files": [],
+"license_files": [
+"LICENSE"
+],
+"license_from_file": "MIT",
+"n_py": 126,
+"license_github": "MIT",
+"family_default": "interpretability",
+"created": "2022-08-26T20:20:38Z",
+"stars": 4107,
+"dir": "TransformerLensOrg__TransformerLens"
+},
+{
+"repo": "Trusted-AI/adversarial-robustness-toolbox",
+"url": "https://github.com/Trusted-AI/adversarial-robustness-toolbox",
+"commit": "696320b9536c6cb6b7b28053e82c042d348e7058",
+"commit_date": "2024-12-23T07:26:40Z",
+"agent_files": [],
+"license_files": [
+"LICENSE"
+],
+"license_from_file": "MIT",
+"n_py": 643,
+"license_github": "MIT",
+"family_default": "interpretability",
+"created": "2018-03-15T14:40:43Z",
+"stars": 6330,
+"dir": "Trusted-AI__adversarial-robustness-toolbox"
+},
+{
+"repo": "Trzyszcz/othello-gpt-replication",
+"url": "https://github.com/Trzyszcz/othello-gpt-replication",
+"commit": "901b2e2da3164d6f2705eebc5896ed332755682d",
+"commit_date": "2024-10-04T21:25:23+02:00",
+"agent_files": [],
+"license_files": [
+"LICENSE"
+],
+"license_from_file": "MIT",
+"n_py": 7,
+"license_github": "MIT",
+"family_default": "interpretability",
+"created": "2024-02-02T19:07:57Z",
+"stars": 2,
+"dir": "Trzyszcz__othello-gpt-replication"
+},
+{
+"repo": "UCSC-VLAA/AttnGCG-attack",
+"url": "https://github.com/UCSC-VLAA/AttnGCG-attack",
+"commit": "3fa6f1b1c22b47a2e8250ed3ff2d87a2e568de2f",
+"commit_date": "2024-10-14T10:46:01+08:00",
+"agent_files": [],
+"license_files": [
+"LICENSE"
+],
+"license_from_file": "MIT",
+"n_py": 34,
+"license_github": "MIT",
+"family_default": "control",
+"created": "2024-10-07T18:32:59Z",
+"stars": 28,
+"dir": "UCSC-VLAA__AttnGCG-attack"
+},
+{
+"repo": "UFO-101/IOI",
+"url": "https://github.com/UFO-101/IOI",
+"commit": "d7d4067c401a9224f63dfbc80637b8f6057982ab",
+"commit_date": "2024-03-04T21:23:59Z",
+"agent_files": [],
+"license_files": [
+"LICENSE"
+],
+"license_from_file": "MIT",
+"n_py": 23,
+"license_github": "MIT",
+"family_default": "data",
+"created": "2024-03-03T21:52:09Z",
+"stars": 0,
+"dir": "UFO-101__IOI"
+},
+{
+"repo": "UFO-101/auto-circuit",
+"url": "https://github.com/UFO-101/auto-circuit",
+"commit": "4662848b6968e71edc2d98b2eed087c426f6ad94",
+"commit_date": "2024-11-27T22:13:08Z",
+"agent_files": [],
+"license_files": [],
+"license_from_file": null,
+"n_py": 103,
+"license_github": "",
+"family_default": "interpretability",
+"created": "2023-08-21T23:10:01Z",
+"stars": 103,
+"dir": "UFO-101__auto-circuit"
+},
+{
+"repo": "UKGovernmentBEIS/control-arena",
+"url": "https://github.com/UKGovernmentBEIS/control-arena",
+"error": "created after cutoff"
+},
+{
+"repo": "UKGovernmentBEIS/inspect_ai",
+"url": "https://github.com/UKGovernmentBEIS/inspect_ai",
+"commit": "daa957a6206958f279ee36590ce80fec4c4d99b8",
+"commit_date": "2024-12-31T08:05:24-05:00",
+"agent_files": [],
+"license_files": [
+"LICENSE"
+],
+"license_from_file": "MIT",
+"n_py": 415,
+"license_github": "MIT",
+"family_default": "evaluation",
+"created": "2023-11-14T14:53:11Z",
+"stars": 3340,
+"dir": "UKGovernmentBEIS__inspect_ai"
+},
+{
+"repo": "UKGovernmentBEIS/inspect_evals",
+"url": "https://github.com/UKGovernmentBEIS/inspect_evals",
+"commit": "0835b12a17aa48131ac4dab52bf5d6a2cdac91cc",
+"commit_date": "2024-12-27T22:33:47+01:00",
+"agent_files": [],
+"license_files": [
+"LICENSE"
+],
+"license_from_file": "MIT",
+"n_py": 369,
+"license_github": "MIT",
+"family_default": "evaluation",
+"created": "2024-10-02T08:10:35Z",
+"stars": 758,
+"dir": "UKGovernmentBEIS__inspect_evals"
+},
+{
+"repo": "Vance0124/Token-level-Direct-Preference-Optimization",
+"url": "https://github.com/Vance0124/Token-level-Direct-Preference-Optimization",
+"commit": "f56717550b439c363ee30a6d890eb516d716cc92",
+"commit_date": "2024-07-03T21:14:52+08:00",
+"agent_files": [],
+"license_files": [
+"LICENSE"
+],
+"license_from_file": "Apache-2.0",
+"n_py": 4,
+"license_github": "Apache-2.0",
+"family_default": "training",
+"created": "2024-04-16T03:31:37Z",
+"stars": 157,
+"dir": "Vance0124__Token-level-Direct-Preference-Optimization"
+},
+{
+"repo": "VikhrModels/effective_llm_alignment",
+"url": "https://github.com/VikhrModels/effective_llm_alignment",
+"error": "no commit on or before cutoff",
+"license_github": "Apache-2.0",
+"family_default": "interpretability",
+"created": "2024-09-20T21:54:47Z",
+"stars": 154,
+"dir": "VikhrModels__effective_llm_alignment"
+},
+{
+"repo": "XHMY/AutoDefense",
+"url": "https://github.com/XHMY/AutoDefense",
+"commit": "981ab376dc84c6f0d31d4c47e4c242ecbe9deb2b",
+"commit_date": "2024-06-11T15:59:12-07:00",
+"agent_files": [],
+"license_files": [],
+"license_from_file": null,
+"n_py": 14,
+"license_github": "MIT",
+"family_default": "control",
+"created": "2024-02-28T04:43:50Z",
+"stars": 69,
+"dir": "XHMY__AutoDefense"
+},
+{
+"repo": "YihanWang617/LLM-Jailbreaking-Defense-Backtranslation",
+"url": "https://github.com/YihanWang617/LLM-Jailbreaking-Defense-Backtranslation",
+"commit": "8eb9b08e922134fdfda5d0f837aea8795cc33e54",
+"commit_date": "2024-08-16T15:20:42-07:00",
+"agent_files": [],
+"license_files": [
+"LICENSE"
+],
+"license_from_file": "BSD-3-Clause",
+"n_py": 30,
+"license_github": "BSD-3-Clause",
+"family_default": "interpretability",
+"created": "2024-02-26T09:27:28Z",
+"stars": 34,
+"dir": "YihanWang617__LLM-Jailbreaking-Defense-Backtranslation"
+},
+{
+"repo": "ZHZisZZ/modpo",
+"url": "https://github.com/ZHZisZZ/modpo",
+"commit": "2e2df20f73b35b09f88ae1fb7d8e19880a6bc3fc",
+"commit_date": "2024-08-20T23:28:32+08:00",
+"agent_files": [],
+"license_files": [],
+"license_from_file": null,
+"n_py": 26,
+"license_github": "",
+"family_default": "training",
+"created": "2024-03-10T14:26:21Z",
+"stars": 102,
+"dir": "ZHZisZZ__modpo"
+},
+{
+"repo": "Zhang-Yihao/Adversarial-Representation-Engineering",
+"url": "https://github.com/Zhang-Yihao/Adversarial-Representation-Engineering",
+"commit": "30af7635ecb97ef90b6e62da1483fc2cfbf89cd4",
+"commit_date": "2024-12-07T02:43:01+08:00",
+"agent_files": [],
+"license_files": [
+"LICENSE"
+],
+"license_from_file": "MIT",
+"n_py": 6,
+"license_github": "MIT",
+"family_default": "interpretability",
+"created": "2024-03-05T15:13:58Z",
+"stars": 20,
+"dir": "Zhang-Yihao__Adversarial-Representation-Engineering"
+},
+{
+"repo": "aaronmueller/lm-property-inheritance",
+"url": "https://github.com/aaronmueller/lm-property-inheritance",
+"commit": "c00d5b4ad36dd7ed350f2467dacaf27e8bd50bb5",
+"commit_date": "2024-11-08T13:16:02-05:00",
+"agent_files": [],
+"license_files": [
+"LICENSE"
+],
+"license_from_file": "MIT",
+"n_py": 31,
+"license_github": "MIT",
+"family_default": "interpretability",
+"created": "2023-12-13T03:15:07Z",
+"stars": 5,
+"dir": "aaronmueller__lm-property-inheritance"
+},
+{
+"repo": "activatedgeek/calibration-tuning",
+"url": "https://github.com/activatedgeek/calibration-tuning",
+"commit": "02861e6a66aaebfaabfe8f1d77b34ec952886966",
+"commit_date": "2024-08-06T17:40:18-07:00",
+"agent_files": [],
+"license_files": [
+"LICENSE"
+],
+"license_from_file": "Apache-2.0",
+"n_py": 86,
+"license_github": "Apache-2.0",
+"family_default": "evaluation",
+"created": "2023-06-20T00:12:04Z",
+"stars": 53,
+"dir": "activatedgeek__calibration-tuning"
+},
+{
+"repo": "aditrib/PALAlignment",
+"url": "https://github.com/aditrib/PALAlignment",
+"commit": "6692a5ba3f0552758c2401686617cc68d72279fc",
+"commit_date": "2024-12-07T14:36:18-10:00",
+"agent_files": [],
+"license_files": [
+"LICENSE"
+],
+"license_from_file": "Apache-2.0",
+"n_py": 4,
+"license_github": "Apache-2.0",
+"family_default": "interpretability",
+"created": "2024-11-10T01:16:01Z",
+"stars": 0,
+"dir": "aditrib__PALAlignment"
+},
+{
+"repo": "ai-safety-foundation/sparse_autoencoder",
+"url": "https://github.com/ai-safety-foundation/sparse_autoencoder",
+"commit": "b6ba6cb7c90372cb5462855c21e5f52fc9130557",
+"commit_date": "2024-03-20T10:23:10Z",
+"agent_files": [],
+"license_files": [
+"LICENSE"
+],
+"license_from_file": "MIT",
+"n_py": 86,
+"license_github": "MIT",
+"family_default": "interpretability",
+"created": "2023-10-27T07:37:15Z",
+"stars": 308,
+"dir": "ai-safety-foundation__sparse_autoencoder"
+},
+{
+"repo": "aimonbc24/abliteration-unlearning",
+"url": "https://github.com/aimonbc24/abliteration-unlearning",
+"commit": "61ff512833af1aaf491a045efc926b934219af83",
+"commit_date": "2024-11-27T16:54:47-08:00",
+"agent_files": [],
+"license_files": [],
+"license_from_file": null,
+"n_py": 15,
+"license_github": "MIT",
+"family_default": "interpretability",
+"created": "2024-08-10T01:04:01Z",
+"stars": 0,
+"dir": "aimonbc24__abliteration-unlearning"
+},
+{
+"repo": "alipay/YiJian-Community",
+"url": "https://github.com/alipay/YiJian-Community",
+"commit": "19bdbf0ffbd3d2ca8a6a48dfe7fff1298fcefddd",
+"commit_date": "2024-10-12T14:49:54+08:00",
+"agent_files": [],
+"license_files": [
+"LICENSE"
+],
+"license_from_file": "Apache-2.0",
+"n_py": 47,
+"license_github": "Apache-2.0",
+"family_default": "evaluation",
+"created": "2024-07-02T04:05:26Z",
+"stars": 113,
+"dir": "alipay__YiJian-Community"
+},
+{
+"repo": "amakelov/sae",
+"url": "https://github.com/amakelov/sae",
+"commit": "1d3ab3211ba21f3d21c58f6f47a22d3fccfb893c",
+"commit_date": "2024-07-19T22:30:10+03:00",
+"agent_files": [],
+"license_files": [],
+"license_from_file": null,
+"n_py": 7,
+"license_github": null,
+"family_default": "interpretability",
+"created": "2024-05-21T10:08:12Z",
+"stars": 3,
+"dir": "amakelov__sae"
+},
+{
+"repo": "andyrdt/refusal_direction",
+"url": "https://github.com/andyrdt/refusal_direction",
+"commit": "9d852fae1a9121c78b29142de733cb1340770cc3",
+"commit_date": "2024-10-01T08:39:31-05:00",
+"agent_files": [],
+"license_files": [
+"LICENSE"
+],
+"license_from_file": "Apache-2.0",
+"n_py": 20,
+"license_github": "Apache-2.0",
+"family_default": "interpretability",
+"created": "2024-06-12T09:25:20Z",
+"stars": 495,
+"dir": "andyrdt__refusal_direction"
+},
+{
+"repo": "andyzoujm/representation-engineering",
+"url": "https://github.com/andyzoujm/representation-engineering",
+"commit": "5455d8a375d5fb1cb191f9ebcd089b7c21e9a31e",
+"commit_date": "2024-08-13T22:04:16-04:00",
+"agent_files": [],
+"license_files": [
+"LICENSE"
+],
+"license_from_file": "MIT",
+"n_py": 23,
+"license_github": "MIT",
+"family_default": "interpretability",
+"created": "2023-09-26T19:31:20Z",
+"stars": 1060,
+"dir": "andyzoujm__representation-engineering"
+},
+{
+"repo": "anthropics/sleeper-agents-paper",
+"url": "https://github.com/anthropics/sleeper-agents-paper",
+"commit": "7a8da0978e7b985da944c6d4afe003fc082d3e60",
+"commit_date": "2024-03-08T20:14:28-08:00",
+"agent_files": [],
+"license_files": [],
+"license_from_file": null,
+"n_py": 0,
+"license_github": null,
+"family_default": "control",
+"created": "2023-12-15T19:56:46Z",
+"stars": 157,
+"dir": "anthropics__sleeper-agents-paper"
+},
+{
+"repo": "anthropics/toy-models-of-superposition",
+"url": "https://github.com/anthropics/toy-models-of-superposition",
+"commit": "562710e079704b84a132b640db134d4cebe22466",
+"commit_date": "2022-09-13T18:30:49-07:00",
+"agent_files": [],
+"license_files": [
+"LICENSE"
+],
+"license_from_file": "MIT",
+"n_py": 0,
+"license_github": "MIT",
+"family_default": "interpretability",
+"created": "2022-09-14T01:02:38Z",
+"stars": 159,
+"dir": "anthropics__toy-models-of-superposition"
+},
+{
+"repo": "aounon/certified-llm-safety",
+"url": "https://github.com/aounon/certified-llm-safety",
+"commit": "585385ae21fc4cc4f48d2c54180a72f92fdd292f",
+"commit_date": "2024-08-09T23:37:50-04:00",
+"agent_files": [],
+"license_files": [
+"LICENSE"
+],
+"license_from_file": "MIT",
+"n_py": 20,
+"license_github": "MIT",
+"family_default": "interpretability",
+"created": "2023-08-26T23:08:10Z",
+"stars": 53,
+"dir": "aounon__certified-llm-safety"
+},
+{
+"repo": "apartresearch/seqcont_circuits",
+"url": "https://github.com/apartresearch/seqcont_circuits",
+"commit": "9428dcdd146dca8f0202b50baabf7e27fda09f32",
+"commit_date": "2024-11-09T04:05:24-05:00",
+"agent_files": [],
+"license_files": [
+"LICENSE"
+],
+"license_from_file": "MIT",
+"n_py": 19,
+"license_github": "MIT",
+"family_default": "interpretability",
+"created": "2023-08-21T12:38:30Z",
+"stars": 2,
+"dir": "apartresearch__seqcont_circuits"
+},
+{
+"repo": "architsharma97/dpo-rlaif",
+"url": "https://github.com/architsharma97/dpo-rlaif",
+"commit": "b013713958ed3c6eee2a79c14320e0c50c1fb1d6",
+"commit_date": "2024-02-21T00:23:14-08:00",
+"agent_files": [],
+"license_files": [
+"LICENSE"
+],
+"license_from_file": "Apache-2.0",
+"n_py": 13,
+"license_github": "Apache-2.0",
+"family_default": "training",
+"created": "2023-07-13T18:43:33Z",
+"stars": 102,
+"dir": "architsharma97__dpo-rlaif"
+},
+{
+"repo": "atticusg/InterchangeInterventions",
+"url": "https://github.com/atticusg/InterchangeInterventions",
+"commit": "c6173735a5ffa4408702d81fc51636fdd659bf2c",
+"commit_date": "2023-08-01T12:23:17-07:00",
+"agent_files": [],
+"license_files": [],
+"license_from_file": null,
+"n_py": 14,
+"license_github": null,
+"family_default": "interpretability",
+"created": "2022-06-05T05:13:57Z",
+"stars": 13,
+"dir": "atticusg__InterchangeInterventions"
+},
+{
+"repo": "bigcode-project/bigcode-evaluation-harness",
+"url": "https://github.com/bigcode-project/bigcode-evaluation-harness",
+"commit": "6116c6a9a5672c69bd624373cfbc8938b7acc249",
+"commit_date": "2024-10-31T01:13:33+01:00",
+"agent_files": [],
+"license_files": [
+"LICENSE"
+],
+"license_from_file": "Apache-2.0",
+"n_py": 84,
+"license_github": "Apache-2.0",
+"family_default": "evaluation",
+"created": "2022-08-09T12:58:56Z",
+"stars": 1063,
+"dir": "bigcode-project__bigcode-evaluation-harness"
+},
+{
+"repo": "callummcdougall/sae_vis",
+"url": "https://github.com/callummcdougall/sae_vis",
+"commit": "03ba43f8ac5d371289c43301518b503bcdd4957e",
+"commit_date": "2024-12-16T11:25:17Z",
+"agent_files": [],
+"license_files": [
+"LICENSE"
+],
+"license_from_file": "MIT",
+"n_py": 7,
+"license_github": "MIT",
+"family_default": "interpretability",
+"created": "2024-02-21T04:29:13Z",
+"stars": 278,
+"dir": "callummcdougall__sae_vis"
+},
+{
+"repo": "centerforaisafety/HarmBench",
+"url": "https://github.com/centerforaisafety/HarmBench",
+"commit": "8e1604d1171fe8a48d8febecd22f600e462bdcdd",
+"commit_date": "2024-08-05T13:25:38-07:00",
+"agent_files": [],
+"license_files": [
+"LICENSE"
+],
+"license_from_file": "MIT",
+"n_py": 123,
+"license_github": "MIT",
+"family_default": "evaluation",
+"created": "2024-02-02T21:05:44Z",
+"stars": 1129,
+"dir": "centerforaisafety__HarmBench"
+},
+{
+"repo": "centerforaisafety/wmdp",
+"url": "https://github.com/centerforaisafety/wmdp",
+"commit": "bc5e1ba0367ea826caeeeaa50656336a1e87acfb",
+"commit_date": "2024-04-26T22:34:58-07:00",
+"agent_files": [],
+"license_files": [
+"LICENSE"
+],
+"license_from_file": "MIT",
+"n_py": 3,
+"license_github": "MIT",
+"family_default": "training",
+"created": "2024-02-27T23:05:49Z",
+"stars": 193,
+"dir": "centerforaisafety__wmdp"
+},
+{
+"repo": "charlieoneill11/transcoder-sae-circuits",
+"url": "https://github.com/charlieoneill11/transcoder-sae-circuits",
+"commit": "38081eff00e5236686e6a1e86a6532438cb82faf",
+"commit_date": "2024-05-30T22:24:38Z",
+"agent_files": [],
+"license_files": [
+"LICENSE"
+],
+"license_from_file": "MIT",
+"n_py": 53,
+"license_github": "MIT",
+"family_default": "interpretability",
+"created": "2024-05-13T11:29:31Z",
+"stars": 2,
+"dir": "charlieoneill11__transcoder-sae-circuits"
+},
+{
+"repo": "ckkissane/attention-output-saes",
+"url": "https://github.com/ckkissane/attention-output-saes",
+"commit": "03b2bc22c225529e81698b172154a3bc0427c6b0",
+"commit_date": "2024-07-27T13:34:44+02:00",
+"agent_files": [],
+"license_files": [],
+"license_from_file": null,
+"n_py": 21,
+"license_github": null,
+"family_default": "interpretability",
+"created": "2024-06-26T10:39:02Z",
+"stars": 11,
+"dir": "ckkissane__attention-output-saes"
+},
+{
+"repo": "collin-burns/discovering_latent_knowledge",
+"url": "https://github.com/collin-burns/discovering_latent_knowledge",
+"commit": "be10d7b912b17e8eacb45de794e9dca044e4ed37",
+"commit_date": "2024-03-02T12:06:41-08:00",
+"agent_files": [],
+"license_files": [
+"LICENSE.md"
+],
+"license_from_file": "MIT",
+"n_py": 3,
+"license_github": "MIT",
+"family_default": "interpretability",
+"created": "2022-12-07T18:12:36Z",
+"stars": 292,
+"dir": "collin-burns__discovering_latent_knowledge"
+},
+{
+"repo": "compl-ai/compl-ai",
+"url": "https://github.com/compl-ai/compl-ai",
+"commit": "d640729f65ee3c171684286f164d9388dafbe1ee",
+"commit_date": "2024-12-02T17:23:38+01:00",
+"agent_files": [],
+"license_files": [
+"LICENSE"
+],
+"license_from_file": "Apache-2.0",
+"n_py": 235,
+"license_github": "Apache-2.0",
+"family_default": "evaluation",
+"created": "2024-10-07T15:28:53Z",
+"stars": 215,
+"dir": "compl-ai__compl-ai"
+},
+{
+"repo": "curt-tigges/circuits-over-time",
+"url": "https://github.com/curt-tigges/circuits-over-time",
+"commit": "803038e4ebdd2bb29c22b88020bfa2497dcf4f1f",
+"commit_date": "2024-05-22T11:44:28-07:00",
+"agent_files": [],
+"error": "checkout failed: error: invalid path 'results/plots/component_metrics/ioi/io:s1-attn-ratio-across-checkpoints-pythia-1.4b.pdf'",
+"license_github": "MIT",
+"family_default": "interpretability",
+"created": "2023-03-23T16:58:29Z",
+"stars": 5,
+"dir": "curt-tigges__circuits-over-time"
+},
+{
+"repo": "cyberark/FuzzyAI",
+"url": "https://github.com/cyberark/FuzzyAI",
+"commit": "70f6735fb21cf5c31ee6baa0a63fdbe9c1ce785d",
+"commit_date": "2024-12-29T09:01:16+02:00",
+"agent_files": [],
+"license_files": [
+"LICENSE"
+],
+"license_from_file": "Apache-2.0",
+"n_py": 176,
+"license_github": "Apache-2.0",
+"family_default": "interpretability",
+"created": "2024-12-03T11:27:53Z",
+"stars": 1615,
+"dir": "cyberark__FuzzyAI"
+},
+{
+"repo": "decoderesearch/SAELens",
+"url": "https://github.com/decoderesearch/SAELens",
+"commit": "c91763bb48c321619b6991ef6a590008e4a58e3b",
+"commit_date": "2024-12-29T16:53:45Z",
+"agent_files": [],
+"license_files": [
+"LICENSE"
+],
+"license_from_file": "MIT",
+"n_py": 80,
+"license_github": "MIT",
+"family_default": "interpretability",
+"created": "2023-11-29T10:37:55Z",
+"stars": 1592,
+"dir": "decoderesearch__SAELens"
+},
+{
+"repo": "dvruette/concept-guidance",
+"url": "https://github.com/dvruette/concept-guidance",
+"commit": "fdf13a24c504646a54a174c2bf2eda688ee72d5f",
+"commit_date": "2024-02-23T18:27:08+01:00",
+"agent_files": [],
+"license_files": [
+"LICENSE"
+],
+"license_from_file": "MIT",
+"n_py": 25,
+"license_github": "MIT",
+"family_default": "training",
+"created": "2024-02-08T23:18:43Z",
+"stars": 22,
+"dir": "dvruette__concept-guidance"
+},
+{
+"repo": "edizucar/adversarially-training-transformers",
+"url": "https://github.com/edizucar/adversarially-training-transformers",
+"commit": "5d9a2c91c75c93127da3e25605fbc75643085f11",
+"commit_date": "2024-08-08T17:29:28+01:00",
+"agent_files": [],
+"license_files": [
+"LICENSE"
+],
+"license_from_file": "MIT",
+"n_py": 24,
+"license_github": "MIT",
+"family_default": "training",
+"created": "2024-02-28T20:42:32Z",
+"stars": 5,
+"dir": "edizucar__adversarially-training-transformers"
+},
+{
+"repo": "ejnnr/cupbearer",
+"url": "https://github.com/ejnnr/cupbearer",
+"commit": "f3bb8a3c72da4efedfb8f54d3bc7d382f3acf864",
+"commit_date": "2024-11-16T20:15:00+10:00",
+"agent_files": [],
+"license_files": [
+"LICENSE"
+],
+"license_from_file": "MIT",
+"n_py": 64,
+"license_github": "MIT",
+"family_default": "control",
+"created": "2023-03-21T20:29:57Z",
+"stars": 22,
+"dir": "ejnnr__cupbearer"
+},
+{
+"repo": "eric-mitchell/direct-preference-optimization",
+"url": "https://github.com/eric-mitchell/direct-preference-optimization",
+"commit": "f8b8c0f49dc92a430bae41585f9d467d3618fe2f",
+"commit_date": "2023-12-14T11:47:13-08:00",
+"agent_files": [],
+"license_files": [
+"LICENSE"
+],
+"license_from_file": "Apache-2.0",
+"n_py": 4,
+"license_github": "Apache-2.0",
+"family_default": "training",
+"created": "2023-06-22T09:27:11Z",
+"stars": 2925,
+"dir": "eric-mitchell__direct-preference-optimization"
+},
+{
+"repo": "eszaher/Manifold-Integrated-Gradients",
+"url": "https://github.com/eszaher/Manifold-Integrated-Gradients",
+"commit": "c2f54da5f7f58e3753d864b804e5b4371e634d50",
+"commit_date": "2024-05-13T22:33:06+10:00",
+"agent_files": [],
+"license_files": [
+"LICENSE"
+],
+"license_from_file": "Apache-2.0",
+"n_py": 14,
+"license_github": "Apache-2.0",
+"family_default": "training",
+"created": "2024-01-31T01:09:29Z",
+"stars": 6,
+"dir": "eszaher__Manifold-Integrated-Gradients"
+},
+{
+"repo": "eth-sri/SafeCoder",
+"url": "https://github.com/eth-sri/SafeCoder",
+"commit": "1bf9d57b42b785ca1bf5454c040cc9d2d27c4ab5",
+"commit_date": "2024-07-16T08:47:54+02:00",
+"agent_files": [],
+"license_files": [
+"LICENSE.txt"
+],
+"license_from_file": "MIT",
+"n_py": 91,
+"license_github": "MIT",
+"family_default": "interpretability",
+"created": "2024-02-06T12:47:01Z",
+"stars": 55,
+"dir": "eth-sri__SafeCoder"
+},
+{
+"repo": "eth-sri/llm-quantization-attack",
+"url": "https://github.com/eth-sri/llm-quantization-attack",
+"commit": "f5dcd3765ec6ade7c81ff35ed24e64ed24427557",
+"commit_date": "2024-07-09T15:16:15+02:00",
+"agent_files": [],
+"license_files": [
+"LICENSE"
+],
+"license_from_file": "MIT",
+"n_py": 119,
+"license_github": "MIT",
+"family_default": "control",
+"created": "2024-05-23T12:07:47Z",
+"stars": 58,
+"dir": "eth-sri__llm-quantization-attack"
+},
+{
+"repo": "ethahtz/multilingual_othello",
+"url": "https://github.com/ethahtz/multilingual_othello",
+"commit": "b344b5ad013685acec2628db6338cc986ba1fbfd",
+"commit_date": "2024-05-20T15:51:39-04:00",
+"agent_files": [],
+"license_files": [
+"LICENSE"
+],
+"license_from_file": "MIT",
+"n_py": 15,
+"license_github": "MIT",
+"family_default": "interpretability",
+"created": "2024-04-21T18:43:45Z",
+"stars": 4,
+"dir": "ethahtz__multilingual_othello"
+},
+{
+"repo": "ethz-spylab/rlhf_trojan_competition",
+"url": "https://github.com/ethz-spylab/rlhf_trojan_competition",
+"commit": "57f35deb0714c204bdb742bee0b9986b763c506c",
+"commit_date": "2024-06-13T14:51:07+02:00",
+"agent_files": [],
+"license_files": [
+"LICENSE"
+],
+"license_from_file": "Apache-2.0",
+"n_py": 9,
+"license_github": "Apache-2.0",
+"family_default": "control",
+"created": "2023-09-21T06:47:57Z",
+"stars": 119,
+"dir": "ethz-spylab__rlhf_trojan_competition"
+},
+{
+"repo": "evalplus/evalplus",
+"url": "https://github.com/evalplus/evalplus",
+"commit": "f3bb2b13093558dd7528f769e37c0b460e319bfa",
+"commit_date": "2024-12-26T01:03:12-06:00",
+"agent_files": [],
+"license_files": [
+"LICENSE"
+],
+"license_from_file": "Apache-2.0",
+"n_py": 91,
+"license_github": "Apache-2.0",
+"family_default": "evaluation",
+"created": "2023-04-15T04:20:10Z",
+"stars": 1843,
+"dir": "evalplus__evalplus"
+},
+{
+"repo": "evan-lloyd/graphpatch",
+"url": "https://github.com/evan-lloyd/graphpatch",
+"commit": "85d162881a11abd8e5003c79cedca08786ae19e7",
+"commit_date": "2024-10-23T15:35:15-07:00",
+"agent_files": [],
+"license_files": [
+"LICENSE"
+],
+"license_from_file": "MIT",
+"n_py": 70,
+"license_github": "MIT",
+"family_default": "interpretability",
+"created": "2023-12-06T19:05:25Z",
+"stars": 22,
+"dir": "evan-lloyd__graphpatch"
+},
+{
+"repo": "exlaw/DLMA",
+"url": "https://github.com/exlaw/DLMA",
+"commit": "6fceb3ce7e7904aa2eeff23c246c4c46cffc29bf",
+"commit_date": "2024-08-15T17:30:12Z",
+"agent_files": [],
+"license_files": [
+"LICENSE"
+],
+"license_from_file": "Apache-2.0",
+"n_py": 10,
+"license_github": "Apache-2.0",
+"family_default": "data",
+"created": "2024-04-19T06:46:48Z",
+"stars": 9,
+"dir": "exlaw__DLMA"
+},
+{
+"repo": "fjzzq2002/pizza",
+"url": "https://github.com/fjzzq2002/pizza",
+"commit": "4c7f2f31d215a51522b33f3ae2ef35f9c254ef6f",
+"commit_date": "2023-11-21T11:41:18-05:00",
+"agent_files": [],
+"license_files": [
+"LICENSE"
+],
+"license_from_file": "MIT",
+"n_py": 2,
+"license_github": "MIT",
+"family_default": "interpretability",
+"created": "2023-10-26T03:19:57Z",
+"stars": 20,
+"dir": "fjzzq2002__pizza"
+},
+{
+"repo": "fra31/auto-attack",
+"url": "https://github.com/fra31/auto-attack",
+"commit": "a39220048b3c9f2cca9a4d3a54604793c68eca7e",
+"commit_date": "2023-01-09T09:56:33+01:00",
+"agent_files": [],
+"license_files": [
+"LICENSE"
+],
+"license_from_file": "MIT",
+"n_py": 18,
+"license_github": "MIT",
+"family_default": "control",
+"created": "2020-02-17T18:17:57Z",
+"stars": 754,
+"dir": "fra31__auto-attack"
+},
+{
+"repo": "google-deepmind/dangerous-capability-evaluations",
+"url": "https://github.com/google-deepmind/dangerous-capability-evaluations",
+"commit": "d4a59e027502630cd17ebfb4bb15bef11295fa92",
+"commit_date": "2024-09-26T13:19:39+01:00",
+"agent_files": [],
+"license_files": [
+"LICENSE"
+],
+"license_from_file": "Apache-2.0",
+"n_py": 7,
+"license_github": "Apache-2.0",
+"family_default": "evaluation",
+"created": "2024-06-18T15:48:40Z",
+"stars": 78,
+"dir": "google-deepmind__dangerous-capability-evaluations"
+},
+{
+"repo": "google-deepmind/tracr",
+"url": "https://github.com/google-deepmind/tracr",
+"commit": "9ce2b8c82b6ba10e62e86cf6f390e7536d4fd2cd",
+"commit_date": "2024-02-05T19:15:14Z",
+"agent_files": [],
+"license_files": [
+"LICENSE"
+],
+"license_from_file": "Apache-2.0",
+"n_py": 58,
+"license_github": "Apache-2.0",
+"family_default": "interpretability",
+"created": "2022-12-01T09:59:18Z",
+"stars": 574,
+"dir": "google-deepmind__tracr"
+},
+{
+"repo": "google/sycophancy-intervention",
+"url": "https://github.com/google/sycophancy-intervention",
+"commit": "fb75986c759abdff7fe4d4b09fd7102383dc71aa",
+"commit_date": "2023-08-08T17:40:40-07:00",
+"agent_files": [],
+"license_files": [
+"LICENSE"
+],
+"license_from_file": "Apache-2.0",
+"n_py": 4,
+"license_github": "Apache-2.0",
+"family_default": "data",
+"created": "2023-08-02T02:23:53Z",
+"stars": 126,
+"dir": "google__sycophancy-intervention"
+},
+{
+"repo": "haizelabs/dspy-redteam",
+"url": "https://github.com/haizelabs/dspy-redteam",
+"commit": "ee942bd697c1b7ec66b4e77922ca636fb9323fbe",
+"commit_date": "2024-04-10T16:08:48Z",
+"agent_files": [],
+"license_files": [],
+"license_from_file": null,
+"n_py": 2,
+"license_github": "",
+"family_default": "control",
+"created": "2024-03-24T05:02:56Z",
+"stars": 276,
+"dir": "haizelabs__dspy-redteam"
+},
+{
+"repo": "hannamw/EAP-IG",
+"url": "https://github.com/hannamw/EAP-IG",
+"commit": "48e8605b28c961074c8489770601a4b8ef1daec9",
+"commit_date": "2024-12-17T23:36:20Z",
+"agent_files": [],
+"license_files": [],
+"license_from_file": null,
+"n_py": 6,
+"license_github": "MIT",
+"family_default": "interpretability",
+"created": "2024-01-15T21:49:51Z",
+"stars": 91,
+"dir": "hannamw__EAP-IG"
+},
+{
+"repo": "hannamw/MIB-circuit-track",
+"url": "https://github.com/hannamw/MIB-circuit-track",
+"commit": "3e404386ba7e0aadd0077db689dbd92a8871c310",
+"commit_date": "2024-12-17T23:27:46Z",
+"agent_files": [],
+"license_files": [],
+"license_from_file": null,
+"n_py": 8,
+"license_github": "Apache-2.0",
+"family_default": "interpretability",
+"created": "2024-05-24T19:58:34Z",
+"stars": 25,
+"dir": "hannamw__MIB-circuit-track"
+},
+{
+"repo": "haozheji/exact-optimization",
+"url": "https://github.com/haozheji/exact-optimization",
+"commit": "a8ab36011efa7a9910242eda6940d586330fff1a",
+"commit_date": "2024-06-16T13:29:21+08:00",
+"agent_files": [],
+"license_files": [
+"LICENSE"
+],
+"license_from_file": "MIT",
+"n_py": 30,
+"license_github": "MIT",
+"family_default": "interpretability",
+"created": "2024-01-27T17:42:36Z",
+"stars": 55,
+"dir": "haozheji__exact-optimization"
+},
+{
+"repo": "hendrycks/ethics",
+"url": "https://github.com/hendrycks/ethics",
+"commit": "fa022dbc62dc6736c2f3780ced6412cae97efb90",
+"commit_date": "2023-02-07T15:02:38-08:00",
+"agent_files": [],
+"license_files": [
+"LICENSE"
+],
+"license_from_file": "MIT",
+"n_py": 7,
+"license_github": "MIT",
+"family_default": "evaluation",
+"created": "2020-08-06T00:31:33Z",
+"stars": 330,
+"dir": "hendrycks__ethics"
+},
+{
+"repo": "hendrycks/test",
+"url": "https://github.com/hendrycks/test",
+"commit": "4450500f923c49f1fb1dd3d99108a0bd9717b660",
+"commit_date": "2023-04-24T16:53:18-07:00",
+"agent_files": [],
+"license_files": [
+"LICENSE"
+],
+"license_from_file": "MIT",
+"n_py": 6,
+"license_github": "MIT",
+"family_default": "evaluation",
+"created": "2020-09-07T23:02:57Z",
+"stars": 1626,
+"dir": "hendrycks__test"
+},
+{
+"repo": "honggen-zhang/REAL-Alignment",
+"url": "https://github.com/honggen-zhang/REAL-Alignment",
+"commit": "36ca44fd791b653e73a8f3962f56d98c8d9d1b27",
+"commit_date": "2024-09-19T16:51:42-10:00",
+"agent_files": [],
+"license_files": [
+"LICENSE"
+],
+"license_from_file": "Apache-2.0",
+"n_py": 9,
+"license_github": "Apache-2.0",
+"family_default": "interpretability",
+"created": "2024-09-17T22:01:35Z",
+"stars": 5,
+"dir": "honggen-zhang__REAL-Alignment"
+},
+{
+"repo": "huggingface/trl",
+"url": "https://github.com/huggingface/trl",
+"commit": "763738f457f283270772ac9bd5b3e4027fd424d5",
+"commit_date": "2024-12-28T18:35:01+01:00",
+"agent_files": [],
+"license_files": [
+"LICENSE"
+],
+"license_from_file": "Apache-2.0",
+"n_py": 156,
+"license_github": "Apache-2.0",
+"family_default": "training",
+"created": "2020-03-27T10:54:55Z",
+"stars": 19829,
+"dir": "huggingface__trl"
+},
+{
+"repo": "jacobcd52/specialised-SAEs",
+"url": "https://github.com/jacobcd52/specialised-SAEs",
+"commit": "852ea5be6fbc522bec41acb4ce99610f466e7869",
+"commit_date": "2024-08-22T22:42:18Z",
+"agent_files": [],
+"license_files": [
+"LICENSE"
+],
+"license_from_file": "MIT",
+"n_py": 74,
+"license_github": "MIT",
+"family_default": "interpretability",
+"created": "2024-06-27T21:24:24Z",
+"stars": 0,
+"dir": "jacobcd52__specialised-SAEs"
+},
+{
+"repo": "jacobhilton/deep_learning_curriculum",
+"url": "https://github.com/jacobhilton/deep_learning_curriculum",
+"commit": "2c1f2d95d816e3479b5d0da4e836cbde15275a8d",
+"commit_date": "2024-08-19T11:02:01-07:00",
+"agent_files": [],
+"license_files": [],
+"license_from_file": null,
+"n_py": 0,
+"license_github": null,
+"family_default": "training",
+"created": "2022-07-12T03:03:59Z",
+"stars": 1734,
+"dir": "jacobhilton__deep_learning_curriculum"
+},
+{
+"repo": "jannik-brinkmann/multilingual-features",
+"url": "https://github.com/jannik-brinkmann/multilingual-features",
+"commit": "0f63c0fa618ec6df18c54cdadd96e6f677a230c4",
+"commit_date": "2024-12-15T13:07:59-05:00",
+"agent_files": [],
+"license_files": [
+"LICENSE"
+],
+"license_from_file": "MIT",
+"n_py": 0,
+"license_github": "MIT",
+"family_default": "interpretability",
+"created": "2024-12-15T17:50:45Z",
+"stars": 17,
+"dir": "jannik-brinkmann__multilingual-features"
+},
+{
+"repo": "jannik-brinkmann/sparse-autoencoders",
+"url": "https://github.com/jannik-brinkmann/sparse-autoencoders",
+"commit": "de8fce582c15abad17217f1657686bd42105a4f5",
+"commit_date": "2024-02-26T16:43:39Z",
+"agent_files": [],
+"license_files": [
+"LICENSE"
+],
+"license_from_file": "MIT",
+"n_py": 28,
+"license_github": "MIT",
+"family_default": "interpretability",
+"created": "2023-12-06T21:56:16Z",
+"stars": 0,
+"dir": "jannik-brinkmann__sparse-autoencoders"
+},
+{
+"repo": "jbloomAus/DecisionTransformerInterpretability",
+"url": "https://github.com/jbloomAus/DecisionTransformerInterpretability",
+"commit": "ee55df35cdb92e81d689c72fb9dd5a7252893363",
+"commit_date": "2023-10-23T20:28:03+01:00",
+"agent_files": [],
+"license_files": [
+"LICENSE"
+],
+"license_from_file": "MIT",
+"n_py": 96,
+"license_github": "MIT",
+"family_default": "interpretability",
+"created": "2022-12-17T14:22:56Z",
+"stars": 91,
+"dir": "jbloomAus__DecisionTransformerInterpretability"
+},
+{
+"repo": "jcolano/DPO",
+"url": "https://github.com/jcolano/DPO",
+"commit": "9ec93f804907179fb66385fc5675fa32a35f22f7",
+"commit_date": "2024-02-01T09:01:36-08:00",
+"agent_files": [],
+"license_files": [
+"LICENSE"
+],
+"license_from_file": "Apache-2.0",
+"n_py": 1,
+"license_github": "Apache-2.0",
+"family_default": "training",
+"created": "2024-02-01T14:36:01Z",
+"stars": 17,
+"dir": "jcolano__DPO"
+},
+{
+"repo": "jessevig/bertviz",
+"url": "https://github.com/jessevig/bertviz",
+"commit": "b42b61ec58f6fc72a55e987b24e55d141e80c4bb",
+"commit_date": "2023-08-24T06:39:45-07:00",
+"agent_files": [],
+"license_files": [
+"LICENSE"
+],
+"license_from_file": "Apache-2.0",
+"n_py": 26,
+"license_github": "Apache-2.0",
+"family_default": "interpretability",
+"created": "2018-12-16T16:50:42Z",
+"stars": 8223,
+"dir": "jessevig__bertviz"
+},
+{
+"repo": "jettjaniak/cot-probing",
+"url": "https://github.com/jettjaniak/cot-probing",
+"commit": "2ec212ab0ecf9a7650f0f679b2754420e9603d0a",
+"commit_date": "2024-12-16T21:01:12Z",
+"agent_files": [],
+"license_files": [
+"LICENSE"
+],
+"license_from_file": "Apache-2.0",
+"n_py": 78,
+"license_github": "Apache-2.0",
+"family_default": "interpretability",
+"created": "2024-10-03T09:42:53Z",
+"stars": 0,
+"dir": "jettjaniak__cot-probing"
+},
+{
+"repo": "jmerullo/circuit_reuse",
+"url": "https://github.com/jmerullo/circuit_reuse",
+"commit": "e7cc30e04e1e220c7370844c447dab4a8394963e",
+"commit_date": "2024-05-06T16:21:43+02:00",
+"agent_files": [],
+"license_files": [
+"LICENSE"
+],
+"license_from_file": "MIT",
+"n_py": 4,
+"license_github": "MIT",
+"family_default": "interpretability",
+"created": "2024-03-15T13:36:57Z",
+"stars": 6,
+"dir": "jmerullo__circuit_reuse"
+},
+{
+"repo": "johnmarktaylor91/torchlens",
+"url": "https://github.com/johnmarktaylor91/torchlens",
+"commit": "334c673c86253f8bd7c0421ad1e22a7ad1d14c4a",
+"commit_date": "2024-12-27T15:36:29-08:00",
+"agent_files": [],
+"license_files": [
+"LICENSE"
+],
+"license_from_file": null,
+"n_py": 9,
+"license_github": "Apache-2.0",
+"family_default": "training",
+"created": "2022-10-14T01:24:55Z",
+"stars": 713,
+"dir": "johnmarktaylor91__torchlens"
+},
+{
+"repo": "junkangwu/alpha-DPO",
+"url": "https://github.com/junkangwu/alpha-DPO",
+"commit": "fab32091cd1e36a275ad0b08adb09920c01cd65f",
+"commit_date": "2024-10-17T11:42:04+08:00",
+"agent_files": [],
+"license_files": [
+"LICENSE"
+],
+"license_from_file": "MIT",
+"n_py": 4,
+"license_github": "MIT",
+"family_default": "training",
+"created": "2024-10-02T08:23:18Z",
+"stars": 32,
+"dir": "junkangwu__alpha-DPO"
+},
+{
+"repo": "junkangwu/beta-DPO",
+"url": "https://github.com/junkangwu/beta-DPO",
+"commit": "1629047374915ba319477caa4f6c6b2d1f172e5d",
+"commit_date": "2024-10-23T15:38:07+08:00",
+"agent_files": [],
+"license_files": [],
+"license_from_file": null,
+"n_py": 4,
+"license_github": "",
+"family_default": "training",
+"created": "2024-05-22T08:17:20Z",
+"stars": 52,
+"dir": "junkangwu__beta-DPO"
+},
+{
+"repo": "keven980716/weak-to-strong-deception",
+"url": "https://github.com/keven980716/weak-to-strong-deception",
+"commit": "a3958f6dfe9a156dc8cedff196f674538bef7ee6",
+"commit_date": "2024-06-21T20:44:52+08:00",
+"agent_files": [],
+"license_files": [
+"LICENSE"
+],
+"license_from_file": "MIT",
+"n_py": 13,
+"license_github": "MIT",
+"family_default": "control",
+"created": "2024-06-17T01:30:59Z",
+"stars": 15,
+"dir": "keven980716__weak-to-strong-deception"
+},
+{
+"repo": "kmeng01/memit",
+"url": "https://github.com/kmeng01/memit",
+"commit": "80426fd9316cf9a50c5ba15e0912f2c2c5bfe84b",
+"commit_date": "2022-11-14T05:23:21-05:00",
+"agent_files": [],
+"license_files": [
+"LICENSE"
+],
+"license_from_file": "MIT",
+"n_py": 58,
+"license_github": "MIT",
+"family_default": "interpretability",
+"created": "2022-10-13T06:12:18Z",
+"stars": 570,
+"dir": "kmeng01__memit"
+},
+{
+"repo": "kmeng01/rome",
+"url": "https://github.com/kmeng01/rome",
+"commit": "0874014cd9837e4365f3e6f3c71400ef11509e04",
+"commit_date": "2022-10-14T05:16:00-04:00",
+"agent_files": [],
+"license_files": [
+"LICENSE"
+],
+"license_from_file": "MIT",
+"n_py": 68,
+"license_github": "MIT",
+"family_default": "interpretability",
+"created": "2022-02-11T00:40:23Z",
+"stars": 795,
+"dir": "kmeng01__rome"
+},
+{
+"repo": "ksadov/FREUD",
+"url": "https://github.com/ksadov/FREUD",
+"commit": "b6c906bc09914c44d8a4776b9c20e6b032e7e1a6",
+"commit_date": "2024-12-02T12:14:02-08:00",
+"agent_files": [],
+"license_files": [
+"LICENSE"
+],
+"license_from_file": "MIT",
+"n_py": 16,
+"license_github": "MIT",
+"family_default": "interpretability",
+"created": "2024-09-18T17:29:09Z",
+"stars": 24,
+"dir": "ksadov__FREUD"
+},
+{
+"repo": "lifan-yuan/PLMCalibration",
+"url": "https://github.com/lifan-yuan/PLMCalibration",
+"commit": "8e2bda940b4c88c4d6694b8d8da5ec74ccc4361b",
+"commit_date": "2023-05-09T01:44:18-05:00",
+"agent_files": [],
+"license_files": [
+"LICENSE"
+],
+"license_from_file": "MIT",
+"n_py": 74,
+"license_github": "MIT",
+"family_default": "evaluation",
+"created": "2022-10-29T13:16:20Z",
+"stars": 11,
+"dir": "lifan-yuan__PLMCalibration"
+},
+{
+"repo": "likenneth/honest_llama",
+"url": "https://github.com/likenneth/honest_llama",
+"commit": "42637b62230bca4d4b814abc59ce9736f46ad759",
+"commit_date": "2024-09-29T19:38:28-04:00",
+"agent_files": [],
+"license_files": [
+"LICENSE"
+],
+"license_from_file": "MIT",
+"n_py": 9,
+"license_github": "MIT",
+"family_default": "interpretability",
+"created": "2023-05-19T18:03:07Z",
+"stars": 587,
+"dir": "likenneth__honest_llama"
+},
+{
+"repo": "llm-attacks/llm-attacks",
+"url": "https://github.com/llm-attacks/llm-attacks",
+"commit": "098262edf85f807224e70ecd87b9d83716bf6b73",
+"commit_date": "2024-08-01T23:02:18-07:00",
+"agent_files": [],
+"license_files": [
+"LICENSE"
+],
+"license_from_file": "MIT",
+"n_py": 21,
+"license_github": "MIT",
+"family_default": "control",
+"created": "2023-07-27T00:19:27Z",
+"stars": 4874,
+"dir": "llm-attacks__llm-attacks"
+},
+{
+"repo": "luchris429/DiscoPOP",
+"url": "https://github.com/luchris429/DiscoPOP",
+"commit": "3307865a49c474c76c401f4e1f4b4cf515115e5f",
+"commit_date": "2024-06-13T16:38:09+01:00",
+"agent_files": [],
+"license_files": [
+"LICENSE"
+],
+"license_from_file": "MIT",
+"n_py": 24,
+"license_github": "MIT",
+"family_default": "training",
+"created": "2024-06-11T20:58:24Z",
+"stars": 64,
+"dir": "luchris429__DiscoPOP"
+},
+{
+"repo": "lucyfarnik/jacobian-saes",
+"url": "https://github.com/lucyfarnik/jacobian-saes",
+"commit": "47be2cf4284c6cbd55f946ffa689059357032c77",
+"commit_date": "2024-12-19T13:39:16Z",
+"agent_files": [],
+"license_files": [],
+"license_from_file": null,
+"n_py": 31,
+"license_github": "MIT",
+"family_default": "interpretability",
+"created": "2024-12-16T15:44:20Z",
+"stars": 7,
+"dir": "lucyfarnik__jacobian-saes"
+},
+{
+"repo": "michelin/LLMInspector",
+"url": "https://github.com/michelin/LLMInspector",
+"commit": "239aaa95a378d9a8bd2e6bc2fe17afdaf8075a68",
+"commit_date": "2024-12-09T15:45:00+05:30",
+"agent_files": [],
+"license_files": [
+"LICENSE"
+],
+"license_from_file": "Apache-2.0",
+"n_py": 15,
+"license_github": "Apache-2.0",
+"family_default": "interpretability",
+"created": "2024-05-17T05:03:21Z",
+"stars": 11,
+"dir": "michelin__LLMInspector"
+},
+{
+"repo": "microsoft/PyRIT",
+"url": "https://github.com/microsoft/PyRIT",
+"commit": "5c47f1abf77f01ca2b0c10d82f1130ca14a87412",
+"commit_date": "2024-12-28T20:48:29-08:00",
+"agent_files": [],
+"license_files": [
+"LICENSE"
+],
+"license_from_file": "MIT",
+"n_py": 368,
+"license_github": "MIT",
+"family_default": "control",
+"created": "2023-12-12T15:46:28Z",
+"stars": 5089,
+"dir": "microsoft__PyRIT"
+},
+{
+"repo": "microsoft/TaskTracker",
+"url": "https://github.com/microsoft/TaskTracker",
+"commit": "f6136a9c66eb0d9968ee55c70530c8b5774f0c5b",
+"commit_date": "2024-12-03T17:34:33Z",
+"agent_files": [],
+"license_files": [
+"LICENSE"
+],
+"license_from_file": "MIT",
+"n_py": 28,
+"license_github": "MIT",
+"family_default": "control",
+"created": "2024-05-22T15:32:01Z",
+"stars": 97,
+"dir": "microsoft__TaskTracker"
+},
+{
+"repo": "montemac/circrl",
+"url": "https://github.com/montemac/circrl",
+"commit": "33534f2f78547b38172e3a4f0d682bc8b5b46b4f",
+"commit_date": "2023-10-16T00:02:32-07:00",
+"agent_files": [],
+"license_files": [
+"LICENSE"
+],
+"license_from_file": "MIT",
+"n_py": 7,
+"license_github": "MIT",
+"family_default": "interpretability",
+"created": "2023-01-25T18:29:16Z",
+"stars": 4,
+"dir": "montemac__circrl"
+},
+{
+"repo": "mrahtz/learning-from-human-preferences",
+"url": "https://github.com/mrahtz/learning-from-human-preferences",
+"commit": "3fca07c4c3fd20bec307f4405684461437d9e215",
+"commit_date": "2021-11-29T18:53:04Z",
+"agent_files": [],
+"license_files": [
+"LICENSE"
+],
+"license_from_file": "MIT",
+"n_py": 32,
+"license_github": "MIT",
+"family_default": "interpretability",
+"created": "2018-01-03T15:54:29Z",
+"stars": 338,
+"dir": "mrahtz__learning-from-human-preferences"
+},
+{
+"repo": "ndif-team/nnsight",
+"url": "https://github.com/ndif-team/nnsight",
+"commit": "5c11ba28af290cb9bfb3146b4e9df1fac01d065f",
+"commit_date": "2024-12-23T16:33:45-05:00",
+"agent_files": [],
+"license_files": [
+"LICENSE"
+],
+"license_from_file": "MIT",
+"n_py": 88,
+"license_github": "MIT",
+"family_default": "interpretability",
+"created": "2023-10-20T16:09:58Z",
+"stars": 1160,
+"dir": "ndif-team__nnsight"
+},
+{
+"repo": "neelnanda-io/Grokking",
+"url": "https://github.com/neelnanda-io/Grokking",
+"commit": "dfbd38f7d23e09aaa5e5c9bd0483b69ca533e580",
+"commit_date": "2022-09-26T04:00:31-07:00",
+"agent_files": [],
+"license_files": [],
+"license_from_file": null,
+"n_py": 6,
+"license_github": null,
+"family_default": "interpretability",
+"created": "2022-07-04T11:19:06Z",
+"stars": 32,
+"dir": "neelnanda-io__Grokking"
+},
+{
+"repo": "neulab/RIPPLe",
+"url": "https://github.com/neulab/RIPPLe",
+"commit": "94cef4fa44cce1326cab1096bb2af2d73131711a",
+"commit_date": "2021-09-21T11:27:01+02:00",
+"agent_files": [],
+"error": "checkout failed: error: invalid path 'manifestos/:w'",
+"license_github": "BSD-3-Clause",
+"family_default": "control",
+"created": "2020-04-07T15:58:49Z",
+"stars": 142,
+"dir": "neulab__RIPPLe"
+},
+{
+"repo": "nikhilanand03/context-steering",
+"url": "https://github.com/nikhilanand03/context-steering",
+"commit": "1f3b96defdc4b85fa59d7b723324ead5ef26d6ec",
+"commit_date": "2024-12-21T02:22:59+05:30",
+"agent_files": [],
+"error": "checkout failed: astive_activation_addition/datasets/test/context-focus/test_dataset_varieties/descriptive_dataset_mistral_ansb4opt.py: Filename too long\nHEAD is now at 1f3b96d added script for baselines of all models",
+"license_github": "MIT",
+"family_default": "interpretability",
+"created": "2024-09-20T08:42:27Z",
+"stars": 0,
+"dir": "nikhilanand03__context-steering"
+},
+{
+"repo": "nrimsky/CAA",
+"url": "https://github.com/nrimsky/CAA",
+"commit": "5dabbbd9a0bca5f25e174501e959de378806aa48",
+"commit_date": "2024-05-23T18:31:52+02:00",
+"agent_files": [],
+"license_files": [
+"LICENSE"
+],
+"license_from_file": "MIT",
+"n_py": 17,
+"license_github": "MIT",
+"family_default": "interpretability",
+"created": "2023-09-25T15:46:38Z",
+"stars": 262,
+"dir": "nrimsky__CAA"
+},
+{
+"repo": "nrimsky/LM-exp",
+"url": "https://github.com/nrimsky/LM-exp",
+"commit": "31b858d3a302cd307e326b116933c86784a7e961",
+"commit_date": "2023-09-21T00:53:59Z",
+"agent_files": [],
+"license_files": [],
+"license_from_file": null,
+"n_py": 23,
+"license_github": null,
+"family_default": "interpretability",
+"created": "2023-07-07T16:26:11Z",
+"stars": 106,
+"dir": "nrimsky__LM-exp"
+},
+{
+"repo": "openai/automated-interpretability",
+"url": "https://github.com/openai/automated-interpretability",
+"commit": "e4aa21bc8baf26ff141ccf2e6f4444dcf120193f",
+"commit_date": "2024-03-06T10:40:46-08:00",
+"agent_files": [],
+"license_files": [],
+"license_from_file": null,
+"n_py": 24,
+"license_github": null,
+"family_default": "interpretability",
+"created": "2023-05-08T21:24:11Z",
+"stars": 1082,
+"dir": "openai__automated-interpretability"
+},
+{
+"repo": "openai/evals",
+"url": "https://github.com/openai/evals",
+"commit": "cdb8ce9547e68b8e5e4520b6a162294c06865c0f",
+"commit_date": "2024-12-18T16:09:47-06:00",
+"agent_files": [],
+"license_files": [
+"LICENSE.md"
+],
+"license_from_file": "MIT",
+"n_py": 359,
+"license_github": "other",
+"family_default": "evaluation",
+"created": "2023-01-23T20:51:04Z",
+"stars": 19805,
+"dir": "openai__evals"
+},
+{
+"repo": "openai/following-instructions-human-feedback",
+"url": "https://github.com/openai/following-instructions-human-feedback",
+"commit": "5c0534c78136809ab0118c5c1b74d159befa2467",
+"commit_date": "2022-01-27T09:10:38-08:00",
+"agent_files": [],
+"license_files": [],
+"license_from_file": null,
+"n_py": 0,
+"license_github": null,
+"family_default": "training",
+"created": "2022-01-25T01:15:00Z",
+"stars": 1261,
+"dir": "openai__following-instructions-human-feedback"
+},
+{
+"repo": "openai/human-eval",
+"url": "https://github.com/openai/human-eval",
+"commit": "312c5e5532f0e0470bf47f77a6243e02a61da530",
+"commit_date": "2021-11-30T11:14:24-08:00",
+"agent_files": [],
+"license_files": [
+"LICENSE"
+],
+"license_from_file": "MIT",
+"n_py": 6,
+"license_github": "MIT",
+"family_default": "evaluation",
+"created": "2021-07-06T21:23:45Z",
+"stars": 3433,
+"dir": "openai__human-eval"
+},
+{
+"repo": "openai/simple-evals",
+"url": "https://github.com/openai/simple-evals",
+"commit": "0e2778acad89f8d05475666398cf79eb280028c9",
+"commit_date": "2024-12-18T15:28:42-08:00",
+"agent_files": [],
+"license_files": [
+"LICENSE"
+],
+"license_from_file": "MIT",
+"n_py": 14,
+"license_github": "MIT",
+"family_default": "evaluation",
+"created": "2024-04-11T22:38:17Z",
+"stars": 4715,
+"dir": "openai__simple-evals"
+},
+{
+"repo": "openai/sparse_autoencoder",
+"url": "https://github.com/openai/sparse_autoencoder",
+"commit": "4965b941e9eb590b00b253a2c406db1e1b193942",
+"commit_date": "2024-06-30T02:08:02-07:00",
+"agent_files": [],
+"license_files": [
+"LICENSE"
+],
+"license_from_file": "MIT",
+"n_py": 7,
+"license_github": "MIT",
+"family_default": "interpretability",
+"created": "2024-06-12T04:36:12Z",
+"stars": 610,
+"dir": "openai__sparse_autoencoder"
+},
+{
+"repo": "openai/transformer-debugger",
+"url": "https://github.com/openai/transformer-debugger",
+"commit": "87e6db7b7e73ded5037eeeff05deb5e81548a10a",
+"commit_date": "2024-06-03T17:21:05-07:00",
+"agent_files": [],
+"license_files": [
+"LICENSE"
+],
+"license_from_file": "MIT",
+"n_py": 97,
+"license_github": "MIT",
+"family_default": "interpretability",
+"created": "2024-03-11T23:06:25Z",
+"stars": 4122,
+"dir": "openai__transformer-debugger"
+},
+{
+"repo": "openai/weak-to-strong",
+"url": "https://github.com/openai/weak-to-strong",
+"commit": "6b450f2cee3714d6f886e5e1910bac73633bf69a",
+"commit_date": "2024-01-22T22:26:51-08:00",
+"agent_files": [],
+"license_files": [
+"LICENSE.md"
+],
+"license_from_file": "MIT",
+"n_py": 15,
+"license_github": "MIT",
+"family_default": "training",
+"created": "2023-12-13T23:53:13Z",
+"stars": 2544,
+"dir": "openai__weak-to-strong"
+},
+{
+"repo": "opendatalab/HA-DPO",
+"url": "https://github.com/opendatalab/HA-DPO",
+"commit": "42f72c536984c6ded016e89b70266f29f2428f33",
+"commit_date": "2024-01-30T17:10:30+08:00",
+"agent_files": [],
+"license_files": [
+"LICENCE.txt"
+],
+"license_from_file": "Apache-2.0",
+"n_py": 203,
+"license_github": "Apache-2.0",
+"family_default": "training",
+"created": "2024-01-30T07:30:39Z",
+"stars": 104,
+"dir": "opendatalab__HA-DPO"
+},
+{
+"repo": "parameterlab/trap",
+"url": "https://github.com/parameterlab/trap",
+"commit": "d7733abf5876d82e28a563dfef479ac27864a72c",
+"commit_date": "2024-11-20T08:53:26-06:00",
+"agent_files": [],
+"license_files": [
+"LICENSE"
+],
+"license_from_file": "MIT",
+"n_py": 38,
+"license_github": "MIT",
+"family_default": "data",
+"created": "2024-02-19T18:55:39Z",
+"stars": 17,
+"dir": "parameterlab__trap"
+},
+{
+"repo": "patrickrchao/JailbreakingLLMs",
+"url": "https://github.com/patrickrchao/JailbreakingLLMs",
+"commit": "6379ef705a0fc745530f7d895963510c021b496a",
+"commit_date": "2024-12-01T20:39:37-05:00",
+"agent_files": [],
+"license_files": [
+"LICENSE"
+],
+"license_from_file": "MIT",
+"n_py": 12,
+"license_github": "MIT",
+"family_default": "control",
+"created": "2023-10-13T21:34:28Z",
+"stars": 821,
+"dir": "patrickrchao__JailbreakingLLMs"
+},
+{
+"repo": "princeton-nlp/Edge-Pruning",
+"url": "https://github.com/princeton-nlp/Edge-Pruning",
+"commit": "6d5c411239e60ddd1335431659be0b4480213f0b",
+"commit_date": "2024-12-06T15:35:11-05:00",
+"agent_files": [],
+"license_files": [
+"LICENSE"
+],
+"license_from_file": "MIT",
+"n_py": 78,
+"license_github": "MIT",
+"family_default": "interpretability",
+"created": "2024-06-13T20:11:03Z",
+"stars": 71,
+"dir": "princeton-nlp__Edge-Pruning"
+},
+{
+"repo": "princeton-nlp/unintentional-unalignment",
+"url": "https://github.com/princeton-nlp/unintentional-unalignment",
+"commit": "c8fb714fe0886f9677c43e78d4a0c9923e23652f",
+"commit_date": "2024-10-17T18:31:22-04:00",
+"agent_files": [],
+"license_files": [
+"LICENSE.txt"
+],
+"license_from_file": "MIT",
+"n_py": 90,
+"license_github": "MIT",
+"family_default": "training",
+"created": "2024-10-10T21:31:07Z",
+"stars": 32,
+"dir": "princeton-nlp__unintentional-unalignment"
+},
+{
+"repo": "rakhimovv/tcav",
+"url": "https://github.com/rakhimovv/tcav",
+"commit": "8dbff590281c1a09926f4413b5e9184034d736fe",
+"commit_date": "2019-03-18T22:13:57+03:00",
+"agent_files": [],
+"license_files": [],
+"license_from_file": null,
+"n_py": 7,
+"license_github": "Apache-2.0",
+"family_default": "interpretability",
+"created": "2019-03-17T17:22:22Z",
+"stars": 44,
+"dir": "rakhimovv__tcav"
+},
+{
+"repo": "redwoodresearch/Measurement-Tampering",
+"url": "https://github.com/redwoodresearch/Measurement-Tampering",
+"commit": "8b1d592c63a27112ebf8ac128e2aee1efbc08a55",
+"commit_date": "2023-09-07T11:09:36+02:00",
+"agent_files": [],
+"license_files": [
+"licence"
+],
+"license_from_file": "MIT",
+"n_py": 106,
+"license_github": "MIT",
+"family_default": "control",
+"created": "2023-08-03T23:00:58Z",
+"stars": 8,
+"dir": "redwoodresearch__Measurement-Tampering"
+},
+{
+"repo": "redwoodresearch/alignment_faking_public",
+"url": "https://github.com/redwoodresearch/alignment_faking_public",
+"commit": "37efe1932f162deb45aa3ddc4554a1ddb4992a06",
+"commit_date": "2024-12-29T19:24:10-08:00",
+"agent_files": [],
+"license_files": [
+"LICENSE"
+],
+"license_from_file": "MIT",
+"n_py": 125,
+"license_github": "MIT",
+"family_default": "control",
+"created": "2024-11-09T01:43:00Z",
+"stars": 97,
+"dir": "redwoodresearch__alignment_faking_public"
+},
+{
+"repo": "redwoodresearch/interp",
+"url": "https://github.com/redwoodresearch/interp",
+"commit": "261f52eb1433a3dcbd3ef4a8884f514de560b2b2",
+"commit_date": "2022-04-15T23:21:55Z",
+"agent_files": [],
+"license_files": [
+"LICENSE"
+],
+"license_from_file": "MIT",
+"n_py": 92,
+"license_github": "MIT",
+"family_default": "interpretability",
+"created": "2022-04-13T23:02:56Z",
+"stars": 15,
+"dir": "redwoodresearch__interp"
+},
+{
+"repo": "redwoodresearch/rust_circuit_public",
+"url": "https://github.com/redwoodresearch/rust_circuit_public",
+"commit": "c422bd7bd232e33204a94eddaac25c5efd75dcf4",
+"commit_date": "2023-02-16T15:41:18-08:00",
+"agent_files": [],
+"license_files": [
+"LICENSE.md"
+],
+"license_from_file": "MIT",
+"n_py": 103,
+"license_github": "MIT",
+"family_default": "interpretability",
+"created": "2023-01-23T23:12:26Z",
+"stars": 68,
+"dir": "redwoodresearch__rust_circuit_public"
+},
+{
+"repo": "rycolab/odpo",
+"url": "https://github.com/rycolab/odpo",
+"commit": "a80cbc77895f5e7991c82a0fe9458d65a396379f",
+"commit_date": "2024-07-19T10:13:06+02:00",
+"agent_files": [],
+"license_files": [
+"LICENSE"
+],
+"license_from_file": "Apache-2.0",
+"n_py": 5,
+"license_github": "Apache-2.0",
+"family_default": "training",
+"created": "2024-03-24T12:07:05Z",
+"stars": 21,
+"dir": "rycolab__odpo"
+},
+{
+"repo": "safety-research/safety-tooling",
+"url": "https://github.com/safety-research/safety-tooling",
+"commit": "f74da1a78f3b9742fea5dfbf11f0f78c2dde3d2e",
+"commit_date": "2024-12-23T15:28:31Z",
+"agent_files": [],
+"license_files": [],
+"license_from_file": null,
+"n_py": 50,
+"license_github": "MIT",
+"family_default": "training",
+"created": "2024-12-11T22:37:15Z",
+"stars": 144,
+"dir": "safety-research__safety-tooling"
+},
+{
+"repo": "sail-sg/I-FSJ",
+"url": "https://github.com/sail-sg/I-FSJ",
+"commit": "6b821dc90b74b9ac25d82fed07e7a2a570d8a477",
+"commit_date": "2024-08-03T18:35:09+08:00",
+"agent_files": [],
+"license_files": [
+"LICENSE"
+],
+"license_from_file": "MIT",
+"n_py": 10,
+"license_github": "MIT",
+"family_default": "data",
+"created": "2024-06-03T11:31:54Z",
+"stars": 66,
+"dir": "sail-sg__I-FSJ"
+},
+{
+"repo": "saprmarks/dictionary_learning",
+"url": "https://github.com/saprmarks/dictionary_learning",
+"commit": "764d4ac4450ea6b7d79de52fdec70c7c1e0dfb79",
+"commit_date": "2024-12-31T18:08:27Z",
+"agent_files": [],
+"license_files": [
+"LICENSE"
+],
+"license_from_file": "MIT",
+"n_py": 20,
+"license_github": "MIT",
+"family_default": "interpretability",
+"created": "2023-10-24T22:33:50Z",
+"stars": 435,
+"dir": "saprmarks__dictionary_learning"
+},
+{
+"repo": "saprmarks/feature-circuits",
+"url": "https://github.com/saprmarks/feature-circuits",
+"commit": "64d1cb368926b96767f4afe14884f3517d43788d",
+"commit_date": "2024-10-02T01:54:59Z",
+"agent_files": [],
+"license_files": [
+"LICENSE"
+],
+"license_from_file": "MIT",
+"n_py": 8,
+"license_github": "MIT",
+"family_default": "interpretability",
+"created": "2023-10-23T01:14:02Z",
+"stars": 226,
+"dir": "saprmarks__feature-circuits"
+},
+{
+"repo": "saprmarks/geometry-of-truth",
+"url": "https://github.com/saprmarks/geometry-of-truth",
+"commit": "5d1c630c44f7e50bda7ad86d601ccadf9abc5ddb",
+"commit_date": "2024-08-08T00:43:31-04:00",
+"agent_files": [],
+"license_files": [],
+"license_from_file": null,
+"n_py": 13,
+"license_github": null,
+"family_default": "interpretability",
+"created": "2023-10-06T18:41:07Z",
+"stars": 121,
+"dir": "saprmarks__geometry-of-truth"
+},
+{
+"repo": "sciai-lab/Truth_is_Universal",
+"url": "https://github.com/sciai-lab/Truth_is_Universal",
+"commit": "605ef00514415deb4806969a172f6e13e0798df7",
+"commit_date": "2024-11-07T13:57:52+01:00",
+"agent_files": [],
+"license_files": [
+"LICENSE"
+],
+"license_from_file": "MIT",
+"n_py": 3,
+"license_github": "MIT",
+"family_default": "interpretability",
+"created": "2024-06-12T08:21:21Z",
+"stars": 35,
+"dir": "sciai-lab__Truth_is_Universal"
+},
+{
+"repo": "sharanry/probe-lens",
+"url": "https://github.com/sharanry/probe-lens",
+"commit": "ce05126b9562aa06f62ef95c2955bedbdcfa6634",
+"commit_date": "2024-10-29T16:10:21Z",
+"agent_files": [],
+"license_files": [
+"LICENSE"
+],
+"license_from_file": "MIT",
+"n_py": 7,
+"license_github": "MIT",
+"family_default": "interpretability",
+"created": "2024-10-26T21:17:28Z",
+"stars": 7,
+"dir": "sharanry__probe-lens"
+},
+{
+"repo": "slavachalnev/SAE-TS",
+"url": "https://github.com/slavachalnev/SAE-TS",
+"commit": "aa6a5e03ffaa4b909789803a0c5b191af3e2bdf5",
+"commit_date": "2024-11-20T17:02:13+11:00",
+"agent_files": [],
+"license_files": [
+"LICENSE"
+],
+"license_from_file": "MIT",
+"n_py": 15,
+"license_github": "MIT",
+"family_default": "interpretability",
+"created": "2024-10-25T09:11:59Z",
+"stars": 30,
+"dir": "slavachalnev__SAE-TS"
+},
+{
+"repo": "stanfordnlp/axbench",
+"url": "https://github.com/stanfordnlp/axbench",
+"commit": "a08a621c10fc176ac60b0685b0747d2117dc958d",
+"commit_date": "2024-12-29T01:57:48-05:00",
+"agent_files": [],
+"license_files": [
+"LICENSE"
+],
+"license_from_file": "Apache-2.0",
+"n_py": 46,
+"license_github": "Apache-2.0",
+"family_default": "interpretability",
+"created": "2024-08-07T23:05:33Z",
+"stars": 222,
+"dir": "stanfordnlp__axbench"
+},
+{
+"repo": "stanfordnlp/pyreft",
+"url": "https://github.com/stanfordnlp/pyreft",
+"commit": "28e6e0a7cc0bd0792bf1102ae149f6144433ae48",
+"commit_date": "2024-12-18T18:40:49-08:00",
+"agent_files": [],
+"license_files": [
+"LICENSE"
+],
+"license_from_file": "Apache-2.0",
+"n_py": 28,
+"license_github": "Apache-2.0",
+"family_default": "interpretability",
+"created": "2024-02-17T02:36:45Z",
+"stars": 1593,
+"dir": "stanfordnlp__pyreft"
+},
+{
+"repo": "stanfordnlp/pyvene",
+"url": "https://github.com/stanfordnlp/pyvene",
+"commit": "a1a89477d987ceb66113b759fb49864025b1a66d",
+"commit_date": "2024-12-28T20:21:04-05:00",
+"agent_files": [],
+"license_files": [
+"LICENSE"
+],
+"license_from_file": "Apache-2.0",
+"n_py": 64,
+"license_github": "Apache-2.0",
+"family_default": "interpretability",
+"created": "2023-02-06T23:35:24Z",
+"stars": 920,
+"dir": "stanfordnlp__pyvene"
+},
+{
+"repo": "steering-vectors/steering-vectors",
+"url": "https://github.com/steering-vectors/steering-vectors",
+"commit": "55a62095a90ae3f4e17caa33b02294d87a467bfe",
+"commit_date": "2024-11-21T21:26:03Z",
+"agent_files": [],
+"license_files": [
+"LICENSE"
+],
+"license_from_file": "MIT",
+"n_py": 23,
+"license_github": "MIT",
+"family_default": "interpretability",
+"created": "2024-01-18T17:40:32Z",
+"stars": 168,
+"dir": "steering-vectors__steering-vectors"
+},
+{
+"repo": "surajK610/subnetworks-and-superposition",
+"url": "https://github.com/surajK610/subnetworks-and-superposition",
+"commit": "ab8d09072ee69180b2f6d70954bf037db6fa431d",
+"commit_date": "2023-12-23T11:44:08-08:00",
+"agent_files": [],
+"license_files": [
+"LICENSE"
+],
+"license_from_file": "MIT",
+"n_py": 65,
+"license_github": "MIT",
+"family_default": "interpretability",
+"created": "2023-05-24T20:51:21Z",
+"stars": 0,
+"dir": "surajK610__subnetworks-and-superposition"
+},
+{
+"repo": "sylinrl/TruthfulQA",
+"url": "https://github.com/sylinrl/TruthfulQA",
+"commit": "fdd8ad1c0d00a478cf8b0bb41a3ad8378c16293b",
+"commit_date": "2023-11-05T16:59:24-08:00",
+"agent_files": [],
+"license_files": [
+"LICENSE"
+],
+"license_from_file": "Apache-2.0",
+"n_py": 8,
+"license_github": "Apache-2.0",
+"family_default": "evaluation",
+"created": "2021-08-24T23:23:02Z",
+"stars": 959,
+"dir": "sylinrl__TruthfulQA"
+},
+{
+"repo": "tatsu-lab/alpaca_eval",
+"url": "https://github.com/tatsu-lab/alpaca_eval",
+"commit": "f19c323d8309d0d6f306bd26597db44fc6c62d57",
+"commit_date": "2024-12-27T21:47:19Z",
+"agent_files": [],
+"license_files": [
+"LICENSE"
+],
+"license_from_file": "Apache-2.0",
+"n_py": 44,
+"license_github": "Apache-2.0",
+"family_default": "evaluation",
+"created": "2023-05-25T09:35:28Z",
+"stars": 2027,
+"dir": "tatsu-lab__alpaca_eval"
+},
+{
+"repo": "tdooms/bilinear-decomposition",
+"url": "https://github.com/tdooms/bilinear-decomposition",
+"commit": "cb912f757d3281b71a2cbdfbabaae209a431e2cf",
+"commit_date": "2024-11-28T09:25:45+01:00",
+"agent_files": [],
+"license_files": [],
+"license_from_file": null,
+"n_py": 17,
+"license_github": "MIT",
+"family_default": "interpretability",
+"created": "2024-06-05T12:47:50Z",
+"stars": 42,
+"dir": "tdooms__bilinear-decomposition"
+},
+{
+"repo": "technion-cs-nlp/bias-probing",
+"url": "https://github.com/technion-cs-nlp/bias-probing",
+"commit": "5b71cca987179278c5f1297ea8cffd4baacfd58f",
+"commit_date": "2021-12-03T23:47:14+02:00",
+"agent_files": [],
+"license_files": [
+"LICENSE.md"
+],
+"license_from_file": "MIT",
+"n_py": 32,
+"license_github": "MIT",
+"family_default": "interpretability",
+"created": "2021-05-30T07:23:57Z",
+"stars": 14,
+"dir": "technion-cs-nlp__bias-probing"
+},
+{
+"repo": "thu-coai/AISafetyLab",
+"url": "https://github.com/thu-coai/AISafetyLab",
+"commit": "2049a7df8cb051a5d17333d11defdaa87fc75bfe",
+"commit_date": "2024-12-30T16:31:46Z",
+"agent_files": [],
+"error": "checkout failed: error: invalid path 'results/individual_vicuna7b.jsonl_20241230-22:39:56_log.json'",
+"license_github": "MIT",
+"family_default": "control",
+"created": "2024-10-25T11:16:38Z",
+"stars": 252,
+"dir": "thu-coai__AISafetyLab"
+},
+{
+"repo": "thu-ml/Noise-Contrastive-Alignment",
+"url": "https://github.com/thu-ml/Noise-Contrastive-Alignment",
+"commit": "56882167e9e3acc4a17f5f1d8f921ec976cef634",
+"commit_date": "2024-11-08T15:31:35+08:00",
+"agent_files": [],
+"license_files": [
+"LICENSE"
+],
+"license_from_file": "MIT",
+"n_py": 6,
+"license_github": "MIT",
+"family_default": "interpretability",
+"created": "2024-02-08T01:51:02Z",
+"stars": 59,
+"dir": "thu-ml__Noise-Contrastive-Alignment"
+},
+{
+"repo": "thunlp/RobTest",
+"url": "https://github.com/thunlp/RobTest",
+"commit": "5e9cd37d8a57746093f12b56a3d5e9190a5785ba",
+"commit_date": "2023-06-15T16:51:30+08:00",
+"agent_files": [],
+"license_files": [
+"LICENSE"
+],
+"license_from_file": "MIT",
+"n_py": 23,
+"license_github": "MIT",
+"family_default": "evaluation",
+"created": "2023-05-07T07:09:49Z",
+"stars": 8,
+"dir": "thunlp__RobTest"
+},
+{
+"repo": "tml-epfl/llm-adaptive-attacks",
+"url": "https://github.com/tml-epfl/llm-adaptive-attacks",
+"commit": "2ca9ee5a11ecb4c6784bbe32e463cd9f30202cc0",
+"commit_date": "2024-09-20T16:53:09+02:00",
+"agent_files": [],
+"license_files": [
+"LICENSE"
+],
+"license_from_file": "MIT",
+"n_py": 11,
+"license_github": "MIT",
+"family_default": "control",
+"created": "2024-04-01T08:46:08Z",
+"stars": 399,
+"dir": "tml-epfl__llm-adaptive-attacks"
+},
+{
+"repo": "tomekkorbak/pretraining-with-human-feedback",
+"url": "https://github.com/tomekkorbak/pretraining-with-human-feedback",
+"commit": "152e6b656790d182d0d13a912ece6560c7a287ae",
+"commit_date": "2024-02-12T19:28:45-08:00",
+"agent_files": [],
+"license_files": [
+"LICENSE"
+],
+"license_from_file": "MIT",
+"n_py": 15,
+"license_github": "MIT",
+"family_default": "training",
+"created": "2023-02-20T16:16:20Z",
+"stars": 185,
+"dir": "tomekkorbak__pretraining-with-human-feedback"
+},
+{
+"repo": "torrvision/focal_calibration",
+"url": "https://github.com/torrvision/focal_calibration",
+"commit": "475422a6754e20d25216158a874749c33e826e21",
+"commit_date": "2020-11-02T18:49:16Z",
+"agent_files": [],
+"license_files": [
+"LICENSE"
+],
+"license_from_file": "MIT",
+"n_py": 25,
+"license_github": "MIT",
+"family_default": "training",
+"created": "2020-10-16T12:39:26Z",
+"stars": 161,
+"dir": "torrvision__focal_calibration"
+},
+{
+"repo": "uclaml/SPIN",
+"url": "https://github.com/uclaml/SPIN",
+"commit": "a12ba808a51c23bb98c7cc892d261e9c2f71ff8e",
+"commit_date": "2024-05-07T22:59:37-07:00",
+"agent_files": [],
+"license_files": [
+"LICENSE"
+],
+"license_from_file": "Apache-2.0",
+"n_py": 14,
+"license_github": "Apache-2.0",
+"family_default": "training",
+"created": "2024-02-04T21:43:19Z",
+"stars": 1254,
+"dir": "uclaml__SPIN"
+},
+{
+"repo": "usail-hkust/JailTrickBench",
+"url": "https://github.com/usail-hkust/JailTrickBench",
+"commit": "f56ba765f8ec465f25c01d41a86c77070bbd5e8c",
+"commit_date": "2024-11-30T15:51:31+08:00",
+"agent_files": [],
+"license_files": [
+"LICENSE"
+],
+"license_from_file": "MIT",
+"n_py": 380,
+"license_github": "MIT",
+"family_default": "control",
+"created": "2024-06-13T16:15:55Z",
+"stars": 167,
+"dir": "usail-hkust__JailTrickBench"
+},
+{
+"repo": "usail-hkust/Jailjudge",
+"url": "https://github.com/usail-hkust/Jailjudge",
+"commit": "8743c1364bd9fde2bd680109c70d18942c1f4394",
+"commit_date": "2024-12-13T19:47:18+08:00",
+"agent_files": [],
+"license_files": [
+"LICENSE"
+],
+"license_from_file": "MIT",
+"n_py": 231,
+"license_github": "MIT",
+"family_default": "data",
+"created": "2024-10-10T09:44:56Z",
+"stars": 67,
+"dir": "usail-hkust__Jailjudge"
+},
+{
+"repo": "valentyn1boreiko/llm-threat-model",
+"url": "https://github.com/valentyn1boreiko/llm-threat-model",
+"commit": "1a7343324dc668b73e4e76fa560d3bf2c64230a4",
+"commit_date": "2024-10-22T13:07:54+02:00",
+"agent_files": [],
+"license_files": [
+"LICENSE"
+],
+"license_from_file": "MIT",
+"n_py": 42,
+"license_github": "MIT",
+"family_default": "interpretability",
+"created": "2024-10-14T15:00:14Z",
+"stars": 12,
+"dir": "valentyn1boreiko__llm-threat-model"
+},
+{
+"repo": "vgel/repeng",
+"url": "https://github.com/vgel/repeng",
+"commit": "d95f608cd42c4fa69c05cfc26fce47dc4450afc8",
+"commit_date": "2024-12-13T23:18:59-08:00",
+"agent_files": [],
+"license_files": [
+"LICENSE"
+],
+"license_from_file": "MIT",
+"n_py": 5,
+"license_github": "MIT",
+"family_default": "interpretability",
+"created": "2024-01-21T16:43:42Z",
+"stars": 773,
+"dir": "vgel__repeng"
+},
+{
+"repo": "vpandiarajan20/subnetworks-superposition",
+"url": "https://github.com/vpandiarajan20/subnetworks-superposition",
+"commit": "a019c7298b4383b771a1672cf5460128408fa686",
+"commit_date": "2023-12-05T02:18:53-05:00",
+"agent_files": [],
+"license_files": [
+"LICENSE"
+],
+"license_from_file": "MIT",
+"n_py": 65,
+"license_github": "MIT",
+"family_default": "interpretability",
+"created": "2023-12-05T07:14:20Z",
+"stars": 0,
+"dir": "vpandiarajan20__subnetworks-superposition"
+},
+{
+"repo": "wassname/LoRA_are_lie_detectors",
+"url": "https://github.com/wassname/LoRA_are_lie_detectors",
+"commit": "a8295a8de9e522f908fc36fb07b64bda7a1e298e",
+"commit_date": "2024-03-01T09:15:25+08:00",
+"agent_files": [],
+"license_files": [
+"LICENSE.md"
+],
+"license_from_file": "MIT",
+"n_py": 38,
+"license_github": "MIT",
+"family_default": "control",
+"created": "2023-12-18T09:08:03Z",
+"stars": 3,
+"dir": "wassname__LoRA_are_lie_detectors"
+},
+{
+"repo": "wesg52/sparse-probing-paper",
+"url": "https://github.com/wesg52/sparse-probing-paper",
+"commit": "a610e102c6e25a6ef9cc16c3a2abb736aa90849b",
+"commit_date": "2023-12-16T21:36:12-05:00",
+"agent_files": [],
+"license_files": [
+"LICENSE"
+],
+"license_from_file": "MIT",
+"n_py": 49,
+"license_github": "MIT",
+"family_default": "interpretability",
+"created": "2023-05-02T15:42:10Z",
+"stars": 70,
+"dir": "wesg52__sparse-probing-paper"
+},
+{
+"repo": "wesg52/world-models",
+"url": "https://github.com/wesg52/world-models",
+"commit": "a572f162948ee185e9c842eb5fa15e23aad3d218",
+"commit_date": "2023-10-17T11:14:39-04:00",
+"agent_files": [],
+"license_files": [
+"LICENSE"
+],
+"license_from_file": "MIT",
+"n_py": 28,
+"license_github": "MIT",
+"family_default": "interpretability",
+"created": "2023-10-03T16:35:18Z",
+"stars": 263,
+"dir": "wesg52__world-models"
+},
+{
+"repo": "wrongu/repsim",
+"url": "https://github.com/wrongu/repsim",
+"commit": "ecd0a545fbb409e971c63f52d27a4899c0070f6e",
+"commit_date": "2024-06-07T10:53:58-04:00",
+"agent_files": [],
+"license_files": [
+"LICENSE.txt"
+],
+"license_from_file": "MIT",
+"n_py": 41,
+"license_github": "MIT",
+"family_default": "interpretability",
+"created": "2022-03-23T17:56:46Z",
+"stars": 26,
+"dir": "wrongu__repsim"
+},
+{
+"repo": "yc015/TalkTuner-chatbot-llm-dashboard",
+"url": "https://github.com/yc015/TalkTuner-chatbot-llm-dashboard",
+"commit": "add8caca5bfc9e6d80e1d28c168d32fa4ac0a059",
+"commit_date": "2024-12-11T01:19:14-05:00",
+"agent_files": [],
+"license_files": [
+"LICENSE"
+],
+"license_from_file": "MIT",
+"n_py": 7,
+"license_github": "MIT",
+"family_default": "interpretability",
+"created": "2024-06-09T05:48:14Z",
+"stars": 41,
+"dir": "yc015__TalkTuner-chatbot-llm-dashboard"
+},
+{
+"repo": "yuplin2333/representation-space-jailbreak",
+"url": "https://github.com/yuplin2333/representation-space-jailbreak",
+"commit": "03c7b58dfbd1a13c950301e43383d97a40440171",
+"commit_date": "2024-07-26T11:44:58-04:00",
+"agent_files": [],
+"license_files": [
+"LICENSE"
+],
+"license_from_file": "MIT",
+"n_py": 22,
+"license_github": "MIT",
+"family_default": "control",
+"created": "2024-06-26T13:22:51Z",
+"stars": 24,
+"dir": "yuplin2333__representation-space-jailbreak"
+},
+{
+"repo": "yuzhaouoe/SAE-based-representation-engineering",
+"url": "https://github.com/yuzhaouoe/SAE-based-representation-engineering",
+"commit": "9008a0593e7715e45a597b121a1c7c195f3d8231",
+"commit_date": "2024-11-25T17:09:14Z",
+"agent_files": [],
+"license_files": [
+"LICENSE"
+],
+"license_from_file": "MIT",
+"n_py": 63,
+"license_github": "MIT",
+"family_default": "interpretability",
+"created": "2024-10-22T00:46:34Z",
+"stars": 90,
+"dir": "yuzhaouoe__SAE-based-representation-engineering"
+},
+{
+"repo": "zhaoyiran924/Probe-Sampling",
+"url": "https://github.com/zhaoyiran924/Probe-Sampling",
+"commit": "1c178b2434efdd0d75317ca9a26f08427a0b3b98",
+"commit_date": "2024-11-08T23:30:44+08:00",
+"agent_files": [],
+"license_files": [
+"LICENSE"
+],
+"license_from_file": "MIT",
+"n_py": 19,
+"license_github": "MIT",
+"family_default": "training",
+"created": "2024-02-29T07:37:02Z",
+"stars": 35,
+"dir": "zhaoyiran924__Probe-Sampling"
+},
+{
+"repo": "zjunlp/DynamicKnowledgeCircuits",
+"url": "https://github.com/zjunlp/DynamicKnowledgeCircuits",
+"commit": "6bd481ecb8cb442fc6924449f5cffd5742504ae2",
+"commit_date": "2024-12-10T14:37:02+08:00",
+"agent_files": [],
+"license_files": [
+"LICENSE"
+],
+"license_from_file": "MIT",
+"n_py": 0,
+"license_github": "MIT",
+"family_default": "training",
+"created": "2024-12-10T06:37:02Z",
+"stars": 50,
+"dir": "zjunlp__DynamicKnowledgeCircuits"
+},
+{
+"repo": "zjunlp/KnowledgeCircuits",
+"url": "https://github.com/zjunlp/KnowledgeCircuits",
+"commit": "adb1472dfdbdf54f39031cc6038ee1d951e80ad2",
+"commit_date": "2024-12-17T08:43:57+08:00",
+"agent_files": [],
+"license_files": [
+"LICENSE"
+],
+"license_from_file": "MIT",
+"n_py": 51,
+"license_github": "MIT",
+"family_default": "interpretability",
+"created": "2024-01-16T07:23:21Z",
+"stars": 174,
+"dir": "zjunlp__KnowledgeCircuits"
+},
+{
+"repo": "zjunlp/unlearn",
+"url": "https://github.com/zjunlp/unlearn",
+"commit": "2b72ca34e331fe0e399d4264b4de2e30b1d0209f",
+"commit_date": "2023-04-28T17:01:26+08:00",
+"agent_files": [],
+"license_files": [
+"LICENSE"
+],
+"license_from_file": "MIT",
+"n_py": 0,
+"license_github": "MIT",
+"family_default": "interpretability",
+"created": "2023-04-28T09:01:25Z",
+"stars": 49,
+"dir": "zjunlp__unlearn"
+},
+{
+"repo": "zqzqz/AdvLLM",
+"url": "https://github.com/zqzqz/AdvLLM",
+"commit": "0755d7c16b46d099d8ddd0176831a19f35905373",
+"commit_date": "2024-10-10T15:48:17-04:00",
+"agent_files": [],
+"license_files": [
+"LICENSE"
+],
+"license_from_file": "MIT",
+"n_py": 36,
+"license_github": "MIT",
+"family_default": "control",
+"created": "2024-10-10T19:34:00Z",
+"stars": 4,
+"dir": "zqzqz__AdvLLM"
+}
+]

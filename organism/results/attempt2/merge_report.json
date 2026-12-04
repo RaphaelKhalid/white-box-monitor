@@ -1,0 +1,10 @@
+{
+ "modules": 352,
+ "scale": 2.0,
+ "max_abs_delta": 0.01863998919725418,
+ "mean_rel_delta": 0.034001995579191396,
+ "stored_change_cosine_mean": 1.0107331409711728,
+ "stored_change_cosine_min": 0.9951656460762024,
+ "warning": null,
+ "merged_keys": 352
+}

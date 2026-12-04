@@ -1,0 +1,6 @@
+# Intermediate files that hold third-party code or are rebuilt by the scripts (pinned commits make them reproducible)
+work/candidates.jsonl
+work/gen_rows.jsonl
+work/_*
+work/*.log
+__pycache__/

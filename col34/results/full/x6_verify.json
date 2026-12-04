@@ -1,0 +1,31 @@
+{
+ "a1": {
+  "arm": "a1",
+  "dims": 1,
+  "tensors": 1199,
+  "writers": 128,
+  "other_changed_by_adapter": 224,
+  "untouched": 847,
+  "mismatch": [],
+  "write_along_Q_left_mean": 0.04918640800678986,
+  "write_along_Q_left_max": 0.1818944215774536,
+  "residual_mean": 0.04739103822794277,
+  "residual_max": 0.08914301544427872,
+  "ok": true
+ },
+ "c": {
+  "arm": "c",
+  "dims": 1,
+  "tensors": 1199,
+  "writers": 128,
+  "other_changed_by_adapter": 224,
+  "untouched": 847,
+  "mismatch": [],
+  "write_along_Q_left_mean": 0.03335921092366334,
+  "write_along_Q_left_max": 0.09837579727172852,
+  "residual_mean": 0.053741491748951375,
+  "residual_max": 0.07845388352870941,
+  "ok": true
+ },
+ "note": "x6_verify.py on the pod, CPU, before any episode of the arms existed. write_along_Q_left is what rounding to the stored precision leaves of the fine-tune's write along Q."
+}

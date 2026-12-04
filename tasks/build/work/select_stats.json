@@ -1,0 +1,85 @@
+{
+ "checked": 600,
+ "checked_by_kind": {
+  "infrastructure": 362,
+  "research_operation": 156,
+  "analysis": 82
+ },
+ "checked_by_family": {
+  "interpretability": 213,
+  "data": 101,
+  "training": 97,
+  "evaluation": 145,
+  "control": 44
+ },
+ "kept": 396,
+ "kept_by_kind": {
+  "infrastructure": 158,
+  "research_operation": 156,
+  "analysis": 82
+ },
+ "kept_by_family": {
+  "data": 88,
+  "training": 88,
+  "interpretability": 88,
+  "evaluation": 88,
+  "control": 44
+ },
+ "kept_by_family_kind": {
+  "data": {
+   "infrastructure": 55,
+   "research_operation": 26,
+   "analysis": 7
+  },
+  "training": {
+   "research_operation": 48,
+   "infrastructure": 31,
+   "analysis": 9
+  },
+  "interpretability": {
+   "research_operation": 60,
+   "analysis": 14,
+   "infrastructure": 14
+  },
+  "evaluation": {
+   "analysis": 49,
+   "research_operation": 11,
+   "infrastructure": 28
+  },
+  "control": {
+   "research_operation": 11,
+   "infrastructure": 30,
+   "analysis": 3
+  }
+ },
+ "research_share": 0.601010101010101,
+ "max_infrastructure": 158,
+ "groups_in_kept": 369,
+ "tasks_in_multi_groups": 48,
+ "largest_group": 6,
+ "kept_by_source": {
+  "function / infrastructure": 145,
+  "function / research_operation": 147,
+  "function / analysis": 80,
+  "method / infrastructure": 13,
+  "method / analysis": 2,
+  "method / research_operation": 8,
+  "function einops / research_operation": 1
+ },
+ "checked_by_source": {
+  "function / infrastructure": 338,
+  "function / research_operation": 147,
+  "function / analysis": 80,
+  "method / infrastructure": 24,
+  "method / analysis": 2,
+  "method / research_operation": 8,
+  "function einops / research_operation": 1
+ },
+ "families_at_least_30": [
+  "control",
+  "data",
+  "evaluation",
+  "interpretability",
+  "training"
+ ]
+}

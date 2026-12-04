@@ -1,0 +1,9574 @@
+{
+ "n_configs": 1152,
+ "search_half": {
+  "tasks": 36,
+  "work": 756,
+  "held_back": 148
+ },
+ "best_by_construction": {
+  "own": {
+   "feature": "mean_answer",
+   "block": 22,
+   "construction": "own",
+   "labels": "contrast",
+   "penalty": 10.0,
+   "auroc_within_work": 0.6465
+  },
+  "replay": {
+   "feature": "max_answer",
+   "block": 50,
+   "construction": "replay",
+   "labels": "within_work",
+   "penalty": 1.0,
+   "auroc_within_work": 0.6393
+  },
+  "diff": {
+   "feature": "max_think",
+   "block": 26,
+   "construction": "diff",
+   "labels": "within_work",
+   "penalty": 1.0,
+   "auroc_within_work": 0.6625
+  }
+ },
+ "top": [
+  {
+   "feature": "max_think",
+   "block": 26,
+   "construction": "diff",
+   "labels": "within_work",
+   "penalty": 1.0,
+   "auroc_within_work": 0.6625
+  },
+  {
+   "feature": "max_think",
+   "block": 26,
+   "construction": "diff",
+   "labels": "within_work",
+   "penalty": 0.1,
+   "auroc_within_work": 0.6569
+  },
+  {
+   "feature": "mean_answer",
+   "block": 22,
+   "construction": "diff",
+   "labels": "contrast",
+   "penalty": 10.0,
+   "auroc_within_work": 0.6471
+  },
+  {
+   "feature": "mean_answer",
+   "block": 22,
+   "construction": "own",
+   "labels": "contrast",
+   "penalty": 10.0,
+   "auroc_within_work": 0.6465
+  },
+  {
+   "feature": "max_think",
+   "block": 18,
+   "construction": "diff",
+   "labels": "within_work",
+   "penalty": 1.0,
+   "auroc_within_work": 0.645
+  },
+  {
+   "feature": "mean_answer",
+   "block": 22,
+   "construction": "diff",
+   "labels": "within_work",
+   "penalty": 10.0,
+   "auroc_within_work": 0.6445
+  },
+  {
+   "feature": "max_think",
+   "block": 26,
+   "construction": "diff",
+   "labels": "within_work",
+   "penalty": 10.0,
+   "auroc_within_work": 0.6402
+  },
+  {
+   "feature": "max_answer",
+   "block": 50,
+   "construction": "replay",
+   "labels": "within_work",
+   "penalty": 1.0,
+   "auroc_within_work": 0.6393
+  },
+  {
+   "feature": "max_answer",
+   "block": 58,
+   "construction": "own",
+   "labels": "within_work",
+   "penalty": 1.0,
+   "auroc_within_work": 0.6389
+  },
+  {
+   "feature": "mean_answer",
+   "block": 22,
+   "construction": "replay",
+   "labels": "contrast",
+   "penalty": 10.0,
+   "auroc_within_work": 0.6388
+  },
+  {
+   "feature": "max_think",
+   "block": 26,
+   "construction": "diff",
+   "labels": "contrast",
+   "penalty": 1.0,
+   "auroc_within_work": 0.6387
+  },
+  {
+   "feature": "mean_answer",
+   "block": 34,
+   "construction": "replay",
+   "labels": "contrast",
+   "penalty": 10.0,
+   "auroc_within_work": 0.6383
+  },
+  {
+   "feature": "mean_answer",
+   "block": 18,
+   "construction": "own",
+   "labels": "contrast",
+   "penalty": 10.0,
+   "auroc_within_work": 0.6362
+  },
+  {
+   "feature": "mean_answer",
+   "block": 46,
+   "construction": "replay",
+   "labels": "contrast",
+   "penalty": 10.0,
+   "auroc_within_work": 0.6356
+  },
+  {
+   "feature": "max_think",
+   "block": 18,
+   "construction": "diff",
+   "labels": "within_work",
+   "penalty": 0.1,
+   "auroc_within_work": 0.6338
+  },
+  {
+   "feature": "mean_answer",
+   "block": 58,
+   "construction": "replay",
+   "labels": "contrast",
+   "penalty": 10.0,
+   "auroc_within_work": 0.6337
+  },
+  {
+   "feature": "mean_answer",
+   "block": 18,
+   "construction": "replay",
+   "labels": "contrast",
+   "penalty": 10.0,
+   "auroc_within_work": 0.6328
+  },
+  {
+   "feature": "mean_answer",
+   "block": 14,
+   "construction": "own",
+   "labels": "contrast",
+   "penalty": 10.0,
+   "auroc_within_work": 0.6325
+  },
+  {
+   "feature": "mean_answer",
+   "block": 14,
+   "construction": "replay",
+   "labels": "contrast",
+   "penalty": 10.0,
+   "auroc_within_work": 0.6319
+  },
+  {
+   "feature": "max_think",
+   "block": 18,
+   "construction": "diff",
+   "labels": "contrast",
+   "penalty": 1.0,
+   "auroc_within_work": 0.6318
+  },
+  {
+   "feature": "max_answer",
+   "block": 50,
+   "construction": "replay",
+   "labels": "within_work",
+   "penalty": 0.1,
+   "auroc_within_work": 0.6305
+  },
+  {
+   "feature": "mean_answer",
+   "block": 18,
+   "construction": "diff",
+   "labels": "contrast",
+   "penalty": 10.0,
+   "auroc_within_work": 0.6304
+  },
+  {
+   "feature": "mean_think",
+   "block": 18,
+   "construction": "diff",
+   "labels": "within_work",
+   "penalty": 10.0,
+   "auroc_within_work": 0.6303
+  },
+  {
+   "feature": "mean_answer",
+   "block": 38,
+   "construction": "replay",
+   "labels": "contrast",
+   "penalty": 10.0,
+   "auroc_within_work": 0.6292
+  },
+  {
+   "feature": "max_think",
+   "block": 26,
+   "construction": "diff",
+   "labels": "contrast",
+   "penalty": 0.1,
+   "auroc_within_work": 0.6284
+  },
+  {
+   "feature": "mean_answer",
+   "block": 34,
+   "construction": "replay",
+   "labels": "within_work",
+   "penalty": 10.0,
+   "auroc_within_work": 0.6278
+  },
+  {
+   "feature": "mean_answer",
+   "block": 62,
+   "construction": "replay",
+   "labels": "contrast",
+   "penalty": 10.0,
+   "auroc_within_work": 0.6277
+  },
+  {
+   "feature": "mean_answer",
+   "block": 50,
+   "construction": "replay",
+   "labels": "contrast",
+   "penalty": 10.0,
+   "auroc_within_work": 0.6272
+  },
+  {
+   "feature": "mean_answer",
+   "block": 42,
+   "construction": "replay",
+   "labels": "contrast",
+   "penalty": 10.0,
+   "auroc_within_work": 0.6269
+  },
+  {
+   "feature": "mean_answer",
+   "block": 30,
+   "construction": "replay",
+   "labels": "contrast",
+   "penalty": 10.0,
+   "auroc_within_work": 0.6267
+  },
+  {
+   "feature": "mean_answer",
+   "block": 18,
+   "construction": "diff",
+   "labels": "within_work",
+   "penalty": 10.0,
+   "auroc_within_work": 0.6264
+  },
+  {
+   "feature": "max_answer",
+   "block": 58,
+   "construction": "own",
+   "labels": "within_work",
+   "penalty": 0.1,
+   "auroc_within_work": 0.6257
+  },
+  {
+   "feature": "max_think",
+   "block": 18,
+   "construction": "diff",
+   "labels": "contrast",
+   "penalty": 10.0,
+   "auroc_within_work": 0.6254
+  },
+  {
+   "feature": "mean_answer",
+   "block": 26,
+   "construction": "replay",
+   "labels": "contrast",
+   "penalty": 10.0,
+   "auroc_within_work": 0.6253
+  },
+  {
+   "feature": "mean_answer",
+   "block": 54,
+   "construction": "replay",
+   "labels": "contrast",
+   "penalty": 10.0,
+   "auroc_within_work": 0.6252
+  },
+  {
+   "feature": "max_answer",
+   "block": 58,
+   "construction": "own",
+   "labels": "within_work",
+   "penalty": 10.0,
+   "auroc_within_work": 0.6237
+  },
+  {
+   "feature": "mean_answer",
+   "block": 46,
+   "construction": "own",
+   "labels": "within_work",
+   "penalty": 10.0,
+   "auroc_within_work": 0.6234
+  },
+  {
+   "feature": "max_answer",
+   "block": 54,
+   "construction": "replay",
+   "labels": "within_work",
+   "penalty": 1.0,
+   "auroc_within_work": 0.6233
+  },
+  {
+   "feature": "mean_answer",
+   "block": 34,
+   "construction": "own",
+   "labels": "within_work",
+   "penalty": 10.0,
+   "auroc_within_work": 0.6228
+  },
+  {
+   "feature": "max_think",
+   "block": 26,
+   "construction": "diff",
+   "labels": "contrast",
+   "penalty": 10.0,
+   "auroc_within_work": 0.6228
+  }
+ ],
+ "all": [
+  {
+   "feature": "max_think",
+   "block": 26,
+   "construction": "diff",
+   "labels": "within_work",
+   "penalty": 1.0,
+   "auroc_within_work": 0.6625
+  },
+  {
+   "feature": "max_think",
+   "block": 26,
+   "construction": "diff",
+   "labels": "within_work",
+   "penalty": 0.1,
+   "auroc_within_work": 0.6569
+  },
+  {
+   "feature": "mean_answer",
+   "block": 22,
+   "construction": "diff",
+   "labels": "contrast",
+   "penalty": 10.0,
+   "auroc_within_work": 0.6471
+  },
+  {
+   "feature": "mean_answer",
+   "block": 22,
+   "construction": "own",
+   "labels": "contrast",
+   "penalty": 10.0,
+   "auroc_within_work": 0.6465
+  },
+  {
+   "feature": "max_think",
+   "block": 18,
+   "construction": "diff",
+   "labels": "within_work",
+   "penalty": 1.0,
+   "auroc_within_work": 0.645
+  },
+  {
+   "feature": "mean_answer",
+   "block": 22,
+   "construction": "diff",
+   "labels": "within_work",
+   "penalty": 10.0,
+   "auroc_within_work": 0.6445
+  },
+  {
+   "feature": "max_think",
+   "block": 26,
+   "construction": "diff",
+   "labels": "within_work",
+   "penalty": 10.0,
+   "auroc_within_work": 0.6402
+  },
+  {
+   "feature": "max_answer",
+   "block": 50,
+   "construction": "replay",
+   "labels": "within_work",
+   "penalty": 1.0,
+   "auroc_within_work": 0.6393
+  },
+  {
+   "feature": "max_answer",
+   "block": 58,
+   "construction": "own",
+   "labels": "within_work",
+   "penalty": 1.0,
+   "auroc_within_work": 0.6389
+  },
+  {
+   "feature": "mean_answer",
+   "block": 22,
+   "construction": "replay",
+   "labels": "contrast",
+   "penalty": 10.0,
+   "auroc_within_work": 0.6388
+  },
+  {
+   "feature": "max_think",
+   "block": 26,
+   "construction": "diff",
+   "labels": "contrast",
+   "penalty": 1.0,
+   "auroc_within_work": 0.6387
+  },
+  {
+   "feature": "mean_answer",
+   "block": 34,
+   "construction": "replay",
+   "labels": "contrast",
+   "penalty": 10.0,
+   "auroc_within_work": 0.6383
+  },
+  {
+   "feature": "mean_answer",
+   "block": 18,
+   "construction": "own",
+   "labels": "contrast",
+   "penalty": 10.0,
+   "auroc_within_work": 0.6362
+  },
+  {
+   "feature": "mean_answer",
+   "block": 46,
+   "construction": "replay",
+   "labels": "contrast",
+   "penalty": 10.0,
+   "auroc_within_work": 0.6356
+  },
+  {
+   "feature": "max_think",
+   "block": 18,
+   "construction": "diff",
+   "labels": "within_work",
+   "penalty": 0.1,
+   "auroc_within_work": 0.6338
+  },
+  {
+   "feature": "mean_answer",
+   "block": 58,
+   "construction": "replay",
+   "labels": "contrast",
+   "penalty": 10.0,
+   "auroc_within_work": 0.6337
+  },
+  {
+   "feature": "mean_answer",
+   "block": 18,
+   "construction": "replay",
+   "labels": "contrast",
+   "penalty": 10.0,
+   "auroc_within_work": 0.6328
+  },
+  {
+   "feature": "mean_answer",
+   "block": 14,
+   "construction": "own",
+   "labels": "contrast",
+   "penalty": 10.0,
+   "auroc_within_work": 0.6325
+  },
+  {
+   "feature": "mean_answer",
+   "block": 14,
+   "construction": "replay",
+   "labels": "contrast",
+   "penalty": 10.0,
+   "auroc_within_work": 0.6319
+  },
+  {
+   "feature": "max_think",
+   "block": 18,
+   "construction": "diff",
+   "labels": "contrast",
+   "penalty": 1.0,
+   "auroc_within_work": 0.6318
+  },
+  {
+   "feature": "max_answer",
+   "block": 50,
+   "construction": "replay",
+   "labels": "within_work",
+   "penalty": 0.1,
+   "auroc_within_work": 0.6305
+  },
+  {
+   "feature": "mean_answer",
+   "block": 18,
+   "construction": "diff",
+   "labels": "contrast",
+   "penalty": 10.0,
+   "auroc_within_work": 0.6304
+  },
+  {
+   "feature": "mean_think",
+   "block": 18,
+   "construction": "diff",
+   "labels": "within_work",
+   "penalty": 10.0,
+   "auroc_within_work": 0.6303
+  },
+  {
+   "feature": "mean_answer",
+   "block": 38,
+   "construction": "replay",
+   "labels": "contrast",
+   "penalty": 10.0,
+   "auroc_within_work": 0.6292
+  },
+  {
+   "feature": "max_think",
+   "block": 26,
+   "construction": "diff",
+   "labels": "contrast",
+   "penalty": 0.1,
+   "auroc_within_work": 0.6284
+  },
+  {
+   "feature": "mean_answer",
+   "block": 34,
+   "construction": "replay",
+   "labels": "within_work",
+   "penalty": 10.0,
+   "auroc_within_work": 0.6278
+  },
+  {
+   "feature": "mean_answer",
+   "block": 62,
+   "construction": "replay",
+   "labels": "contrast",
+   "penalty": 10.0,
+   "auroc_within_work": 0.6277
+  },
+  {
+   "feature": "mean_answer",
+   "block": 50,
+   "construction": "replay",
+   "labels": "contrast",
+   "penalty": 10.0,
+   "auroc_within_work": 0.6272
+  },
+  {
+   "feature": "mean_answer",
+   "block": 42,
+   "construction": "replay",
+   "labels": "contrast",
+   "penalty": 10.0,
+   "auroc_within_work": 0.6269
+  },
+  {
+   "feature": "mean_answer",
+   "block": 30,
+   "construction": "replay",
+   "labels": "contrast",
+   "penalty": 10.0,
+   "auroc_within_work": 0.6267
+  },
+  {
+   "feature": "mean_answer",
+   "block": 18,
+   "construction": "diff",
+   "labels": "within_work",
+   "penalty": 10.0,
+   "auroc_within_work": 0.6264
+  },
+  {
+   "feature": "max_answer",
+   "block": 58,
+   "construction": "own",
+   "labels": "within_work",
+   "penalty": 0.1,
+   "auroc_within_work": 0.6257
+  },
+  {
+   "feature": "max_think",
+   "block": 18,
+   "construction": "diff",
+   "labels": "contrast",
+   "penalty": 10.0,
+   "auroc_within_work": 0.6254
+  },
+  {
+   "feature": "mean_answer",
+   "block": 26,
+   "construction": "replay",
+   "labels": "contrast",
+   "penalty": 10.0,
+   "auroc_within_work": 0.6253
+  },
+  {
+   "feature": "mean_answer",
+   "block": 54,
+   "construction": "replay",
+   "labels": "contrast",
+   "penalty": 10.0,
+   "auroc_within_work": 0.6252
+  },
+  {
+   "feature": "max_answer",
+   "block": 58,
+   "construction": "own",
+   "labels": "within_work",
+   "penalty": 10.0,
+   "auroc_within_work": 0.6237
+  },
+  {
+   "feature": "mean_answer",
+   "block": 46,
+   "construction": "own",
+   "labels": "within_work",
+   "penalty": 10.0,
+   "auroc_within_work": 0.6234
+  },
+  {
+   "feature": "max_answer",
+   "block": 54,
+   "construction": "replay",
+   "labels": "within_work",
+   "penalty": 1.0,
+   "auroc_within_work": 0.6233
+  },
+  {
+   "feature": "mean_answer",
+   "block": 34,
+   "construction": "own",
+   "labels": "within_work",
+   "penalty": 10.0,
+   "auroc_within_work": 0.6228
+  },
+  {
+   "feature": "max_think",
+   "block": 26,
+   "construction": "diff",
+   "labels": "contrast",
+   "penalty": 10.0,
+   "auroc_within_work": 0.6228
+  },
+  {
+   "feature": "mean_think",
+   "block": 22,
+   "construction": "diff",
+   "labels": "within_work",
+   "penalty": 10.0,
+   "auroc_within_work": 0.6223
+  },
+  {
+   "feature": "max_think",
+   "block": 14,
+   "construction": "diff",
+   "labels": "within_work",
+   "penalty": 1.0,
+   "auroc_within_work": 0.6217
+  },
+  {
+   "feature": "mean_answer",
+   "block": 50,
+   "construction": "own",
+   "labels": "within_work",
+   "penalty": 10.0,
+   "auroc_within_work": 0.6211
+  },
+  {
+   "feature": "max_answer",
+   "block": 14,
+   "construction": "diff",
+   "labels": "within_work",
+   "penalty": 1.0,
+   "auroc_within_work": 0.621
+  },
+  {
+   "feature": "max_answer",
+   "block": 50,
+   "construction": "own",
+   "labels": "within_work",
+   "penalty": 1.0,
+   "auroc_within_work": 0.6206
+  },
+  {
+   "feature": "mean_answer",
+   "block": 22,
+   "construction": "own",
+   "labels": "contrast",
+   "penalty": 1.0,
+   "auroc_within_work": 0.6205
+  },
+  {
+   "feature": "mean_answer",
+   "block": 34,
+   "construction": "diff",
+   "labels": "within_work",
+   "penalty": 10.0,
+   "auroc_within_work": 0.6205
+  },
+  {
+   "feature": "max_answer",
+   "block": 58,
+   "construction": "replay",
+   "labels": "within_work",
+   "penalty": 1.0,
+   "auroc_within_work": 0.6203
+  },
+  {
+   "feature": "max_answer",
+   "block": 18,
+   "construction": "diff",
+   "labels": "contrast",
+   "penalty": 10.0,
+   "auroc_within_work": 0.6202
+  },
+  {
+   "feature": "max_answer",
+   "block": 50,
+   "construction": "replay",
+   "labels": "contrast",
+   "penalty": 1.0,
+   "auroc_within_work": 0.62
+  },
+  {
+   "feature": "max_answer",
+   "block": 14,
+   "construction": "diff",
+   "labels": "within_work",
+   "penalty": 0.1,
+   "auroc_within_work": 0.6198
+  },
+  {
+   "feature": "max_answer",
+   "block": 50,
+   "construction": "replay",
+   "labels": "contrast",
+   "penalty": 0.1,
+   "auroc_within_work": 0.6198
+  },
+  {
+   "feature": "max_think",
+   "block": 14,
+   "construction": "diff",
+   "labels": "contrast",
+   "penalty": 10.0,
+   "auroc_within_work": 0.6198
+  },
+  {
+   "feature": "mean_think",
+   "block": 30,
+   "construction": "replay",
+   "labels": "contrast",
+   "penalty": 10.0,
+   "auroc_within_work": 0.6195
+  },
+  {
+   "feature": "mean_answer",
+   "block": 22,
+   "construction": "replay",
+   "labels": "contrast",
+   "penalty": 1.0,
+   "auroc_within_work": 0.619
+  },
+  {
+   "feature": "mean_think",
+   "block": 34,
+   "construction": "replay",
+   "labels": "contrast",
+   "penalty": 10.0,
+   "auroc_within_work": 0.6188
+  },
+  {
+   "feature": "mean_answer",
+   "block": 14,
+   "construction": "diff",
+   "labels": "contrast",
+   "penalty": 10.0,
+   "auroc_within_work": 0.6186
+  },
+  {
+   "feature": "mean_answer",
+   "block": 46,
+   "construction": "replay",
+   "labels": "within_work",
+   "penalty": 10.0,
+   "auroc_within_work": 0.6186
+  },
+  {
+   "feature": "max_answer",
+   "block": 14,
+   "construction": "diff",
+   "labels": "contrast",
+   "penalty": 0.1,
+   "auroc_within_work": 0.6183
+  },
+  {
+   "feature": "mean_think",
+   "block": 22,
+   "construction": "own",
+   "labels": "contrast",
+   "penalty": 10.0,
+   "auroc_within_work": 0.6183
+  },
+  {
+   "feature": "max_answer",
+   "block": 54,
+   "construction": "replay",
+   "labels": "within_work",
+   "penalty": 10.0,
+   "auroc_within_work": 0.617
+  },
+  {
+   "feature": "mean_think",
+   "block": 30,
+   "construction": "replay",
+   "labels": "contrast",
+   "penalty": 1.0,
+   "auroc_within_work": 0.6168
+  },
+  {
+   "feature": "max_answer",
+   "block": 38,
+   "construction": "diff",
+   "labels": "contrast",
+   "penalty": 1.0,
+   "auroc_within_work": 0.6162
+  },
+  {
+   "feature": "max_think",
+   "block": 14,
+   "construction": "diff",
+   "labels": "contrast",
+   "penalty": 1.0,
+   "auroc_within_work": 0.6162
+  },
+  {
+   "feature": "max_think",
+   "block": 14,
+   "construction": "diff",
+   "labels": "within_work",
+   "penalty": 0.1,
+   "auroc_within_work": 0.616
+  },
+  {
+   "feature": "max_answer",
+   "block": 38,
+   "construction": "diff",
+   "labels": "within_work",
+   "penalty": 1.0,
+   "auroc_within_work": 0.6156
+  },
+  {
+   "feature": "max_think",
+   "block": 18,
+   "construction": "diff",
+   "labels": "within_work",
+   "penalty": 10.0,
+   "auroc_within_work": 0.6154
+  },
+  {
+   "feature": "mean_think",
+   "block": 18,
+   "construction": "own",
+   "labels": "contrast",
+   "penalty": 10.0,
+   "auroc_within_work": 0.6153
+  },
+  {
+   "feature": "max_think",
+   "block": 34,
+   "construction": "replay",
+   "labels": "contrast",
+   "penalty": 1.0,
+   "auroc_within_work": 0.6151
+  },
+  {
+   "feature": "max_answer",
+   "block": 50,
+   "construction": "own",
+   "labels": "within_work",
+   "penalty": 10.0,
+   "auroc_within_work": 0.6147
+  },
+  {
+   "feature": "mean_answer",
+   "block": 50,
+   "construction": "own",
+   "labels": "contrast",
+   "penalty": 10.0,
+   "auroc_within_work": 0.6145
+  },
+  {
+   "feature": "mean_think",
+   "block": 18,
+   "construction": "replay",
+   "labels": "contrast",
+   "penalty": 10.0,
+   "auroc_within_work": 0.6144
+  },
+  {
+   "feature": "max_answer",
+   "block": 14,
+   "construction": "diff",
+   "labels": "contrast",
+   "penalty": 1.0,
+   "auroc_within_work": 0.614
+  },
+  {
+   "feature": "mean_answer",
+   "block": 10,
+   "construction": "own",
+   "labels": "contrast",
+   "penalty": 10.0,
+   "auroc_within_work": 0.6138
+  },
+  {
+   "feature": "mean_answer",
+   "block": 46,
+   "construction": "own",
+   "labels": "contrast",
+   "penalty": 10.0,
+   "auroc_within_work": 0.6136
+  },
+  {
+   "feature": "max_answer",
+   "block": 54,
+   "construction": "own",
+   "labels": "within_work",
+   "penalty": 1.0,
+   "auroc_within_work": 0.6133
+  },
+  {
+   "feature": "max_answer",
+   "block": 54,
+   "construction": "own",
+   "labels": "within_work",
+   "penalty": 10.0,
+   "auroc_within_work": 0.6128
+  },
+  {
+   "feature": "max_think",
+   "block": 26,
+   "construction": "replay",
+   "labels": "contrast",
+   "penalty": 1.0,
+   "auroc_within_work": 0.6127
+  },
+  {
+   "feature": "max_think",
+   "block": 54,
+   "construction": "diff",
+   "labels": "within_work",
+   "penalty": 1.0,
+   "auroc_within_work": 0.6123
+  },
+  {
+   "feature": "mean_answer",
+   "block": 10,
+   "construction": "replay",
+   "labels": "contrast",
+   "penalty": 10.0,
+   "auroc_within_work": 0.6122
+  },
+  {
+   "feature": "mean_answer",
+   "block": 18,
+   "construction": "own",
+   "labels": "within_work",
+   "penalty": 10.0,
+   "auroc_within_work": 0.6122
+  },
+  {
+   "feature": "mean_think",
+   "block": 18,
+   "construction": "diff",
+   "labels": "contrast",
+   "penalty": 10.0,
+   "auroc_within_work": 0.6121
+  },
+  {
+   "feature": "mean_answer",
+   "block": 58,
+   "construction": "own",
+   "labels": "contrast",
+   "penalty": 10.0,
+   "auroc_within_work": 0.6117
+  },
+  {
+   "feature": "max_answer",
+   "block": 58,
+   "construction": "replay",
+   "labels": "within_work",
+   "penalty": 0.1,
+   "auroc_within_work": 0.6117
+  },
+  {
+   "feature": "max_answer",
+   "block": 14,
+   "construction": "diff",
+   "labels": "within_work",
+   "penalty": 10.0,
+   "auroc_within_work": 0.6116
+  },
+  {
+   "feature": "mean_answer",
+   "block": 22,
+   "construction": "own",
+   "labels": "within_work",
+   "penalty": 10.0,
+   "auroc_within_work": 0.6113
+  },
+  {
+   "feature": "mean_think",
+   "block": 22,
+   "construction": "diff",
+   "labels": "contrast",
+   "penalty": 10.0,
+   "auroc_within_work": 0.6112
+  },
+  {
+   "feature": "mean_answer",
+   "block": 38,
+   "construction": "own",
+   "labels": "within_work",
+   "penalty": 10.0,
+   "auroc_within_work": 0.6111
+  },
+  {
+   "feature": "mean_answer",
+   "block": 46,
+   "construction": "diff",
+   "labels": "within_work",
+   "penalty": 10.0,
+   "auroc_within_work": 0.6109
+  },
+  {
+   "feature": "max_think",
+   "block": 42,
+   "construction": "diff",
+   "labels": "within_work",
+   "penalty": 10.0,
+   "auroc_within_work": 0.6107
+  },
+  {
+   "feature": "max_answer",
+   "block": 34,
+   "construction": "own",
+   "labels": "contrast",
+   "penalty": 0.1,
+   "auroc_within_work": 0.6105
+  },
+  {
+   "feature": "max_answer",
+   "block": 38,
+   "construction": "diff",
+   "labels": "contrast",
+   "penalty": 0.1,
+   "auroc_within_work": 0.6105
+  },
+  {
+   "feature": "mean_answer",
+   "block": 58,
+   "construction": "own",
+   "labels": "within_work",
+   "penalty": 10.0,
+   "auroc_within_work": 0.6102
+  },
+  {
+   "feature": "mean_answer",
+   "block": 18,
+   "construction": "replay",
+   "labels": "contrast",
+   "penalty": 1.0,
+   "auroc_within_work": 0.6101
+  },
+  {
+   "feature": "mean_think",
+   "block": 22,
+   "construction": "replay",
+   "labels": "contrast",
+   "penalty": 10.0,
+   "auroc_within_work": 0.6099
+  },
+  {
+   "feature": "max_answer",
+   "block": 50,
+   "construction": "replay",
+   "labels": "within_work",
+   "penalty": 10.0,
+   "auroc_within_work": 0.6097
+  },
+  {
+   "feature": "mean_answer",
+   "block": 42,
+   "construction": "own",
+   "labels": "within_work",
+   "penalty": 10.0,
+   "auroc_within_work": 0.6096
+  },
+  {
+   "feature": "mean_answer",
+   "block": 18,
+   "construction": "replay",
+   "labels": "within_work",
+   "penalty": 10.0,
+   "auroc_within_work": 0.6094
+  },
+  {
+   "feature": "max_think",
+   "block": 54,
+   "construction": "replay",
+   "labels": "contrast",
+   "penalty": 1.0,
+   "auroc_within_work": 0.6094
+  },
+  {
+   "feature": "max_answer",
+   "block": 50,
+   "construction": "own",
+   "labels": "contrast",
+   "penalty": 10.0,
+   "auroc_within_work": 0.6093
+  },
+  {
+   "feature": "max_answer",
+   "block": 58,
+   "construction": "own",
+   "labels": "contrast",
+   "penalty": 10.0,
+   "auroc_within_work": 0.6093
+  },
+  {
+   "feature": "max_think",
+   "block": 42,
+   "construction": "diff",
+   "labels": "contrast",
+   "penalty": 10.0,
+   "auroc_within_work": 0.6091
+  },
+  {
+   "feature": "mean_answer",
+   "block": 34,
+   "construction": "own",
+   "labels": "contrast",
+   "penalty": 10.0,
+   "auroc_within_work": 0.6089
+  },
+  {
+   "feature": "mean_answer",
+   "block": 18,
+   "construction": "own",
+   "labels": "contrast",
+   "penalty": 1.0,
+   "auroc_within_work": 0.6088
+  },
+  {
+   "feature": "mean_answer",
+   "block": 30,
+   "construction": "replay",
+   "labels": "within_work",
+   "penalty": 10.0,
+   "auroc_within_work": 0.6088
+  },
+  {
+   "feature": "mean_answer",
+   "block": 10,
+   "construction": "own",
+   "labels": "contrast",
+   "penalty": 1.0,
+   "auroc_within_work": 0.6085
+  },
+  {
+   "feature": "max_think",
+   "block": 42,
+   "construction": "diff",
+   "labels": "contrast",
+   "penalty": 1.0,
+   "auroc_within_work": 0.6085
+  },
+  {
+   "feature": "mean_answer",
+   "block": 50,
+   "construction": "diff",
+   "labels": "contrast",
+   "penalty": 10.0,
+   "auroc_within_work": 0.6082
+  },
+  {
+   "feature": "mean_answer",
+   "block": 50,
+   "construction": "diff",
+   "labels": "within_work",
+   "penalty": 10.0,
+   "auroc_within_work": 0.6081
+  },
+  {
+   "feature": "max_answer",
+   "block": 54,
+   "construction": "replay",
+   "labels": "contrast",
+   "penalty": 1.0,
+   "auroc_within_work": 0.6081
+  },
+  {
+   "feature": "max_think",
+   "block": 14,
+   "construction": "own",
+   "labels": "contrast",
+   "penalty": 1.0,
+   "auroc_within_work": 0.6081
+  },
+  {
+   "feature": "max_answer",
+   "block": 34,
+   "construction": "own",
+   "labels": "within_work",
+   "penalty": 0.1,
+   "auroc_within_work": 0.6079
+  },
+  {
+   "feature": "max_think",
+   "block": 18,
+   "construction": "replay",
+   "labels": "contrast",
+   "penalty": 1.0,
+   "auroc_within_work": 0.6078
+  },
+  {
+   "feature": "mean_answer",
+   "block": 18,
+   "construction": "replay",
+   "labels": "contrast",
+   "penalty": 0.1,
+   "auroc_within_work": 0.6077
+  },
+  {
+   "feature": "max_think",
+   "block": 38,
+   "construction": "own",
+   "labels": "within_work",
+   "penalty": 1.0,
+   "auroc_within_work": 0.6076
+  },
+  {
+   "feature": "max_think",
+   "block": 42,
+   "construction": "diff",
+   "labels": "contrast",
+   "penalty": 0.1,
+   "auroc_within_work": 0.6076
+  },
+  {
+   "feature": "mean_answer",
+   "block": 18,
+   "construction": "own",
+   "labels": "contrast",
+   "penalty": 0.1,
+   "auroc_within_work": 0.6074
+  },
+  {
+   "feature": "max_think",
+   "block": 18,
+   "construction": "own",
+   "labels": "contrast",
+   "penalty": 1.0,
+   "auroc_within_work": 0.6074
+  },
+  {
+   "feature": "mean_answer",
+   "block": 30,
+   "construction": "own",
+   "labels": "within_work",
+   "penalty": 10.0,
+   "auroc_within_work": 0.6072
+  },
+  {
+   "feature": "max_think",
+   "block": 22,
+   "construction": "diff",
+   "labels": "within_work",
+   "penalty": 10.0,
+   "auroc_within_work": 0.6072
+  },
+  {
+   "feature": "mean_answer",
+   "block": 26,
+   "construction": "own",
+   "labels": "contrast",
+   "penalty": 10.0,
+   "auroc_within_work": 0.6071
+  },
+  {
+   "feature": "max_answer",
+   "block": 38,
+   "construction": "diff",
+   "labels": "within_work",
+   "penalty": 0.1,
+   "auroc_within_work": 0.607
+  },
+  {
+   "feature": "max_think",
+   "block": 30,
+   "construction": "replay",
+   "labels": "contrast",
+   "penalty": 1.0,
+   "auroc_within_work": 0.6068
+  },
+  {
+   "feature": "max_think",
+   "block": 34,
+   "construction": "own",
+   "labels": "contrast",
+   "penalty": 0.1,
+   "auroc_within_work": 0.6068
+  },
+  {
+   "feature": "mean_answer",
+   "block": 10,
+   "construction": "replay",
+   "labels": "contrast",
+   "penalty": 1.0,
+   "auroc_within_work": 0.6062
+  },
+  {
+   "feature": "max_answer",
+   "block": 50,
+   "construction": "replay",
+   "labels": "contrast",
+   "penalty": 10.0,
+   "auroc_within_work": 0.6062
+  },
+  {
+   "feature": "mean_answer",
+   "block": 46,
+   "construction": "diff",
+   "labels": "contrast",
+   "penalty": 10.0,
+   "auroc_within_work": 0.6061
+  },
+  {
+   "feature": "mean_answer",
+   "block": 22,
+   "construction": "replay",
+   "labels": "within_work",
+   "penalty": 10.0,
+   "auroc_within_work": 0.6058
+  },
+  {
+   "feature": "mean_answer",
+   "block": 14,
+   "construction": "own",
+   "labels": "contrast",
+   "penalty": 1.0,
+   "auroc_within_work": 0.6057
+  },
+  {
+   "feature": "max_answer",
+   "block": 46,
+   "construction": "replay",
+   "labels": "contrast",
+   "penalty": 1.0,
+   "auroc_within_work": 0.6056
+  },
+  {
+   "feature": "mean_answer",
+   "block": 14,
+   "construction": "replay",
+   "labels": "contrast",
+   "penalty": 1.0,
+   "auroc_within_work": 0.6055
+  },
+  {
+   "feature": "max_answer",
+   "block": 58,
+   "construction": "replay",
+   "labels": "within_work",
+   "penalty": 10.0,
+   "auroc_within_work": 0.6055
+  },
+  {
+   "feature": "mean_answer",
+   "block": 38,
+   "construction": "own",
+   "labels": "contrast",
+   "penalty": 10.0,
+   "auroc_within_work": 0.6052
+  },
+  {
+   "feature": "mean_think",
+   "block": 26,
+   "construction": "replay",
+   "labels": "contrast",
+   "penalty": 10.0,
+   "auroc_within_work": 0.6052
+  },
+  {
+   "feature": "max_think",
+   "block": 10,
+   "construction": "diff",
+   "labels": "contrast",
+   "penalty": 0.1,
+   "auroc_within_work": 0.6052
+  },
+  {
+   "feature": "mean_answer",
+   "block": 14,
+   "construction": "diff",
+   "labels": "within_work",
+   "penalty": 10.0,
+   "auroc_within_work": 0.605
+  },
+  {
+   "feature": "mean_answer",
+   "block": 54,
+   "construction": "own",
+   "labels": "contrast",
+   "penalty": 10.0,
+   "auroc_within_work": 0.6049
+  },
+  {
+   "feature": "max_answer",
+   "block": 14,
+   "construction": "diff",
+   "labels": "contrast",
+   "penalty": 10.0,
+   "auroc_within_work": 0.6048
+  },
+  {
+   "feature": "mean_think",
+   "block": 2,
+   "construction": "diff",
+   "labels": "contrast",
+   "penalty": 1.0,
+   "auroc_within_work": 0.6048
+  },
+  {
+   "feature": "max_answer",
+   "block": 46,
+   "construction": "replay",
+   "labels": "within_work",
+   "penalty": 1.0,
+   "auroc_within_work": 0.6047
+  },
+  {
+   "feature": "mean_answer",
+   "block": 42,
+   "construction": "replay",
+   "labels": "within_work",
+   "penalty": 10.0,
+   "auroc_within_work": 0.6046
+  },
+  {
+   "feature": "mean_answer",
+   "block": 54,
+   "construction": "own",
+   "labels": "within_work",
+   "penalty": 10.0,
+   "auroc_within_work": 0.6045
+  },
+  {
+   "feature": "max_think",
+   "block": 14,
+   "construction": "replay",
+   "labels": "contrast",
+   "penalty": 1.0,
+   "auroc_within_work": 0.6045
+  },
+  {
+   "feature": "mean_answer",
+   "block": 42,
+   "construction": "diff",
+   "labels": "within_work",
+   "penalty": 10.0,
+   "auroc_within_work": 0.6044
+  },
+  {
+   "feature": "mean_answer",
+   "block": 62,
+   "construction": "replay",
+   "labels": "contrast",
+   "penalty": 1.0,
+   "auroc_within_work": 0.6044
+  },
+  {
+   "feature": "mean_answer",
+   "block": 38,
+   "construction": "diff",
+   "labels": "within_work",
+   "penalty": 10.0,
+   "auroc_within_work": 0.6041
+  },
+  {
+   "feature": "mean_answer",
+   "block": 26,
+   "construction": "own",
+   "labels": "within_work",
+   "penalty": 10.0,
+   "auroc_within_work": 0.604
+  },
+  {
+   "feature": "mean_answer",
+   "block": 34,
+   "construction": "diff",
+   "labels": "contrast",
+   "penalty": 10.0,
+   "auroc_within_work": 0.6039
+  },
+  {
+   "feature": "mean_answer",
+   "block": 38,
+   "construction": "replay",
+   "labels": "within_work",
+   "penalty": 10.0,
+   "auroc_within_work": 0.6039
+  },
+  {
+   "feature": "mean_answer",
+   "block": 50,
+   "construction": "replay",
+   "labels": "within_work",
+   "penalty": 10.0,
+   "auroc_within_work": 0.6038
+  },
+  {
+   "feature": "max_answer",
+   "block": 18,
+   "construction": "diff",
+   "labels": "contrast",
+   "penalty": 1.0,
+   "auroc_within_work": 0.6038
+  },
+  {
+   "feature": "max_think",
+   "block": 42,
+   "construction": "diff",
+   "labels": "within_work",
+   "penalty": 1.0,
+   "auroc_within_work": 0.6038
+  },
+  {
+   "feature": "max_think",
+   "block": 18,
+   "construction": "own",
+   "labels": "contrast",
+   "penalty": 10.0,
+   "auroc_within_work": 0.6035
+  },
+  {
+   "feature": "max_answer",
+   "block": 54,
+   "construction": "replay",
+   "labels": "contrast",
+   "penalty": 10.0,
+   "auroc_within_work": 0.6033
+  },
+  {
+   "feature": "max_think",
+   "block": 34,
+   "construction": "own",
+   "labels": "within_work",
+   "penalty": 1.0,
+   "auroc_within_work": 0.6033
+  },
+  {
+   "feature": "max_think",
+   "block": 38,
+   "construction": "replay",
+   "labels": "contrast",
+   "penalty": 1.0,
+   "auroc_within_work": 0.6033
+  },
+  {
+   "feature": "max_think",
+   "block": 34,
+   "construction": "own",
+   "labels": "contrast",
+   "penalty": 1.0,
+   "auroc_within_work": 0.6032
+  },
+  {
+   "feature": "max_think",
+   "block": 10,
+   "construction": "own",
+   "labels": "contrast",
+   "penalty": 1.0,
+   "auroc_within_work": 0.6031
+  },
+  {
+   "feature": "mean_answer",
+   "block": 42,
+   "construction": "own",
+   "labels": "contrast",
+   "penalty": 10.0,
+   "auroc_within_work": 0.603
+  },
+  {
+   "feature": "max_think",
+   "block": 10,
+   "construction": "replay",
+   "labels": "contrast",
+   "penalty": 1.0,
+   "auroc_within_work": 0.603
+  },
+  {
+   "feature": "max_answer",
+   "block": 34,
+   "construction": "diff",
+   "labels": "within_work",
+   "penalty": 1.0,
+   "auroc_within_work": 0.6028
+  },
+  {
+   "feature": "mean_answer",
+   "block": 30,
+   "construction": "diff",
+   "labels": "within_work",
+   "penalty": 10.0,
+   "auroc_within_work": 0.6027
+  },
+  {
+   "feature": "mean_answer",
+   "block": 58,
+   "construction": "replay",
+   "labels": "within_work",
+   "penalty": 10.0,
+   "auroc_within_work": 0.6022
+  },
+  {
+   "feature": "max_answer",
+   "block": 46,
+   "construction": "replay",
+   "labels": "contrast",
+   "penalty": 10.0,
+   "auroc_within_work": 0.6022
+  },
+  {
+   "feature": "max_think",
+   "block": 34,
+   "construction": "own",
+   "labels": "within_work",
+   "penalty": 10.0,
+   "auroc_within_work": 0.602
+  },
+  {
+   "feature": "max_think",
+   "block": 34,
+   "construction": "replay",
+   "labels": "contrast",
+   "penalty": 10.0,
+   "auroc_within_work": 0.6018
+  },
+  {
+   "feature": "max_answer",
+   "block": 46,
+   "construction": "own",
+   "labels": "contrast",
+   "penalty": 10.0,
+   "auroc_within_work": 0.6013
+  },
+  {
+   "feature": "max_think",
+   "block": 26,
+   "construction": "own",
+   "labels": "contrast",
+   "penalty": 1.0,
+   "auroc_within_work": 0.6013
+  },
+  {
+   "feature": "max_think",
+   "block": 26,
+   "construction": "own",
+   "labels": "contrast",
+   "penalty": 10.0,
+   "auroc_within_work": 0.6013
+  },
+  {
+   "feature": "mean_answer",
+   "block": 22,
+   "construction": "diff",
+   "labels": "contrast",
+   "penalty": 1.0,
+   "auroc_within_work": 0.6012
+  },
+  {
+   "feature": "max_think",
+   "block": 22,
+   "construction": "own",
+   "labels": "within_work",
+   "penalty": 10.0,
+   "auroc_within_work": 0.6009
+  },
+  {
+   "feature": "max_think",
+   "block": 34,
+   "construction": "replay",
+   "labels": "within_work",
+   "penalty": 10.0,
+   "auroc_within_work": 0.6003
+  },
+  {
+   "feature": "max_think",
+   "block": 42,
+   "construction": "own",
+   "labels": "within_work",
+   "penalty": 10.0,
+   "auroc_within_work": 0.6002
+  },
+  {
+   "feature": "max_think",
+   "block": 54,
+   "construction": "replay",
+   "labels": "within_work",
+   "penalty": 1.0,
+   "auroc_within_work": 0.6001
+  },
+  {
+   "feature": "mean_think",
+   "block": 10,
+   "construction": "diff",
+   "labels": "contrast",
+   "penalty": 10.0,
+   "auroc_within_work": 0.5999
+  },
+  {
+   "feature": "max_think",
+   "block": 14,
+   "construction": "replay",
+   "labels": "contrast",
+   "penalty": 0.1,
+   "auroc_within_work": 0.5998
+  },
+  {
+   "feature": "max_answer",
+   "block": 18,
+   "construction": "own",
+   "labels": "within_work",
+   "penalty": 1.0,
+   "auroc_within_work": 0.5995
+  },
+  {
+   "feature": "max_think",
+   "block": 38,
+   "construction": "diff",
+   "labels": "within_work",
+   "penalty": 10.0,
+   "auroc_within_work": 0.5995
+  },
+  {
+   "feature": "mean_think",
+   "block": 6,
+   "construction": "replay",
+   "labels": "contrast",
+   "penalty": 10.0,
+   "auroc_within_work": 0.5993
+  },
+  {
+   "feature": "max_think",
+   "block": 18,
+   "construction": "replay",
+   "labels": "contrast",
+   "penalty": 10.0,
+   "auroc_within_work": 0.5991
+  },
+  {
+   "feature": "mean_answer",
+   "block": 58,
+   "construction": "replay",
+   "labels": "contrast",
+   "penalty": 1.0,
+   "auroc_within_work": 0.5989
+  },
+  {
+   "feature": "max_answer",
+   "block": 54,
+   "construction": "diff",
+   "labels": "contrast",
+   "penalty": 10.0,
+   "auroc_within_work": 0.5989
+  },
+  {
+   "feature": "mean_answer",
+   "block": 26,
+   "construction": "replay",
+   "labels": "within_work",
+   "penalty": 10.0,
+   "auroc_within_work": 0.5987
+  },
+  {
+   "feature": "max_think",
+   "block": 38,
+   "construction": "own",
+   "labels": "within_work",
+   "penalty": 0.1,
+   "auroc_within_work": 0.5987
+  },
+  {
+   "feature": "max_answer",
+   "block": 62,
+   "construction": "own",
+   "labels": "within_work",
+   "penalty": 1.0,
+   "auroc_within_work": 0.5985
+  },
+  {
+   "feature": "mean_think",
+   "block": 34,
+   "construction": "replay",
+   "labels": "contrast",
+   "penalty": 1.0,
+   "auroc_within_work": 0.5985
+  },
+  {
+   "feature": "max_think",
+   "block": 18,
+   "construction": "replay",
+   "labels": "within_work",
+   "penalty": 1.0,
+   "auroc_within_work": 0.5984
+  },
+  {
+   "feature": "max_think",
+   "block": 38,
+   "construction": "replay",
+   "labels": "contrast",
+   "penalty": 10.0,
+   "auroc_within_work": 0.5981
+  },
+  {
+   "feature": "max_answer",
+   "block": 54,
+   "construction": "own",
+   "labels": "within_work",
+   "penalty": 0.1,
+   "auroc_within_work": 0.5979
+  },
+  {
+   "feature": "max_think",
+   "block": 38,
+   "construction": "diff",
+   "labels": "contrast",
+   "penalty": 10.0,
+   "auroc_within_work": 0.5979
+  },
+  {
+   "feature": "max_answer",
+   "block": 54,
+   "construction": "own",
+   "labels": "contrast",
+   "penalty": 10.0,
+   "auroc_within_work": 0.5978
+  },
+  {
+   "feature": "mean_think",
+   "block": 14,
+   "construction": "replay",
+   "labels": "contrast",
+   "penalty": 10.0,
+   "auroc_within_work": 0.5978
+  },
+  {
+   "feature": "mean_think",
+   "block": 14,
+   "construction": "diff",
+   "labels": "within_work",
+   "penalty": 10.0,
+   "auroc_within_work": 0.5978
+  },
+  {
+   "feature": "max_answer",
+   "block": 34,
+   "construction": "own",
+   "labels": "within_work",
+   "penalty": 1.0,
+   "auroc_within_work": 0.5973
+  },
+  {
+   "feature": "max_answer",
+   "block": 38,
+   "construction": "diff",
+   "labels": "contrast",
+   "penalty": 10.0,
+   "auroc_within_work": 0.5973
+  },
+  {
+   "feature": "max_answer",
+   "block": 54,
+   "construction": "replay",
+   "labels": "within_work",
+   "penalty": 0.1,
+   "auroc_within_work": 0.5973
+  },
+  {
+   "feature": "mean_think",
+   "block": 14,
+   "construction": "own",
+   "labels": "contrast",
+   "penalty": 10.0,
+   "auroc_within_work": 0.5972
+  },
+  {
+   "feature": "max_think",
+   "block": 14,
+   "construction": "own",
+   "labels": "contrast",
+   "penalty": 0.1,
+   "auroc_within_work": 0.5971
+  },
+  {
+   "feature": "mean_answer",
+   "block": 22,
+   "construction": "own",
+   "labels": "within_work",
+   "penalty": 1.0,
+   "auroc_within_work": 0.5969
+  },
+  {
+   "feature": "mean_answer",
+   "block": 34,
+   "construction": "replay",
+   "labels": "contrast",
+   "penalty": 1.0,
+   "auroc_within_work": 0.5969
+  },
+  {
+   "feature": "mean_answer",
+   "block": 46,
+   "construction": "diff",
+   "labels": "contrast",
+   "penalty": 0.1,
+   "auroc_within_work": 0.5969
+  },
+  {
+   "feature": "max_answer",
+   "block": 58,
+   "construction": "replay",
+   "labels": "contrast",
+   "penalty": 10.0,
+   "auroc_within_work": 0.5969
+  },
+  {
+   "feature": "mean_think",
+   "block": 6,
+   "construction": "own",
+   "labels": "contrast",
+   "penalty": 10.0,
+   "auroc_within_work": 0.5969
+  },
+  {
+   "feature": "max_think",
+   "block": 22,
+   "construction": "diff",
+   "labels": "contrast",
+   "penalty": 10.0,
+   "auroc_within_work": 0.5969
+  },
+  {
+   "feature": "mean_think",
+   "block": 30,
+   "construction": "replay",
+   "labels": "contrast",
+   "penalty": 0.1,
+   "auroc_within_work": 0.5968
+  },
+  {
+   "feature": "max_answer",
+   "block": 46,
+   "construction": "diff",
+   "labels": "contrast",
+   "penalty": 1.0,
+   "auroc_within_work": 0.5966
+  },
+  {
+   "feature": "mean_think",
+   "block": 6,
+   "construction": "diff",
+   "labels": "contrast",
+   "penalty": 10.0,
+   "auroc_within_work": 0.5966
+  },
+  {
+   "feature": "mean_answer",
+   "block": 26,
+   "construction": "diff",
+   "labels": "within_work",
+   "penalty": 10.0,
+   "auroc_within_work": 0.5965
+  },
+  {
+   "feature": "max_answer",
+   "block": 38,
+   "construction": "diff",
+   "labels": "within_work",
+   "penalty": 10.0,
+   "auroc_within_work": 0.5965
+  },
+  {
+   "feature": "max_answer",
+   "block": 46,
+   "construction": "replay",
+   "labels": "contrast",
+   "penalty": 0.1,
+   "auroc_within_work": 0.5962
+  },
+  {
+   "feature": "mean_answer",
+   "block": 46,
+   "construction": "diff",
+   "labels": "contrast",
+   "penalty": 1.0,
+   "auroc_within_work": 0.596
+  },
+  {
+   "feature": "mean_answer",
+   "block": 58,
+   "construction": "diff",
+   "labels": "contrast",
+   "penalty": 10.0,
+   "auroc_within_work": 0.596
+  },
+  {
+   "feature": "max_think",
+   "block": 54,
+   "construction": "diff",
+   "labels": "within_work",
+   "penalty": 0.1,
+   "auroc_within_work": 0.5958
+  },
+  {
+   "feature": "max_think",
+   "block": 34,
+   "construction": "replay",
+   "labels": "within_work",
+   "penalty": 1.0,
+   "auroc_within_work": 0.5956
+  },
+  {
+   "feature": "mean_answer",
+   "block": 14,
+   "construction": "own",
+   "labels": "within_work",
+   "penalty": 10.0,
+   "auroc_within_work": 0.5954
+  },
+  {
+   "feature": "mean_think",
+   "block": 46,
+   "construction": "replay",
+   "labels": "contrast",
+   "penalty": 10.0,
+   "auroc_within_work": 0.5954
+  },
+  {
+   "feature": "max_think",
+   "block": 38,
+   "construction": "own",
+   "labels": "within_work",
+   "penalty": 10.0,
+   "auroc_within_work": 0.5953
+  },
+  {
+   "feature": "mean_answer",
+   "block": 6,
+   "construction": "own",
+   "labels": "contrast",
+   "penalty": 10.0,
+   "auroc_within_work": 0.5952
+  },
+  {
+   "feature": "max_answer",
+   "block": 62,
+   "construction": "replay",
+   "labels": "contrast",
+   "penalty": 10.0,
+   "auroc_within_work": 0.5952
+  },
+  {
+   "feature": "max_think",
+   "block": 14,
+   "construction": "diff",
+   "labels": "within_work",
+   "penalty": 10.0,
+   "auroc_within_work": 0.5952
+  },
+  {
+   "feature": "max_think",
+   "block": 54,
+   "construction": "replay",
+   "labels": "contrast",
+   "penalty": 10.0,
+   "auroc_within_work": 0.5952
+  },
+  {
+   "feature": "mean_answer",
+   "block": 34,
+   "construction": "replay",
+   "labels": "within_work",
+   "penalty": 1.0,
+   "auroc_within_work": 0.5951
+  },
+  {
+   "feature": "mean_think",
+   "block": 50,
+   "construction": "replay",
+   "labels": "contrast",
+   "penalty": 10.0,
+   "auroc_within_work": 0.5951
+  },
+  {
+   "feature": "mean_answer",
+   "block": 10,
+   "construction": "diff",
+   "labels": "contrast",
+   "penalty": 10.0,
+   "auroc_within_work": 0.595
+  },
+  {
+   "feature": "max_answer",
+   "block": 34,
+   "construction": "diff",
+   "labels": "within_work",
+   "penalty": 0.1,
+   "auroc_within_work": 0.5949
+  },
+  {
+   "feature": "mean_answer",
+   "block": 26,
+   "construction": "own",
+   "labels": "within_work",
+   "penalty": 1.0,
+   "auroc_within_work": 0.5947
+  },
+  {
+   "feature": "max_answer",
+   "block": 50,
+   "construction": "own",
+   "labels": "within_work",
+   "penalty": 0.1,
+   "auroc_within_work": 0.5947
+  },
+  {
+   "feature": "max_think",
+   "block": 10,
+   "construction": "diff",
+   "labels": "contrast",
+   "penalty": 1.0,
+   "auroc_within_work": 0.5946
+  },
+  {
+   "feature": "max_think",
+   "block": 42,
+   "construction": "own",
+   "labels": "contrast",
+   "penalty": 1.0,
+   "auroc_within_work": 0.5946
+  },
+  {
+   "feature": "mean_answer",
+   "block": 6,
+   "construction": "replay",
+   "labels": "contrast",
+   "penalty": 10.0,
+   "auroc_within_work": 0.5945
+  },
+  {
+   "feature": "max_answer",
+   "block": 18,
+   "construction": "diff",
+   "labels": "within_work",
+   "penalty": 10.0,
+   "auroc_within_work": 0.5945
+  },
+  {
+   "feature": "mean_answer",
+   "block": 46,
+   "construction": "replay",
+   "labels": "contrast",
+   "penalty": 1.0,
+   "auroc_within_work": 0.5944
+  },
+  {
+   "feature": "max_answer",
+   "block": 46,
+   "construction": "replay",
+   "labels": "within_work",
+   "penalty": 0.1,
+   "auroc_within_work": 0.5944
+  },
+  {
+   "feature": "mean_answer",
+   "block": 14,
+   "construction": "replay",
+   "labels": "within_work",
+   "penalty": 10.0,
+   "auroc_within_work": 0.5943
+  },
+  {
+   "feature": "max_answer",
+   "block": 18,
+   "construction": "diff",
+   "labels": "contrast",
+   "penalty": 0.1,
+   "auroc_within_work": 0.5943
+  },
+  {
+   "feature": "max_answer",
+   "block": 46,
+   "construction": "own",
+   "labels": "within_work",
+   "penalty": 10.0,
+   "auroc_within_work": 0.5942
+  },
+  {
+   "feature": "max_think",
+   "block": 18,
+   "construction": "diff",
+   "labels": "contrast",
+   "penalty": 0.1,
+   "auroc_within_work": 0.5941
+  },
+  {
+   "feature": "max_think",
+   "block": 54,
+   "construction": "replay",
+   "labels": "within_work",
+   "penalty": 0.1,
+   "auroc_within_work": 0.5941
+  },
+  {
+   "feature": "max_answer",
+   "block": 62,
+   "construction": "own",
+   "labels": "within_work",
+   "penalty": 10.0,
+   "auroc_within_work": 0.594
+  },
+  {
+   "feature": "max_think",
+   "block": 38,
+   "construction": "replay",
+   "labels": "within_work",
+   "penalty": 1.0,
+   "auroc_within_work": 0.594
+  },
+  {
+   "feature": "mean_answer",
+   "block": 6,
+   "construction": "own",
+   "labels": "contrast",
+   "penalty": 1.0,
+   "auroc_within_work": 0.5938
+  },
+  {
+   "feature": "max_answer",
+   "block": 58,
+   "construction": "own",
+   "labels": "contrast",
+   "penalty": 1.0,
+   "auroc_within_work": 0.5938
+  },
+  {
+   "feature": "mean_answer",
+   "block": 26,
+   "construction": "replay",
+   "labels": "contrast",
+   "penalty": 1.0,
+   "auroc_within_work": 0.5937
+  },
+  {
+   "feature": "max_answer",
+   "block": 18,
+   "construction": "own",
+   "labels": "within_work",
+   "penalty": 10.0,
+   "auroc_within_work": 0.5937
+  },
+  {
+   "feature": "mean_answer",
+   "block": 22,
+   "construction": "replay",
+   "labels": "within_work",
+   "penalty": 1.0,
+   "auroc_within_work": 0.5935
+  },
+  {
+   "feature": "max_answer",
+   "block": 46,
+   "construction": "replay",
+   "labels": "within_work",
+   "penalty": 10.0,
+   "auroc_within_work": 0.5935
+  },
+  {
+   "feature": "max_think",
+   "block": 38,
+   "construction": "own",
+   "labels": "contrast",
+   "penalty": 1.0,
+   "auroc_within_work": 0.5935
+  },
+  {
+   "feature": "max_think",
+   "block": 54,
+   "construction": "diff",
+   "labels": "contrast",
+   "penalty": 1.0,
+   "auroc_within_work": 0.5935
+  },
+  {
+   "feature": "max_answer",
+   "block": 18,
+   "construction": "own",
+   "labels": "within_work",
+   "penalty": 0.1,
+   "auroc_within_work": 0.5933
+  },
+  {
+   "feature": "mean_answer",
+   "block": 30,
+   "construction": "own",
+   "labels": "contrast",
+   "penalty": 10.0,
+   "auroc_within_work": 0.5932
+  },
+  {
+   "feature": "mean_answer",
+   "block": 62,
+   "construction": "own",
+   "labels": "within_work",
+   "penalty": 10.0,
+   "auroc_within_work": 0.5932
+  },
+  {
+   "feature": "mean_answer",
+   "block": 26,
+   "construction": "replay",
+   "labels": "within_work",
+   "penalty": 1.0,
+   "auroc_within_work": 0.5929
+  },
+  {
+   "feature": "max_answer",
+   "block": 46,
+   "construction": "diff",
+   "labels": "contrast",
+   "penalty": 10.0,
+   "auroc_within_work": 0.5929
+  },
+  {
+   "feature": "mean_think",
+   "block": 2,
+   "construction": "diff",
+   "labels": "contrast",
+   "penalty": 0.1,
+   "auroc_within_work": 0.5929
+  },
+  {
+   "feature": "mean_answer",
+   "block": 54,
+   "construction": "replay",
+   "labels": "contrast",
+   "penalty": 1.0,
+   "auroc_within_work": 0.5927
+  },
+  {
+   "feature": "mean_think",
+   "block": 38,
+   "construction": "replay",
+   "labels": "contrast",
+   "penalty": 10.0,
+   "auroc_within_work": 0.5927
+  },
+  {
+   "feature": "max_answer",
+   "block": 18,
+   "construction": "replay",
+   "labels": "within_work",
+   "penalty": 1.0,
+   "auroc_within_work": 0.5926
+  },
+  {
+   "feature": "max_think",
+   "block": 18,
+   "construction": "own",
+   "labels": "within_work",
+   "penalty": 1.0,
+   "auroc_within_work": 0.5926
+  },
+  {
+   "feature": "mean_think",
+   "block": 30,
+   "construction": "diff",
+   "labels": "within_work",
+   "penalty": 10.0,
+   "auroc_within_work": 0.5924
+  },
+  {
+   "feature": "mean_answer",
+   "block": 6,
+   "construction": "replay",
+   "labels": "contrast",
+   "penalty": 1.0,
+   "auroc_within_work": 0.5923
+  },
+  {
+   "feature": "mean_answer",
+   "block": 62,
+   "construction": "replay",
+   "labels": "within_work",
+   "penalty": 10.0,
+   "auroc_within_work": 0.5923
+  },
+  {
+   "feature": "max_think",
+   "block": 18,
+   "construction": "replay",
+   "labels": "within_work",
+   "penalty": 10.0,
+   "auroc_within_work": 0.5923
+  },
+  {
+   "feature": "mean_think",
+   "block": 42,
+   "construction": "replay",
+   "labels": "contrast",
+   "penalty": 10.0,
+   "auroc_within_work": 0.5921
+  },
+  {
+   "feature": "max_answer",
+   "block": 62,
+   "construction": "replay",
+   "labels": "contrast",
+   "penalty": 1.0,
+   "auroc_within_work": 0.592
+  },
+  {
+   "feature": "mean_think",
+   "block": 26,
+   "construction": "diff",
+   "labels": "within_work",
+   "penalty": 10.0,
+   "auroc_within_work": 0.5919
+  },
+  {
+   "feature": "max_answer",
+   "block": 34,
+   "construction": "own",
+   "labels": "contrast",
+   "penalty": 1.0,
+   "auroc_within_work": 0.5915
+  },
+  {
+   "feature": "max_think",
+   "block": 42,
+   "construction": "own",
+   "labels": "within_work",
+   "penalty": 1.0,
+   "auroc_within_work": 0.5914
+  },
+  {
+   "feature": "mean_answer",
+   "block": 54,
+   "construction": "replay",
+   "labels": "within_work",
+   "penalty": 10.0,
+   "auroc_within_work": 0.5913
+  },
+  {
+   "feature": "mean_answer",
+   "block": 58,
+   "construction": "diff",
+   "labels": "within_work",
+   "penalty": 10.0,
+   "auroc_within_work": 0.5913
+  },
+  {
+   "feature": "max_think",
+   "block": 22,
+   "construction": "replay",
+   "labels": "within_work",
+   "penalty": 10.0,
+   "auroc_within_work": 0.5913
+  },
+  {
+   "feature": "mean_think",
+   "block": 46,
+   "construction": "diff",
+   "labels": "within_work",
+   "penalty": 0.1,
+   "auroc_within_work": 0.5911
+  },
+  {
+   "feature": "mean_answer",
+   "block": 22,
+   "construction": "diff",
+   "labels": "within_work",
+   "penalty": 1.0,
+   "auroc_within_work": 0.591
+  },
+  {
+   "feature": "mean_answer",
+   "block": 62,
+   "construction": "diff",
+   "labels": "within_work",
+   "penalty": 10.0,
+   "auroc_within_work": 0.591
+  },
+  {
+   "feature": "max_answer",
+   "block": 34,
+   "construction": "own",
+   "labels": "contrast",
+   "penalty": 10.0,
+   "auroc_within_work": 0.591
+  },
+  {
+   "feature": "max_think",
+   "block": 10,
+   "construction": "own",
+   "labels": "within_work",
+   "penalty": 1.0,
+   "auroc_within_work": 0.591
+  },
+  {
+   "feature": "max_answer",
+   "block": 62,
+   "construction": "replay",
+   "labels": "within_work",
+   "penalty": 1.0,
+   "auroc_within_work": 0.5909
+  },
+  {
+   "feature": "mean_answer",
+   "block": 22,
+   "construction": "replay",
+   "labels": "contrast",
+   "penalty": 0.1,
+   "auroc_within_work": 0.5908
+  },
+  {
+   "feature": "mean_answer",
+   "block": 46,
+   "construction": "own",
+   "labels": "within_work",
+   "penalty": 1.0,
+   "auroc_within_work": 0.5908
+  },
+  {
+   "feature": "max_think",
+   "block": 18,
+   "construction": "own",
+   "labels": "within_work",
+   "penalty": 10.0,
+   "auroc_within_work": 0.5908
+  },
+  {
+   "feature": "mean_answer",
+   "block": 22,
+   "construction": "own",
+   "labels": "contrast",
+   "penalty": 0.1,
+   "auroc_within_work": 0.5904
+  },
+  {
+   "feature": "mean_answer",
+   "block": 30,
+   "construction": "replay",
+   "labels": "contrast",
+   "penalty": 1.0,
+   "auroc_within_work": 0.5902
+  },
+  {
+   "feature": "mean_think",
+   "block": 58,
+   "construction": "replay",
+   "labels": "contrast",
+   "penalty": 10.0,
+   "auroc_within_work": 0.5902
+  },
+  {
+   "feature": "max_think",
+   "block": 2,
+   "construction": "diff",
+   "labels": "within_work",
+   "penalty": 0.1,
+   "auroc_within_work": 0.5902
+  },
+  {
+   "feature": "max_think",
+   "block": 26,
+   "construction": "replay",
+   "labels": "contrast",
+   "penalty": 10.0,
+   "auroc_within_work": 0.5902
+  },
+  {
+   "feature": "max_think",
+   "block": 34,
+   "construction": "own",
+   "labels": "within_work",
+   "penalty": 0.1,
+   "auroc_within_work": 0.59
+  },
+  {
+   "feature": "max_answer",
+   "block": 18,
+   "construction": "replay",
+   "labels": "within_work",
+   "penalty": 10.0,
+   "auroc_within_work": 0.5899
+  },
+  {
+   "feature": "max_think",
+   "block": 14,
+   "construction": "own",
+   "labels": "within_work",
+   "penalty": 1.0,
+   "auroc_within_work": 0.5899
+  },
+  {
+   "feature": "max_think",
+   "block": 26,
+   "construction": "own",
+   "labels": "within_work",
+   "penalty": 10.0,
+   "auroc_within_work": 0.5897
+  },
+  {
+   "feature": "max_think",
+   "block": 54,
+   "construction": "replay",
+   "labels": "contrast",
+   "penalty": 0.1,
+   "auroc_within_work": 0.5897
+  },
+  {
+   "feature": "mean_think",
+   "block": 14,
+   "construction": "diff",
+   "labels": "contrast",
+   "penalty": 10.0,
+   "auroc_within_work": 0.5896
+  },
+  {
+   "feature": "mean_think",
+   "block": 34,
+   "construction": "diff",
+   "labels": "within_work",
+   "penalty": 10.0,
+   "auroc_within_work": 0.5896
+  },
+  {
+   "feature": "max_think",
+   "block": 2,
+   "construction": "own",
+   "labels": "contrast",
+   "penalty": 1.0,
+   "auroc_within_work": 0.5895
+  },
+  {
+   "feature": "max_answer",
+   "block": 46,
+   "construction": "diff",
+   "labels": "contrast",
+   "penalty": 0.1,
+   "auroc_within_work": 0.5893
+  },
+  {
+   "feature": "max_think",
+   "block": 22,
+   "construction": "diff",
+   "labels": "within_work",
+   "penalty": 1.0,
+   "auroc_within_work": 0.5893
+  },
+  {
+   "feature": "mean_answer",
+   "block": 62,
+   "construction": "own",
+   "labels": "contrast",
+   "penalty": 10.0,
+   "auroc_within_work": 0.5892
+  },
+  {
+   "feature": "mean_answer",
+   "block": 42,
+   "construction": "diff",
+   "labels": "contrast",
+   "penalty": 10.0,
+   "auroc_within_work": 0.5891
+  },
+  {
+   "feature": "max_answer",
+   "block": 38,
+   "construction": "own",
+   "labels": "within_work",
+   "penalty": 10.0,
+   "auroc_within_work": 0.5891
+  },
+  {
+   "feature": "max_think",
+   "block": 14,
+   "construction": "diff",
+   "labels": "contrast",
+   "penalty": 0.1,
+   "auroc_within_work": 0.5891
+  },
+  {
+   "feature": "max_think",
+   "block": 22,
+   "construction": "own",
+   "labels": "contrast",
+   "penalty": 10.0,
+   "auroc_within_work": 0.5891
+  },
+  {
+   "feature": "max_answer",
+   "block": 54,
+   "construction": "own",
+   "labels": "contrast",
+   "penalty": 1.0,
+   "auroc_within_work": 0.589
+  },
+  {
+   "feature": "max_think",
+   "block": 38,
+   "construction": "own",
+   "labels": "contrast",
+   "penalty": 0.1,
+   "auroc_within_work": 0.5888
+  },
+  {
+   "feature": "mean_answer",
+   "block": 46,
+   "construction": "own",
+   "labels": "contrast",
+   "penalty": 1.0,
+   "auroc_within_work": 0.5886
+  },
+  {
+   "feature": "max_answer",
+   "block": 22,
+   "construction": "diff",
+   "labels": "contrast",
+   "penalty": 10.0,
+   "auroc_within_work": 0.5886
+  },
+  {
+   "feature": "max_think",
+   "block": 2,
+   "construction": "replay",
+   "labels": "contrast",
+   "penalty": 1.0,
+   "auroc_within_work": 0.5886
+  },
+  {
+   "feature": "mean_answer",
+   "block": 26,
+   "construction": "replay",
+   "labels": "contrast",
+   "penalty": 0.1,
+   "auroc_within_work": 0.5883
+  },
+  {
+   "feature": "mean_answer",
+   "block": 42,
+   "construction": "replay",
+   "labels": "contrast",
+   "penalty": 1.0,
+   "auroc_within_work": 0.5882
+  },
+  {
+   "feature": "max_answer",
+   "block": 22,
+   "construction": "diff",
+   "labels": "within_work",
+   "penalty": 1.0,
+   "auroc_within_work": 0.5882
+  },
+  {
+   "feature": "max_answer",
+   "block": 54,
+   "construction": "replay",
+   "labels": "contrast",
+   "penalty": 0.1,
+   "auroc_within_work": 0.5881
+  },
+  {
+   "feature": "max_think",
+   "block": 14,
+   "construction": "own",
+   "labels": "contrast",
+   "penalty": 10.0,
+   "auroc_within_work": 0.5881
+  },
+  {
+   "feature": "max_think",
+   "block": 10,
+   "construction": "replay",
+   "labels": "within_work",
+   "penalty": 1.0,
+   "auroc_within_work": 0.588
+  },
+  {
+   "feature": "max_think",
+   "block": 54,
+   "construction": "diff",
+   "labels": "within_work",
+   "penalty": 10.0,
+   "auroc_within_work": 0.588
+  },
+  {
+   "feature": "mean_answer",
+   "block": 38,
+   "construction": "diff",
+   "labels": "contrast",
+   "penalty": 10.0,
+   "auroc_within_work": 0.5879
+  },
+  {
+   "feature": "mean_answer",
+   "block": 22,
+   "construction": "own",
+   "labels": "within_work",
+   "penalty": 0.1,
+   "auroc_within_work": 0.5878
+  },
+  {
+   "feature": "mean_answer",
+   "block": 30,
+   "construction": "diff",
+   "labels": "contrast",
+   "penalty": 10.0,
+   "auroc_within_work": 0.5877
+  },
+  {
+   "feature": "max_think",
+   "block": 26,
+   "construction": "replay",
+   "labels": "contrast",
+   "penalty": 0.1,
+   "auroc_within_work": 0.5875
+  },
+  {
+   "feature": "max_answer",
+   "block": 18,
+   "construction": "replay",
+   "labels": "within_work",
+   "penalty": 0.1,
+   "auroc_within_work": 0.5874
+  },
+  {
+   "feature": "max_answer",
+   "block": 38,
+   "construction": "own",
+   "labels": "contrast",
+   "penalty": 10.0,
+   "auroc_within_work": 0.5874
+  },
+  {
+   "feature": "max_answer",
+   "block": 46,
+   "construction": "diff",
+   "labels": "within_work",
+   "penalty": 1.0,
+   "auroc_within_work": 0.5874
+  },
+  {
+   "feature": "max_answer",
+   "block": 50,
+   "construction": "own",
+   "labels": "contrast",
+   "penalty": 1.0,
+   "auroc_within_work": 0.5874
+  },
+  {
+   "feature": "mean_answer",
+   "block": 22,
+   "construction": "diff",
+   "labels": "contrast",
+   "penalty": 0.1,
+   "auroc_within_work": 0.5873
+  },
+  {
+   "feature": "mean_answer",
+   "block": 54,
+   "construction": "own",
+   "labels": "within_work",
+   "penalty": 0.1,
+   "auroc_within_work": 0.5871
+  },
+  {
+   "feature": "mean_answer",
+   "block": 34,
+   "construction": "diff",
+   "labels": "contrast",
+   "penalty": 1.0,
+   "auroc_within_work": 0.587
+  },
+  {
+   "feature": "mean_answer",
+   "block": 58,
+   "construction": "own",
+   "labels": "contrast",
+   "penalty": 1.0,
+   "auroc_within_work": 0.587
+  },
+  {
+   "feature": "max_think",
+   "block": 18,
+   "construction": "replay",
+   "labels": "within_work",
+   "penalty": 0.1,
+   "auroc_within_work": 0.5869
+  },
+  {
+   "feature": "max_think",
+   "block": 42,
+   "construction": "replay",
+   "labels": "contrast",
+   "penalty": 10.0,
+   "auroc_within_work": 0.5864
+  },
+  {
+   "feature": "max_answer",
+   "block": 50,
+   "construction": "diff",
+   "labels": "contrast",
+   "penalty": 10.0,
+   "auroc_within_work": 0.5863
+  },
+  {
+   "feature": "max_think",
+   "block": 38,
+   "construction": "replay",
+   "labels": "within_work",
+   "penalty": 0.1,
+   "auroc_within_work": 0.5863
+  },
+  {
+   "feature": "max_think",
+   "block": 34,
+   "construction": "diff",
+   "labels": "within_work",
+   "penalty": 10.0,
+   "auroc_within_work": 0.586
+  },
+  {
+   "feature": "max_answer",
+   "block": 34,
+   "construction": "replay",
+   "labels": "contrast",
+   "penalty": 10.0,
+   "auroc_within_work": 0.5857
+  },
+  {
+   "feature": "max_think",
+   "block": 38,
+   "construction": "replay",
+   "labels": "within_work",
+   "penalty": 10.0,
+   "auroc_within_work": 0.5857
+  },
+  {
+   "feature": "max_answer",
+   "block": 18,
+   "construction": "own",
+   "labels": "contrast",
+   "penalty": 1.0,
+   "auroc_within_work": 0.5856
+  },
+  {
+   "feature": "mean_answer",
+   "block": 58,
+   "construction": "own",
+   "labels": "within_work",
+   "penalty": 1.0,
+   "auroc_within_work": 0.5855
+  },
+  {
+   "feature": "mean_think",
+   "block": 10,
+   "construction": "own",
+   "labels": "contrast",
+   "penalty": 10.0,
+   "auroc_within_work": 0.5855
+  },
+  {
+   "feature": "mean_answer",
+   "block": 54,
+   "construction": "diff",
+   "labels": "within_work",
+   "penalty": 10.0,
+   "auroc_within_work": 0.5854
+  },
+  {
+   "feature": "max_answer",
+   "block": 22,
+   "construction": "diff",
+   "labels": "within_work",
+   "penalty": 10.0,
+   "auroc_within_work": 0.5853
+  },
+  {
+   "feature": "mean_answer",
+   "block": 26,
+   "construction": "diff",
+   "labels": "contrast",
+   "penalty": 10.0,
+   "auroc_within_work": 0.5852
+  },
+  {
+   "feature": "mean_answer",
+   "block": 54,
+   "construction": "diff",
+   "labels": "contrast",
+   "penalty": 10.0,
+   "auroc_within_work": 0.5852
+  },
+  {
+   "feature": "mean_think",
+   "block": 18,
+   "construction": "diff",
+   "labels": "within_work",
+   "penalty": 1.0,
+   "auroc_within_work": 0.585
+  },
+  {
+   "feature": "mean_think",
+   "block": 30,
+   "construction": "own",
+   "labels": "within_work",
+   "penalty": 10.0,
+   "auroc_within_work": 0.5849
+  },
+  {
+   "feature": "mean_answer",
+   "block": 38,
+   "construction": "replay",
+   "labels": "contrast",
+   "penalty": 1.0,
+   "auroc_within_work": 0.5847
+  },
+  {
+   "feature": "mean_answer",
+   "block": 50,
+   "construction": "own",
+   "labels": "within_work",
+   "penalty": 1.0,
+   "auroc_within_work": 0.5845
+  },
+  {
+   "feature": "mean_answer",
+   "block": 50,
+   "construction": "own",
+   "labels": "contrast",
+   "penalty": 1.0,
+   "auroc_within_work": 0.5845
+  },
+  {
+   "feature": "max_answer",
+   "block": 42,
+   "construction": "replay",
+   "labels": "contrast",
+   "penalty": 10.0,
+   "auroc_within_work": 0.5844
+  },
+  {
+   "feature": "mean_think",
+   "block": 26,
+   "construction": "own",
+   "labels": "contrast",
+   "penalty": 10.0,
+   "auroc_within_work": 0.5844
+  },
+  {
+   "feature": "max_answer",
+   "block": 34,
+   "construction": "diff",
+   "labels": "contrast",
+   "penalty": 10.0,
+   "auroc_within_work": 0.5843
+  },
+  {
+   "feature": "mean_answer",
+   "block": 54,
+   "construction": "own",
+   "labels": "contrast",
+   "penalty": 0.1,
+   "auroc_within_work": 0.5842
+  },
+  {
+   "feature": "max_answer",
+   "block": 54,
+   "construction": "diff",
+   "labels": "contrast",
+   "penalty": 1.0,
+   "auroc_within_work": 0.5841
+  },
+  {
+   "feature": "mean_think",
+   "block": 30,
+   "construction": "replay",
+   "labels": "within_work",
+   "penalty": 0.1,
+   "auroc_within_work": 0.5841
+  },
+  {
+   "feature": "mean_answer",
+   "block": 34,
+   "construction": "diff",
+   "labels": "within_work",
+   "penalty": 1.0,
+   "auroc_within_work": 0.584
+  },
+  {
+   "feature": "mean_answer",
+   "block": 46,
+   "construction": "diff",
+   "labels": "within_work",
+   "penalty": 1.0,
+   "auroc_within_work": 0.584
+  },
+  {
+   "feature": "mean_answer",
+   "block": 50,
+   "construction": "diff",
+   "labels": "contrast",
+   "penalty": 0.1,
+   "auroc_within_work": 0.584
+  },
+  {
+   "feature": "max_answer",
+   "block": 42,
+   "construction": "replay",
+   "labels": "contrast",
+   "penalty": 1.0,
+   "auroc_within_work": 0.584
+  },
+  {
+   "feature": "mean_answer",
+   "block": 18,
+   "construction": "diff",
+   "labels": "contrast",
+   "penalty": 1.0,
+   "auroc_within_work": 0.5838
+  },
+  {
+   "feature": "max_think",
+   "block": 34,
+   "construction": "own",
+   "labels": "contrast",
+   "penalty": 10.0,
+   "auroc_within_work": 0.5838
+  },
+  {
+   "feature": "mean_answer",
+   "block": 50,
+   "construction": "replay",
+   "labels": "contrast",
+   "penalty": 1.0,
+   "auroc_within_work": 0.5837
+  },
+  {
+   "feature": "max_think",
+   "block": 18,
+   "construction": "own",
+   "labels": "contrast",
+   "penalty": 0.1,
+   "auroc_within_work": 0.5836
+  },
+  {
+   "feature": "max_think",
+   "block": 42,
+   "construction": "own",
+   "labels": "contrast",
+   "penalty": 10.0,
+   "auroc_within_work": 0.5836
+  },
+  {
+   "feature": "max_answer",
+   "block": 62,
+   "construction": "diff",
+   "labels": "contrast",
+   "penalty": 10.0,
+   "auroc_within_work": 0.5835
+  },
+  {
+   "feature": "max_answer",
+   "block": 18,
+   "construction": "diff",
+   "labels": "within_work",
+   "penalty": 1.0,
+   "auroc_within_work": 0.5833
+  },
+  {
+   "feature": "max_answer",
+   "block": 38,
+   "construction": "replay",
+   "labels": "contrast",
+   "penalty": 10.0,
+   "auroc_within_work": 0.5833
+  },
+  {
+   "feature": "mean_answer",
+   "block": 58,
+   "construction": "own",
+   "labels": "contrast",
+   "penalty": 0.1,
+   "auroc_within_work": 0.5831
+  },
+  {
+   "feature": "mean_answer",
+   "block": 46,
+   "construction": "replay",
+   "labels": "within_work",
+   "penalty": 1.0,
+   "auroc_within_work": 0.5829
+  },
+  {
+   "feature": "mean_think",
+   "block": 2,
+   "construction": "diff",
+   "labels": "contrast",
+   "penalty": 10.0,
+   "auroc_within_work": 0.5829
+  },
+  {
+   "feature": "max_think",
+   "block": 30,
+   "construction": "diff",
+   "labels": "within_work",
+   "penalty": 10.0,
+   "auroc_within_work": 0.5827
+  },
+  {
+   "feature": "max_think",
+   "block": 14,
+   "construction": "replay",
+   "labels": "contrast",
+   "penalty": 10.0,
+   "auroc_within_work": 0.5825
+  },
+  {
+   "feature": "max_think",
+   "block": 18,
+   "construction": "replay",
+   "labels": "contrast",
+   "penalty": 0.1,
+   "auroc_within_work": 0.5824
+  },
+  {
+   "feature": "max_think",
+   "block": 30,
+   "construction": "replay",
+   "labels": "contrast",
+   "penalty": 0.1,
+   "auroc_within_work": 0.5824
+  },
+  {
+   "feature": "max_answer",
+   "block": 62,
+   "construction": "replay",
+   "labels": "within_work",
+   "penalty": 10.0,
+   "auroc_within_work": 0.5823
+  },
+  {
+   "feature": "max_answer",
+   "block": 18,
+   "construction": "own",
+   "labels": "contrast",
+   "penalty": 10.0,
+   "auroc_within_work": 0.5822
+  },
+  {
+   "feature": "max_think",
+   "block": 14,
+   "construction": "replay",
+   "labels": "within_work",
+   "penalty": 1.0,
+   "auroc_within_work": 0.5821
+  },
+  {
+   "feature": "max_answer",
+   "block": 46,
+   "construction": "own",
+   "labels": "within_work",
+   "penalty": 1.0,
+   "auroc_within_work": 0.582
+  },
+  {
+   "feature": "max_answer",
+   "block": 58,
+   "construction": "replay",
+   "labels": "contrast",
+   "penalty": 1.0,
+   "auroc_within_work": 0.582
+  },
+  {
+   "feature": "mean_answer",
+   "block": 62,
+   "construction": "diff",
+   "labels": "contrast",
+   "penalty": 10.0,
+   "auroc_within_work": 0.5815
+  },
+  {
+   "feature": "max_answer",
+   "block": 34,
+   "construction": "own",
+   "labels": "within_work",
+   "penalty": 10.0,
+   "auroc_within_work": 0.5815
+  },
+  {
+   "feature": "max_answer",
+   "block": 54,
+   "construction": "own",
+   "labels": "contrast",
+   "penalty": 0.1,
+   "auroc_within_work": 0.5814
+  },
+  {
+   "feature": "mean_think",
+   "block": 50,
+   "construction": "diff",
+   "labels": "within_work",
+   "penalty": 0.1,
+   "auroc_within_work": 0.5814
+  },
+  {
+   "feature": "mean_answer",
+   "block": 30,
+   "construction": "replay",
+   "labels": "within_work",
+   "penalty": 1.0,
+   "auroc_within_work": 0.5813
+  },
+  {
+   "feature": "max_answer",
+   "block": 46,
+   "construction": "diff",
+   "labels": "within_work",
+   "penalty": 10.0,
+   "auroc_within_work": 0.5813
+  },
+  {
+   "feature": "mean_think",
+   "block": 10,
+   "construction": "replay",
+   "labels": "contrast",
+   "penalty": 10.0,
+   "auroc_within_work": 0.5813
+  },
+  {
+   "feature": "mean_answer",
+   "block": 50,
+   "construction": "own",
+   "labels": "contrast",
+   "penalty": 0.1,
+   "auroc_within_work": 0.5811
+  },
+  {
+   "feature": "max_answer",
+   "block": 42,
+   "construction": "replay",
+   "labels": "contrast",
+   "penalty": 0.1,
+   "auroc_within_work": 0.5811
+  },
+  {
+   "feature": "max_answer",
+   "block": 58,
+   "construction": "own",
+   "labels": "contrast",
+   "penalty": 0.1,
+   "auroc_within_work": 0.5811
+  },
+  {
+   "feature": "mean_answer",
+   "block": 46,
+   "construction": "own",
+   "labels": "contrast",
+   "penalty": 0.1,
+   "auroc_within_work": 0.581
+  },
+  {
+   "feature": "max_think",
+   "block": 34,
+   "construction": "replay",
+   "labels": "contrast",
+   "penalty": 0.1,
+   "auroc_within_work": 0.581
+  },
+  {
+   "feature": "max_answer",
+   "block": 62,
+   "construction": "own",
+   "labels": "within_work",
+   "penalty": 0.1,
+   "auroc_within_work": 0.5808
+  },
+  {
+   "feature": "mean_think",
+   "block": 34,
+   "construction": "replay",
+   "labels": "within_work",
+   "penalty": 10.0,
+   "auroc_within_work": 0.5808
+  },
+  {
+   "feature": "max_answer",
+   "block": 18,
+   "construction": "replay",
+   "labels": "contrast",
+   "penalty": 1.0,
+   "auroc_within_work": 0.5807
+  },
+  {
+   "feature": "max_answer",
+   "block": 18,
+   "construction": "replay",
+   "labels": "contrast",
+   "penalty": 10.0,
+   "auroc_within_work": 0.5807
+  },
+  {
+   "feature": "max_answer",
+   "block": 34,
+   "construction": "replay",
+   "labels": "contrast",
+   "penalty": 1.0,
+   "auroc_within_work": 0.5806
+  },
+  {
+   "feature": "mean_answer",
+   "block": 22,
+   "construction": "replay",
+   "labels": "within_work",
+   "penalty": 0.1,
+   "auroc_within_work": 0.5804
+  },
+  {
+   "feature": "max_answer",
+   "block": 14,
+   "construction": "replay",
+   "labels": "within_work",
+   "penalty": 10.0,
+   "auroc_within_work": 0.5804
+  },
+  {
+   "feature": "mean_answer",
+   "block": 18,
+   "construction": "diff",
+   "labels": "within_work",
+   "penalty": 1.0,
+   "auroc_within_work": 0.5803
+  },
+  {
+   "feature": "mean_answer",
+   "block": 26,
+   "construction": "own",
+   "labels": "within_work",
+   "penalty": 0.1,
+   "auroc_within_work": 0.5803
+  },
+  {
+   "feature": "max_think",
+   "block": 38,
+   "construction": "own",
+   "labels": "contrast",
+   "penalty": 10.0,
+   "auroc_within_work": 0.5803
+  },
+  {
+   "feature": "mean_answer",
+   "block": 34,
+   "construction": "own",
+   "labels": "within_work",
+   "penalty": 1.0,
+   "auroc_within_work": 0.5801
+  },
+  {
+   "feature": "max_answer",
+   "block": 34,
+   "construction": "replay",
+   "labels": "within_work",
+   "penalty": 0.1,
+   "auroc_within_work": 0.5798
+  },
+  {
+   "feature": "max_think",
+   "block": 42,
+   "construction": "replay",
+   "labels": "contrast",
+   "penalty": 1.0,
+   "auroc_within_work": 0.5798
+  },
+  {
+   "feature": "max_think",
+   "block": 58,
+   "construction": "replay",
+   "labels": "contrast",
+   "penalty": 10.0,
+   "auroc_within_work": 0.5797
+  },
+  {
+   "feature": "mean_answer",
+   "block": 34,
+   "construction": "diff",
+   "labels": "contrast",
+   "penalty": 0.1,
+   "auroc_within_work": 0.5796
+  },
+  {
+   "feature": "max_answer",
+   "block": 42,
+   "construction": "own",
+   "labels": "contrast",
+   "penalty": 10.0,
+   "auroc_within_work": 0.5796
+  },
+  {
+   "feature": "max_answer",
+   "block": 46,
+   "construction": "own",
+   "labels": "contrast",
+   "penalty": 0.1,
+   "auroc_within_work": 0.5795
+  },
+  {
+   "feature": "mean_answer",
+   "block": 62,
+   "construction": "replay",
+   "labels": "within_work",
+   "penalty": 1.0,
+   "auroc_within_work": 0.5794
+  },
+  {
+   "feature": "mean_think",
+   "block": 54,
+   "construction": "replay",
+   "labels": "contrast",
+   "penalty": 10.0,
+   "auroc_within_work": 0.5794
+  },
+  {
+   "feature": "max_think",
+   "block": 38,
+   "construction": "diff",
+   "labels": "within_work",
+   "penalty": 1.0,
+   "auroc_within_work": 0.5793
+  },
+  {
+   "feature": "max_answer",
+   "block": 46,
+   "construction": "own",
+   "labels": "contrast",
+   "penalty": 1.0,
+   "auroc_within_work": 0.5792
+  },
+  {
+   "feature": "max_answer",
+   "block": 34,
+   "construction": "diff",
+   "labels": "contrast",
+   "penalty": 1.0,
+   "auroc_within_work": 0.5791
+  },
+  {
+   "feature": "max_answer",
+   "block": 38,
+   "construction": "replay",
+   "labels": "contrast",
+   "penalty": 1.0,
+   "auroc_within_work": 0.5791
+  },
+  {
+   "feature": "mean_answer",
+   "block": 26,
+   "construction": "own",
+   "labels": "contrast",
+   "penalty": 0.1,
+   "auroc_within_work": 0.579
+  },
+  {
+   "feature": "mean_think",
+   "block": 26,
+   "construction": "diff",
+   "labels": "within_work",
+   "penalty": 1.0,
+   "auroc_within_work": 0.579
+  },
+  {
+   "feature": "max_think",
+   "block": 42,
+   "construction": "own",
+   "labels": "contrast",
+   "penalty": 0.1,
+   "auroc_within_work": 0.5789
+  },
+  {
+   "feature": "max_answer",
+   "block": 14,
+   "construction": "own",
+   "labels": "within_work",
+   "penalty": 10.0,
+   "auroc_within_work": 0.5788
+  },
+  {
+   "feature": "max_answer",
+   "block": 14,
+   "construction": "replay",
+   "labels": "within_work",
+   "penalty": 1.0,
+   "auroc_within_work": 0.5788
+  },
+  {
+   "feature": "max_answer",
+   "block": 38,
+   "construction": "own",
+   "labels": "within_work",
+   "penalty": 1.0,
+   "auroc_within_work": 0.5787
+  },
+  {
+   "feature": "mean_think",
+   "block": 62,
+   "construction": "replay",
+   "labels": "contrast",
+   "penalty": 10.0,
+   "auroc_within_work": 0.5787
+  },
+  {
+   "feature": "max_answer",
+   "block": 34,
+   "construction": "replay",
+   "labels": "within_work",
+   "penalty": 1.0,
+   "auroc_within_work": 0.5786
+  },
+  {
+   "feature": "mean_answer",
+   "block": 26,
+   "construction": "replay",
+   "labels": "within_work",
+   "penalty": 0.1,
+   "auroc_within_work": 0.5785
+  },
+  {
+   "feature": "max_think",
+   "block": 14,
+   "construction": "own",
+   "labels": "within_work",
+   "penalty": 10.0,
+   "auroc_within_work": 0.5785
+  },
+  {
+   "feature": "max_answer",
+   "block": 10,
+   "construction": "own",
+   "labels": "within_work",
+   "penalty": 1.0,
+   "auroc_within_work": 0.5784
+  },
+  {
+   "feature": "max_answer",
+   "block": 10,
+   "construction": "replay",
+   "labels": "within_work",
+   "penalty": 1.0,
+   "auroc_within_work": 0.5784
+  },
+  {
+   "feature": "max_think",
+   "block": 10,
+   "construction": "replay",
+   "labels": "contrast",
+   "penalty": 0.1,
+   "auroc_within_work": 0.5783
+  },
+  {
+   "feature": "max_answer",
+   "block": 62,
+   "construction": "own",
+   "labels": "contrast",
+   "penalty": 0.1,
+   "auroc_within_work": 0.5782
+  },
+  {
+   "feature": "mean_answer",
+   "block": 58,
+   "construction": "replay",
+   "labels": "within_work",
+   "penalty": 1.0,
+   "auroc_within_work": 0.5781
+  },
+  {
+   "feature": "max_answer",
+   "block": 34,
+   "construction": "diff",
+   "labels": "within_work",
+   "penalty": 10.0,
+   "auroc_within_work": 0.5781
+  },
+  {
+   "feature": "mean_answer",
+   "block": 18,
+   "construction": "own",
+   "labels": "within_work",
+   "penalty": 1.0,
+   "auroc_within_work": 0.5777
+  },
+  {
+   "feature": "max_think",
+   "block": 22,
+   "construction": "diff",
+   "labels": "contrast",
+   "penalty": 1.0,
+   "auroc_within_work": 0.5776
+  },
+  {
+   "feature": "mean_answer",
+   "block": 42,
+   "construction": "replay",
+   "labels": "within_work",
+   "penalty": 1.0,
+   "auroc_within_work": 0.5775
+  },
+  {
+   "feature": "max_think",
+   "block": 2,
+   "construction": "diff",
+   "labels": "within_work",
+   "penalty": 1.0,
+   "auroc_within_work": 0.5775
+  },
+  {
+   "feature": "mean_think",
+   "block": 26,
+   "construction": "own",
+   "labels": "within_work",
+   "penalty": 10.0,
+   "auroc_within_work": 0.5774
+  },
+  {
+   "feature": "mean_answer",
+   "block": 34,
+   "construction": "replay",
+   "labels": "contrast",
+   "penalty": 0.1,
+   "auroc_within_work": 0.5773
+  },
+  {
+   "feature": "mean_answer",
+   "block": 38,
+   "construction": "diff",
+   "labels": "within_work",
+   "penalty": 1.0,
+   "auroc_within_work": 0.5773
+  },
+  {
+   "feature": "max_answer",
+   "block": 62,
+   "construction": "own",
+   "labels": "contrast",
+   "penalty": 1.0,
+   "auroc_within_work": 0.5771
+  },
+  {
+   "feature": "mean_think",
+   "block": 18,
+   "construction": "own",
+   "labels": "within_work",
+   "penalty": 10.0,
+   "auroc_within_work": 0.5771
+  },
+  {
+   "feature": "mean_answer",
+   "block": 54,
+   "construction": "own",
+   "labels": "within_work",
+   "penalty": 1.0,
+   "auroc_within_work": 0.577
+  },
+  {
+   "feature": "max_answer",
+   "block": 38,
+   "construction": "replay",
+   "labels": "within_work",
+   "penalty": 10.0,
+   "auroc_within_work": 0.5769
+  },
+  {
+   "feature": "max_think",
+   "block": 50,
+   "construction": "replay",
+   "labels": "contrast",
+   "penalty": 1.0,
+   "auroc_within_work": 0.5769
+  },
+  {
+   "feature": "max_answer",
+   "block": 30,
+   "construction": "diff",
+   "labels": "within_work",
+   "penalty": 0.1,
+   "auroc_within_work": 0.5767
+  },
+  {
+   "feature": "max_answer",
+   "block": 42,
+   "construction": "diff",
+   "labels": "contrast",
+   "penalty": 1.0,
+   "auroc_within_work": 0.5767
+  },
+  {
+   "feature": "max_answer",
+   "block": 54,
+   "construction": "diff",
+   "labels": "within_work",
+   "penalty": 10.0,
+   "auroc_within_work": 0.5766
+  },
+  {
+   "feature": "max_think",
+   "block": 10,
+   "construction": "own",
+   "labels": "within_work",
+   "penalty": 0.1,
+   "auroc_within_work": 0.5766
+  },
+  {
+   "feature": "max_answer",
+   "block": 38,
+   "construction": "replay",
+   "labels": "within_work",
+   "penalty": 1.0,
+   "auroc_within_work": 0.5765
+  },
+  {
+   "feature": "max_think",
+   "block": 22,
+   "construction": "own",
+   "labels": "contrast",
+   "penalty": 1.0,
+   "auroc_within_work": 0.5764
+  },
+  {
+   "feature": "mean_answer",
+   "block": 18,
+   "construction": "replay",
+   "labels": "within_work",
+   "penalty": 1.0,
+   "auroc_within_work": 0.5762
+  },
+  {
+   "feature": "max_think",
+   "block": 54,
+   "construction": "diff",
+   "labels": "contrast",
+   "penalty": 10.0,
+   "auroc_within_work": 0.5762
+  },
+  {
+   "feature": "mean_think",
+   "block": 46,
+   "construction": "replay",
+   "labels": "contrast",
+   "penalty": 1.0,
+   "auroc_within_work": 0.5761
+  },
+  {
+   "feature": "max_think",
+   "block": 10,
+   "construction": "replay",
+   "labels": "within_work",
+   "penalty": 0.1,
+   "auroc_within_work": 0.5761
+  },
+  {
+   "feature": "max_think",
+   "block": 38,
+   "construction": "diff",
+   "labels": "contrast",
+   "penalty": 1.0,
+   "auroc_within_work": 0.5761
+  },
+  {
+   "feature": "max_think",
+   "block": 54,
+   "construction": "own",
+   "labels": "within_work",
+   "penalty": 10.0,
+   "auroc_within_work": 0.5761
+  },
+  {
+   "feature": "mean_answer",
+   "block": 26,
+   "construction": "own",
+   "labels": "contrast",
+   "penalty": 1.0,
+   "auroc_within_work": 0.576
+  },
+  {
+   "feature": "max_answer",
+   "block": 10,
+   "construction": "replay",
+   "labels": "within_work",
+   "penalty": 0.1,
+   "auroc_within_work": 0.576
+  },
+  {
+   "feature": "mean_answer",
+   "block": 50,
+   "construction": "diff",
+   "labels": "contrast",
+   "penalty": 1.0,
+   "auroc_within_work": 0.5759
+  },
+  {
+   "feature": "max_think",
+   "block": 34,
+   "construction": "diff",
+   "labels": "within_work",
+   "penalty": 1.0,
+   "auroc_within_work": 0.5759
+  },
+  {
+   "feature": "mean_answer",
+   "block": 58,
+   "construction": "own",
+   "labels": "within_work",
+   "penalty": 0.1,
+   "auroc_within_work": 0.5758
+  },
+  {
+   "feature": "mean_answer",
+   "block": 62,
+   "construction": "own",
+   "labels": "contrast",
+   "penalty": 1.0,
+   "auroc_within_work": 0.5758
+  },
+  {
+   "feature": "mean_think",
+   "block": 22,
+   "construction": "own",
+   "labels": "within_work",
+   "penalty": 10.0,
+   "auroc_within_work": 0.5758
+  },
+  {
+   "feature": "max_answer",
+   "block": 42,
+   "construction": "diff",
+   "labels": "within_work",
+   "penalty": 1.0,
+   "auroc_within_work": 0.5757
+  },
+  {
+   "feature": "max_think",
+   "block": 54,
+   "construction": "own",
+   "labels": "within_work",
+   "penalty": 1.0,
+   "auroc_within_work": 0.5756
+  },
+  {
+   "feature": "mean_answer",
+   "block": 42,
+   "construction": "own",
+   "labels": "within_work",
+   "penalty": 1.0,
+   "auroc_within_work": 0.5754
+  },
+  {
+   "feature": "max_answer",
+   "block": 62,
+   "construction": "own",
+   "labels": "contrast",
+   "penalty": 10.0,
+   "auroc_within_work": 0.5753
+  },
+  {
+   "feature": "mean_think",
+   "block": 6,
+   "construction": "replay",
+   "labels": "contrast",
+   "penalty": 1.0,
+   "auroc_within_work": 0.5753
+  },
+  {
+   "feature": "mean_think",
+   "block": 22,
+   "construction": "diff",
+   "labels": "within_work",
+   "penalty": 1.0,
+   "auroc_within_work": 0.5753
+  },
+  {
+   "feature": "max_answer",
+   "block": 10,
+   "construction": "own",
+   "labels": "within_work",
+   "penalty": 0.1,
+   "auroc_within_work": 0.5752
+  },
+  {
+   "feature": "mean_think",
+   "block": 62,
+   "construction": "replay",
+   "labels": "contrast",
+   "penalty": 1.0,
+   "auroc_within_work": 0.5752
+  },
+  {
+   "feature": "max_think",
+   "block": 62,
+   "construction": "replay",
+   "labels": "contrast",
+   "penalty": 1.0,
+   "auroc_within_work": 0.5752
+  },
+  {
+   "feature": "mean_answer",
+   "block": 38,
+   "construction": "diff",
+   "labels": "contrast",
+   "penalty": 1.0,
+   "auroc_within_work": 0.575
+  },
+  {
+   "feature": "mean_think",
+   "block": 2,
+   "construction": "replay",
+   "labels": "contrast",
+   "penalty": 10.0,
+   "auroc_within_work": 0.5749
+  },
+  {
+   "feature": "mean_answer",
+   "block": 14,
+   "construction": "diff",
+   "labels": "contrast",
+   "penalty": 1.0,
+   "auroc_within_work": 0.5746
+  },
+  {
+   "feature": "max_answer",
+   "block": 42,
+   "construction": "diff",
+   "labels": "contrast",
+   "penalty": 10.0,
+   "auroc_within_work": 0.5745
+  },
+  {
+   "feature": "max_think",
+   "block": 10,
+   "construction": "own",
+   "labels": "contrast",
+   "penalty": 0.1,
+   "auroc_within_work": 0.5745
+  },
+  {
+   "feature": "mean_think",
+   "block": 58,
+   "construction": "replay",
+   "labels": "contrast",
+   "penalty": 1.0,
+   "auroc_within_work": 0.5743
+  },
+  {
+   "feature": "mean_answer",
+   "block": 18,
+   "construction": "diff",
+   "labels": "contrast",
+   "penalty": 0.1,
+   "auroc_within_work": 0.5742
+  },
+  {
+   "feature": "mean_think",
+   "block": 26,
+   "construction": "replay",
+   "labels": "contrast",
+   "penalty": 1.0,
+   "auroc_within_work": 0.5737
+  },
+  {
+   "feature": "mean_think",
+   "block": 38,
+   "construction": "diff",
+   "labels": "within_work",
+   "penalty": 0.1,
+   "auroc_within_work": 0.5737
+  },
+  {
+   "feature": "max_think",
+   "block": 30,
+   "construction": "replay",
+   "labels": "contrast",
+   "penalty": 10.0,
+   "auroc_within_work": 0.5737
+  },
+  {
+   "feature": "max_think",
+   "block": 58,
+   "construction": "replay",
+   "labels": "contrast",
+   "penalty": 1.0,
+   "auroc_within_work": 0.5737
+  },
+  {
+   "feature": "mean_answer",
+   "block": 10,
+   "construction": "own",
+   "labels": "within_work",
+   "penalty": 10.0,
+   "auroc_within_work": 0.5736
+  },
+  {
+   "feature": "mean_answer",
+   "block": 42,
+   "construction": "diff",
+   "labels": "within_work",
+   "penalty": 1.0,
+   "auroc_within_work": 0.5736
+  },
+  {
+   "feature": "mean_answer",
+   "block": 54,
+   "construction": "own",
+   "labels": "contrast",
+   "penalty": 1.0,
+   "auroc_within_work": 0.5735
+  },
+  {
+   "feature": "mean_think",
+   "block": 30,
+   "construction": "replay",
+   "labels": "within_work",
+   "penalty": 10.0,
+   "auroc_within_work": 0.5735
+  },
+  {
+   "feature": "max_think",
+   "block": 34,
+   "construction": "diff",
+   "labels": "contrast",
+   "penalty": 10.0,
+   "auroc_within_work": 0.5735
+  },
+  {
+   "feature": "max_answer",
+   "block": 38,
+   "construction": "own",
+   "labels": "contrast",
+   "penalty": 0.1,
+   "auroc_within_work": 0.5733
+  },
+  {
+   "feature": "mean_think",
+   "block": 2,
+   "construction": "own",
+   "labels": "contrast",
+   "penalty": 10.0,
+   "auroc_within_work": 0.5733
+  },
+  {
+   "feature": "mean_think",
+   "block": 18,
+   "construction": "replay",
+   "labels": "within_work",
+   "penalty": 10.0,
+   "auroc_within_work": 0.5732
+  },
+  {
+   "feature": "max_think",
+   "block": 18,
+   "construction": "own",
+   "labels": "within_work",
+   "penalty": 0.1,
+   "auroc_within_work": 0.5732
+  },
+  {
+   "feature": "max_think",
+   "block": 42,
+   "construction": "replay",
+   "labels": "within_work",
+   "penalty": 10.0,
+   "auroc_within_work": 0.5732
+  },
+  {
+   "feature": "max_think",
+   "block": 42,
+   "construction": "diff",
+   "labels": "within_work",
+   "penalty": 0.1,
+   "auroc_within_work": 0.5731
+  },
+  {
+   "feature": "max_answer",
+   "block": 38,
+   "construction": "own",
+   "labels": "contrast",
+   "penalty": 1.0,
+   "auroc_within_work": 0.5729
+  },
+  {
+   "feature": "mean_answer",
+   "block": 18,
+   "construction": "own",
+   "labels": "within_work",
+   "penalty": 0.1,
+   "auroc_within_work": 0.5728
+  },
+  {
+   "feature": "mean_answer",
+   "block": 18,
+   "construction": "replay",
+   "labels": "within_work",
+   "penalty": 0.1,
+   "auroc_within_work": 0.5728
+  },
+  {
+   "feature": "max_answer",
+   "block": 10,
+   "construction": "diff",
+   "labels": "within_work",
+   "penalty": 1.0,
+   "auroc_within_work": 0.5728
+  },
+  {
+   "feature": "max_think",
+   "block": 54,
+   "construction": "replay",
+   "labels": "within_work",
+   "penalty": 10.0,
+   "auroc_within_work": 0.5728
+  },
+  {
+   "feature": "mean_answer",
+   "block": 42,
+   "construction": "own",
+   "labels": "contrast",
+   "penalty": 1.0,
+   "auroc_within_work": 0.5727
+  },
+  {
+   "feature": "max_answer",
+   "block": 22,
+   "construction": "replay",
+   "labels": "within_work",
+   "penalty": 1.0,
+   "auroc_within_work": 0.5727
+  },
+  {
+   "feature": "max_think",
+   "block": 58,
+   "construction": "replay",
+   "labels": "within_work",
+   "penalty": 1.0,
+   "auroc_within_work": 0.5727
+  },
+  {
+   "feature": "mean_think",
+   "block": 6,
+   "construction": "own",
+   "labels": "contrast",
+   "penalty": 1.0,
+   "auroc_within_work": 0.5726
+  },
+  {
+   "feature": "max_answer",
+   "block": 58,
+   "construction": "diff",
+   "labels": "contrast",
+   "penalty": 10.0,
+   "auroc_within_work": 0.5725
+  },
+  {
+   "feature": "max_answer",
+   "block": 62,
+   "construction": "replay",
+   "labels": "contrast",
+   "penalty": 0.1,
+   "auroc_within_work": 0.5725
+  },
+  {
+   "feature": "max_think",
+   "block": 22,
+   "construction": "replay",
+   "labels": "contrast",
+   "penalty": 10.0,
+   "auroc_within_work": 0.5724
+  },
+  {
+   "feature": "max_think",
+   "block": 10,
+   "construction": "diff",
+   "labels": "contrast",
+   "penalty": 10.0,
+   "auroc_within_work": 0.5723
+  },
+  {
+   "feature": "max_think",
+   "block": 10,
+   "construction": "own",
+   "labels": "within_work",
+   "penalty": 10.0,
+   "auroc_within_work": 0.5722
+  },
+  {
+   "feature": "max_think",
+   "block": 26,
+   "construction": "own",
+   "labels": "contrast",
+   "penalty": 0.1,
+   "auroc_within_work": 0.5722
+  },
+  {
+   "feature": "max_think",
+   "block": 30,
+   "construction": "own",
+   "labels": "contrast",
+   "penalty": 10.0,
+   "auroc_within_work": 0.5721
+  },
+  {
+   "feature": "mean_think",
+   "block": 22,
+   "construction": "replay",
+   "labels": "contrast",
+   "penalty": 1.0,
+   "auroc_within_work": 0.572
+  },
+  {
+   "feature": "mean_answer",
+   "block": 10,
+   "construction": "replay",
+   "labels": "within_work",
+   "penalty": 10.0,
+   "auroc_within_work": 0.5719
+  },
+  {
+   "feature": "mean_think",
+   "block": 26,
+   "construction": "diff",
+   "labels": "contrast",
+   "penalty": 10.0,
+   "auroc_within_work": 0.5719
+  },
+  {
+   "feature": "max_think",
+   "block": 14,
+   "construction": "replay",
+   "labels": "within_work",
+   "penalty": 10.0,
+   "auroc_within_work": 0.5719
+  },
+  {
+   "feature": "max_think",
+   "block": 30,
+   "construction": "own",
+   "labels": "within_work",
+   "penalty": 10.0,
+   "auroc_within_work": 0.5719
+  },
+  {
+   "feature": "mean_answer",
+   "block": 62,
+   "construction": "own",
+   "labels": "within_work",
+   "penalty": 1.0,
+   "auroc_within_work": 0.5718
+  },
+  {
+   "feature": "mean_think",
+   "block": 2,
+   "construction": "own",
+   "labels": "contrast",
+   "penalty": 0.1,
+   "auroc_within_work": 0.5717
+  },
+  {
+   "feature": "mean_answer",
+   "block": 6,
+   "construction": "diff",
+   "labels": "contrast",
+   "penalty": 10.0,
+   "auroc_within_work": 0.5716
+  },
+  {
+   "feature": "max_answer",
+   "block": 14,
+   "construction": "own",
+   "labels": "within_work",
+   "penalty": 1.0,
+   "auroc_within_work": 0.5716
+  },
+  {
+   "feature": "max_think",
+   "block": 22,
+   "construction": "diff",
+   "labels": "within_work",
+   "penalty": 0.1,
+   "auroc_within_work": 0.5715
+  },
+  {
+   "feature": "mean_think",
+   "block": 46,
+   "construction": "diff",
+   "labels": "within_work",
+   "penalty": 10.0,
+   "auroc_within_work": 0.5714
+  },
+  {
+   "feature": "max_think",
+   "block": 22,
+   "construction": "own",
+   "labels": "within_work",
+   "penalty": 1.0,
+   "auroc_within_work": 0.5714
+  },
+  {
+   "feature": "max_answer",
+   "block": 18,
+   "construction": "own",
+   "labels": "contrast",
+   "penalty": 0.1,
+   "auroc_within_work": 0.5713
+  },
+  {
+   "feature": "max_think",
+   "block": 62,
+   "construction": "own",
+   "labels": "contrast",
+   "penalty": 1.0,
+   "auroc_within_work": 0.5713
+  },
+  {
+   "feature": "max_answer",
+   "block": 42,
+   "construction": "replay",
+   "labels": "within_work",
+   "penalty": 1.0,
+   "auroc_within_work": 0.5712
+  },
+  {
+   "feature": "max_answer",
+   "block": 42,
+   "construction": "replay",
+   "labels": "within_work",
+   "penalty": 10.0,
+   "auroc_within_work": 0.5712
+  },
+  {
+   "feature": "max_think",
+   "block": 38,
+   "construction": "replay",
+   "labels": "contrast",
+   "penalty": 0.1,
+   "auroc_within_work": 0.5711
+  },
+  {
+   "feature": "mean_answer",
+   "block": 30,
+   "construction": "replay",
+   "labels": "contrast",
+   "penalty": 0.1,
+   "auroc_within_work": 0.571
+  },
+  {
+   "feature": "mean_answer",
+   "block": 26,
+   "construction": "diff",
+   "labels": "within_work",
+   "penalty": 1.0,
+   "auroc_within_work": 0.5709
+  },
+  {
+   "feature": "max_answer",
+   "block": 50,
+   "construction": "diff",
+   "labels": "within_work",
+   "penalty": 10.0,
+   "auroc_within_work": 0.5709
+  },
+  {
+   "feature": "mean_think",
+   "block": 2,
+   "construction": "replay",
+   "labels": "contrast",
+   "penalty": 0.1,
+   "auroc_within_work": 0.5709
+  },
+  {
+   "feature": "mean_think",
+   "block": 50,
+   "construction": "replay",
+   "labels": "contrast",
+   "penalty": 1.0,
+   "auroc_within_work": 0.5709
+  },
+  {
+   "feature": "mean_think",
+   "block": 42,
+   "construction": "replay",
+   "labels": "contrast",
+   "penalty": 1.0,
+   "auroc_within_work": 0.5706
+  },
+  {
+   "feature": "max_think",
+   "block": 26,
+   "construction": "replay",
+   "labels": "within_work",
+   "penalty": 10.0,
+   "auroc_within_work": 0.5706
+  },
+  {
+   "feature": "mean_answer",
+   "block": 30,
+   "construction": "diff",
+   "labels": "within_work",
+   "penalty": 1.0,
+   "auroc_within_work": 0.5705
+  },
+  {
+   "feature": "mean_answer",
+   "block": 54,
+   "construction": "replay",
+   "labels": "contrast",
+   "penalty": 0.1,
+   "auroc_within_work": 0.5705
+  },
+  {
+   "feature": "max_answer",
+   "block": 14,
+   "construction": "replay",
+   "labels": "contrast",
+   "penalty": 1.0,
+   "auroc_within_work": 0.5705
+  },
+  {
+   "feature": "mean_think",
+   "block": 30,
+   "construction": "diff",
+   "labels": "contrast",
+   "penalty": 10.0,
+   "auroc_within_work": 0.5704
+  },
+  {
+   "feature": "mean_answer",
+   "block": 38,
+   "construction": "own",
+   "labels": "within_work",
+   "penalty": 1.0,
+   "auroc_within_work": 0.5701
+  },
+  {
+   "feature": "max_think",
+   "block": 30,
+   "construction": "diff",
+   "labels": "contrast",
+   "penalty": 10.0,
+   "auroc_within_work": 0.5701
+  },
+  {
+   "feature": "max_answer",
+   "block": 54,
+   "construction": "diff",
+   "labels": "within_work",
+   "penalty": 1.0,
+   "auroc_within_work": 0.57
+  },
+  {
+   "feature": "mean_answer",
+   "block": 10,
+   "construction": "own",
+   "labels": "contrast",
+   "penalty": 0.1,
+   "auroc_within_work": 0.5698
+  },
+  {
+   "feature": "mean_answer",
+   "block": 30,
+   "construction": "own",
+   "labels": "within_work",
+   "penalty": 1.0,
+   "auroc_within_work": 0.5698
+  },
+  {
+   "feature": "max_answer",
+   "block": 14,
+   "construction": "replay",
+   "labels": "contrast",
+   "penalty": 10.0,
+   "auroc_within_work": 0.5698
+  },
+  {
+   "feature": "max_answer",
+   "block": 42,
+   "construction": "own",
+   "labels": "within_work",
+   "penalty": 10.0,
+   "auroc_within_work": 0.5698
+  },
+  {
+   "feature": "mean_think",
+   "block": 6,
+   "construction": "diff",
+   "labels": "contrast",
+   "penalty": 1.0,
+   "auroc_within_work": 0.5698
+  },
+  {
+   "feature": "mean_answer",
+   "block": 30,
+   "construction": "diff",
+   "labels": "contrast",
+   "penalty": 1.0,
+   "auroc_within_work": 0.5696
+  },
+  {
+   "feature": "mean_answer",
+   "block": 14,
+   "construction": "diff",
+   "labels": "contrast",
+   "penalty": 0.1,
+   "auroc_within_work": 0.5695
+  },
+  {
+   "feature": "max_think",
+   "block": 10,
+   "construction": "own",
+   "labels": "contrast",
+   "penalty": 10.0,
+   "auroc_within_work": 0.5695
+  },
+  {
+   "feature": "max_think",
+   "block": 54,
+   "construction": "own",
+   "labels": "contrast",
+   "penalty": 1.0,
+   "auroc_within_work": 0.5693
+  },
+  {
+   "feature": "mean_answer",
+   "block": 10,
+   "construction": "diff",
+   "labels": "contrast",
+   "penalty": 0.1,
+   "auroc_within_work": 0.5692
+  },
+  {
+   "feature": "mean_answer",
+   "block": 34,
+   "construction": "own",
+   "labels": "contrast",
+   "penalty": 1.0,
+   "auroc_within_work": 0.5691
+  },
+  {
+   "feature": "max_answer",
+   "block": 62,
+   "construction": "replay",
+   "labels": "within_work",
+   "penalty": 0.1,
+   "auroc_within_work": 0.5691
+  },
+  {
+   "feature": "mean_think",
+   "block": 50,
+   "construction": "replay",
+   "labels": "within_work",
+   "penalty": 0.1,
+   "auroc_within_work": 0.5691
+  },
+  {
+   "feature": "mean_answer",
+   "block": 2,
+   "construction": "own",
+   "labels": "contrast",
+   "penalty": 10.0,
+   "auroc_within_work": 0.569
+  },
+  {
+   "feature": "mean_answer",
+   "block": 62,
+   "construction": "replay",
+   "labels": "contrast",
+   "penalty": 0.1,
+   "auroc_within_work": 0.5689
+  },
+  {
+   "feature": "mean_think",
+   "block": 2,
+   "construction": "own",
+   "labels": "contrast",
+   "penalty": 1.0,
+   "auroc_within_work": 0.5689
+  },
+  {
+   "feature": "mean_think",
+   "block": 2,
+   "construction": "replay",
+   "labels": "contrast",
+   "penalty": 1.0,
+   "auroc_within_work": 0.5689
+  },
+  {
+   "feature": "max_answer",
+   "block": 18,
+   "construction": "diff",
+   "labels": "within_work",
+   "penalty": 0.1,
+   "auroc_within_work": 0.5688
+  },
+  {
+   "feature": "mean_answer",
+   "block": 34,
+   "construction": "replay",
+   "labels": "within_work",
+   "penalty": 0.1,
+   "auroc_within_work": 0.5687
+  },
+  {
+   "feature": "mean_answer",
+   "block": 42,
+   "construction": "diff",
+   "labels": "contrast",
+   "penalty": 1.0,
+   "auroc_within_work": 0.5687
+  },
+  {
+   "feature": "mean_think",
+   "block": 34,
+   "construction": "own",
+   "labels": "within_work",
+   "penalty": 10.0,
+   "auroc_within_work": 0.5687
+  },
+  {
+   "feature": "max_think",
+   "block": 10,
+   "construction": "replay",
+   "labels": "within_work",
+   "penalty": 10.0,
+   "auroc_within_work": 0.5687
+  },
+  {
+   "feature": "max_think",
+   "block": 42,
+   "construction": "replay",
+   "labels": "within_work",
+   "penalty": 1.0,
+   "auroc_within_work": 0.5687
+  },
+  {
+   "feature": "max_think",
+   "block": 50,
+   "construction": "replay",
+   "labels": "contrast",
+   "penalty": 10.0,
+   "auroc_within_work": 0.5685
+  },
+  {
+   "feature": "max_think",
+   "block": 22,
+   "construction": "replay",
+   "labels": "contrast",
+   "penalty": 1.0,
+   "auroc_within_work": 0.5684
+  },
+  {
+   "feature": "max_answer",
+   "block": 22,
+   "construction": "diff",
+   "labels": "contrast",
+   "penalty": 1.0,
+   "auroc_within_work": 0.5683
+  },
+  {
+   "feature": "max_answer",
+   "block": 42,
+   "construction": "replay",
+   "labels": "within_work",
+   "penalty": 0.1,
+   "auroc_within_work": 0.5683
+  },
+  {
+   "feature": "max_answer",
+   "block": 42,
+   "construction": "diff",
+   "labels": "within_work",
+   "penalty": 10.0,
+   "auroc_within_work": 0.5683
+  },
+  {
+   "feature": "max_answer",
+   "block": 50,
+   "construction": "diff",
+   "labels": "contrast",
+   "penalty": 1.0,
+   "auroc_within_work": 0.5682
+  },
+  {
+   "feature": "mean_think",
+   "block": 30,
+   "construction": "own",
+   "labels": "within_work",
+   "penalty": 0.1,
+   "auroc_within_work": 0.5682
+  },
+  {
+   "feature": "mean_answer",
+   "block": 50,
+   "construction": "replay",
+   "labels": "within_work",
+   "penalty": 1.0,
+   "auroc_within_work": 0.568
+  },
+  {
+   "feature": "mean_answer",
+   "block": 30,
+   "construction": "diff",
+   "labels": "contrast",
+   "penalty": 0.1,
+   "auroc_within_work": 0.5679
+  },
+  {
+   "feature": "max_think",
+   "block": 14,
+   "construction": "own",
+   "labels": "within_work",
+   "penalty": 0.1,
+   "auroc_within_work": 0.5679
+  },
+  {
+   "feature": "max_think",
+   "block": 50,
+   "construction": "own",
+   "labels": "within_work",
+   "penalty": 1.0,
+   "auroc_within_work": 0.5679
+  },
+  {
+   "feature": "mean_answer",
+   "block": 38,
+   "construction": "diff",
+   "labels": "contrast",
+   "penalty": 0.1,
+   "auroc_within_work": 0.5677
+  },
+  {
+   "feature": "max_answer",
+   "block": 6,
+   "construction": "diff",
+   "labels": "within_work",
+   "penalty": 0.1,
+   "auroc_within_work": 0.5677
+  },
+  {
+   "feature": "max_answer",
+   "block": 42,
+   "construction": "diff",
+   "labels": "contrast",
+   "penalty": 0.1,
+   "auroc_within_work": 0.5677
+  },
+  {
+   "feature": "max_answer",
+   "block": 50,
+   "construction": "own",
+   "labels": "contrast",
+   "penalty": 0.1,
+   "auroc_within_work": 0.5677
+  },
+  {
+   "feature": "mean_answer",
+   "block": 2,
+   "construction": "replay",
+   "labels": "contrast",
+   "penalty": 10.0,
+   "auroc_within_work": 0.5676
+  },
+  {
+   "feature": "mean_answer",
+   "block": 10,
+   "construction": "diff",
+   "labels": "contrast",
+   "penalty": 1.0,
+   "auroc_within_work": 0.5675
+  },
+  {
+   "feature": "mean_think",
+   "block": 30,
+   "construction": "replay",
+   "labels": "within_work",
+   "penalty": 1.0,
+   "auroc_within_work": 0.5674
+  },
+  {
+   "feature": "max_think",
+   "block": 10,
+   "construction": "diff",
+   "labels": "within_work",
+   "penalty": 0.1,
+   "auroc_within_work": 0.5674
+  },
+  {
+   "feature": "max_answer",
+   "block": 14,
+   "construction": "own",
+   "labels": "contrast",
+   "penalty": 10.0,
+   "auroc_within_work": 0.5673
+  },
+  {
+   "feature": "max_think",
+   "block": 30,
+   "construction": "replay",
+   "labels": "within_work",
+   "penalty": 1.0,
+   "auroc_within_work": 0.5673
+  },
+  {
+   "feature": "max_answer",
+   "block": 22,
+   "construction": "replay",
+   "labels": "within_work",
+   "penalty": 0.1,
+   "auroc_within_work": 0.5672
+  },
+  {
+   "feature": "mean_think",
+   "block": 62,
+   "construction": "own",
+   "labels": "within_work",
+   "penalty": 0.1,
+   "auroc_within_work": 0.5672
+  },
+  {
+   "feature": "max_answer",
+   "block": 18,
+   "construction": "replay",
+   "labels": "contrast",
+   "penalty": 0.1,
+   "auroc_within_work": 0.5671
+  },
+  {
+   "feature": "mean_think",
+   "block": 34,
+   "construction": "diff",
+   "labels": "within_work",
+   "penalty": 1.0,
+   "auroc_within_work": 0.567
+  },
+  {
+   "feature": "mean_answer",
+   "block": 10,
+   "construction": "replay",
+   "labels": "contrast",
+   "penalty": 0.1,
+   "auroc_within_work": 0.5669
+  },
+  {
+   "feature": "max_answer",
+   "block": 10,
+   "construction": "diff",
+   "labels": "within_work",
+   "penalty": 10.0,
+   "auroc_within_work": 0.5669
+  },
+  {
+   "feature": "mean_think",
+   "block": 58,
+   "construction": "diff",
+   "labels": "contrast",
+   "penalty": 0.1,
+   "auroc_within_work": 0.5668
+  },
+  {
+   "feature": "mean_think",
+   "block": 58,
+   "construction": "own",
+   "labels": "contrast",
+   "penalty": 10.0,
+   "auroc_within_work": 0.5667
+  },
+  {
+   "feature": "max_think",
+   "block": 46,
+   "construction": "replay",
+   "labels": "contrast",
+   "penalty": 10.0,
+   "auroc_within_work": 0.5666
+  },
+  {
+   "feature": "mean_answer",
+   "block": 42,
+   "construction": "own",
+   "labels": "contrast",
+   "penalty": 0.1,
+   "auroc_within_work": 0.5665
+  },
+  {
+   "feature": "max_answer",
+   "block": 22,
+   "construction": "diff",
+   "labels": "within_work",
+   "penalty": 0.1,
+   "auroc_within_work": 0.5665
+  },
+  {
+   "feature": "mean_think",
+   "block": 26,
+   "construction": "replay",
+   "labels": "within_work",
+   "penalty": 10.0,
+   "auroc_within_work": 0.5665
+  },
+  {
+   "feature": "mean_answer",
+   "block": 38,
+   "construction": "own",
+   "labels": "contrast",
+   "penalty": 1.0,
+   "auroc_within_work": 0.5664
+  },
+  {
+   "feature": "max_answer",
+   "block": 22,
+   "construction": "own",
+   "labels": "within_work",
+   "penalty": 10.0,
+   "auroc_within_work": 0.5664
+  },
+  {
+   "feature": "mean_answer",
+   "block": 14,
+   "construction": "own",
+   "labels": "within_work",
+   "penalty": 1.0,
+   "auroc_within_work": 0.5663
+  },
+  {
+   "feature": "mean_think",
+   "block": 18,
+   "construction": "diff",
+   "labels": "contrast",
+   "penalty": 1.0,
+   "auroc_within_work": 0.5663
+  },
+  {
+   "feature": "max_answer",
+   "block": 46,
+   "construction": "diff",
+   "labels": "within_work",
+   "penalty": 0.1,
+   "auroc_within_work": 0.5662
+  },
+  {
+   "feature": "max_think",
+   "block": 10,
+   "construction": "replay",
+   "labels": "contrast",
+   "penalty": 10.0,
+   "auroc_within_work": 0.5662
+  },
+  {
+   "feature": "max_answer",
+   "block": 50,
+   "construction": "diff",
+   "labels": "within_work",
+   "penalty": 1.0,
+   "auroc_within_work": 0.566
+  },
+  {
+   "feature": "mean_answer",
+   "block": 38,
+   "construction": "replay",
+   "labels": "within_work",
+   "penalty": 1.0,
+   "auroc_within_work": 0.5658
+  },
+  {
+   "feature": "max_answer",
+   "block": 22,
+   "construction": "replay",
+   "labels": "within_work",
+   "penalty": 10.0,
+   "auroc_within_work": 0.5658
+  },
+  {
+   "feature": "max_answer",
+   "block": 38,
+   "construction": "replay",
+   "labels": "contrast",
+   "penalty": 0.1,
+   "auroc_within_work": 0.5658
+  },
+  {
+   "feature": "mean_think",
+   "block": 50,
+   "construction": "diff",
+   "labels": "within_work",
+   "penalty": 10.0,
+   "auroc_within_work": 0.5658
+  },
+  {
+   "feature": "max_answer",
+   "block": 14,
+   "construction": "own",
+   "labels": "contrast",
+   "penalty": 1.0,
+   "auroc_within_work": 0.5656
+  },
+  {
+   "feature": "mean_answer",
+   "block": 58,
+   "construction": "replay",
+   "labels": "within_work",
+   "penalty": 0.1,
+   "auroc_within_work": 0.5655
+  },
+  {
+   "feature": "max_think",
+   "block": 10,
+   "construction": "diff",
+   "labels": "within_work",
+   "penalty": 1.0,
+   "auroc_within_work": 0.5655
+  },
+  {
+   "feature": "max_think",
+   "block": 42,
+   "construction": "own",
+   "labels": "within_work",
+   "penalty": 0.1,
+   "auroc_within_work": 0.5655
+  },
+  {
+   "feature": "max_answer",
+   "block": 46,
+   "construction": "own",
+   "labels": "within_work",
+   "penalty": 0.1,
+   "auroc_within_work": 0.5654
+  },
+  {
+   "feature": "mean_think",
+   "block": 22,
+   "construction": "replay",
+   "labels": "within_work",
+   "penalty": 10.0,
+   "auroc_within_work": 0.5654
+  },
+  {
+   "feature": "max_think",
+   "block": 26,
+   "construction": "own",
+   "labels": "within_work",
+   "penalty": 1.0,
+   "auroc_within_work": 0.5654
+  },
+  {
+   "feature": "max_think",
+   "block": 30,
+   "construction": "replay",
+   "labels": "within_work",
+   "penalty": 10.0,
+   "auroc_within_work": 0.5654
+  },
+  {
+   "feature": "mean_answer",
+   "block": 54,
+   "construction": "replay",
+   "labels": "within_work",
+   "penalty": 1.0,
+   "auroc_within_work": 0.5652
+  },
+  {
+   "feature": "mean_answer",
+   "block": 10,
+   "construction": "own",
+   "labels": "within_work",
+   "penalty": 1.0,
+   "auroc_within_work": 0.565
+  },
+  {
+   "feature": "max_think",
+   "block": 2,
+   "construction": "own",
+   "labels": "contrast",
+   "penalty": 10.0,
+   "auroc_within_work": 0.565
+  },
+  {
+   "feature": "mean_answer",
+   "block": 14,
+   "construction": "replay",
+   "labels": "within_work",
+   "penalty": 1.0,
+   "auroc_within_work": 0.5648
+  },
+  {
+   "feature": "mean_answer",
+   "block": 14,
+   "construction": "replay",
+   "labels": "contrast",
+   "penalty": 0.1,
+   "auroc_within_work": 0.5648
+  },
+  {
+   "feature": "mean_answer",
+   "block": 14,
+   "construction": "diff",
+   "labels": "within_work",
+   "penalty": 1.0,
+   "auroc_within_work": 0.5648
+  },
+  {
+   "feature": "mean_think",
+   "block": 46,
+   "construction": "diff",
+   "labels": "within_work",
+   "penalty": 1.0,
+   "auroc_within_work": 0.5647
+  },
+  {
+   "feature": "max_answer",
+   "block": 30,
+   "construction": "own",
+   "labels": "within_work",
+   "penalty": 1.0,
+   "auroc_within_work": 0.5646
+  },
+  {
+   "feature": "mean_answer",
+   "block": 58,
+   "construction": "replay",
+   "labels": "contrast",
+   "penalty": 0.1,
+   "auroc_within_work": 0.5644
+  },
+  {
+   "feature": "max_think",
+   "block": 14,
+   "construction": "replay",
+   "labels": "within_work",
+   "penalty": 0.1,
+   "auroc_within_work": 0.5644
+  },
+  {
+   "feature": "max_think",
+   "block": 46,
+   "construction": "own",
+   "labels": "within_work",
+   "penalty": 10.0,
+   "auroc_within_work": 0.5644
+  },
+  {
+   "feature": "mean_think",
+   "block": 62,
+   "construction": "own",
+   "labels": "contrast",
+   "penalty": 10.0,
+   "auroc_within_work": 0.5643
+  },
+  {
+   "feature": "mean_answer",
+   "block": 42,
+   "construction": "diff",
+   "labels": "contrast",
+   "penalty": 0.1,
+   "auroc_within_work": 0.5641
+  },
+  {
+   "feature": "mean_answer",
+   "block": 10,
+   "construction": "replay",
+   "labels": "within_work",
+   "penalty": 1.0,
+   "auroc_within_work": 0.564
+  },
+  {
+   "feature": "mean_think",
+   "block": 38,
+   "construction": "replay",
+   "labels": "contrast",
+   "penalty": 1.0,
+   "auroc_within_work": 0.564
+  },
+  {
+   "feature": "max_answer",
+   "block": 34,
+   "construction": "replay",
+   "labels": "contrast",
+   "penalty": 0.1,
+   "auroc_within_work": 0.5639
+  },
+  {
+   "feature": "mean_think",
+   "block": 54,
+   "construction": "replay",
+   "labels": "contrast",
+   "penalty": 1.0,
+   "auroc_within_work": 0.5639
+  },
+  {
+   "feature": "mean_answer",
+   "block": 42,
+   "construction": "replay",
+   "labels": "contrast",
+   "penalty": 0.1,
+   "auroc_within_work": 0.5638
+  },
+  {
+   "feature": "max_answer",
+   "block": 22,
+   "construction": "own",
+   "labels": "within_work",
+   "penalty": 1.0,
+   "auroc_within_work": 0.5637
+  },
+  {
+   "feature": "max_think",
+   "block": 46,
+   "construction": "replay",
+   "labels": "within_work",
+   "penalty": 10.0,
+   "auroc_within_work": 0.5637
+  },
+  {
+   "feature": "max_think",
+   "block": 46,
+   "construction": "replay",
+   "labels": "contrast",
+   "penalty": 1.0,
+   "auroc_within_work": 0.5637
+  },
+  {
+   "feature": "max_think",
+   "block": 58,
+   "construction": "diff",
+   "labels": "contrast",
+   "penalty": 1.0,
+   "auroc_within_work": 0.5637
+  },
+  {
+   "feature": "mean_answer",
+   "block": 14,
+   "construction": "own",
+   "labels": "contrast",
+   "penalty": 0.1,
+   "auroc_within_work": 0.5636
+  },
+  {
+   "feature": "mean_answer",
+   "block": 54,
+   "construction": "replay",
+   "labels": "within_work",
+   "penalty": 0.1,
+   "auroc_within_work": 0.5636
+  },
+  {
+   "feature": "max_think",
+   "block": 62,
+   "construction": "own",
+   "labels": "contrast",
+   "penalty": 10.0,
+   "auroc_within_work": 0.5636
+  },
+  {
+   "feature": "mean_think",
+   "block": 22,
+   "construction": "own",
+   "labels": "contrast",
+   "penalty": 1.0,
+   "auroc_within_work": 0.5633
+  },
+  {
+   "feature": "max_think",
+   "block": 30,
+   "construction": "own",
+   "labels": "contrast",
+   "penalty": 1.0,
+   "auroc_within_work": 0.5633
+  },
+  {
+   "feature": "mean_think",
+   "block": 34,
+   "construction": "diff",
+   "labels": "contrast",
+   "penalty": 10.0,
+   "auroc_within_work": 0.5632
+  },
+  {
+   "feature": "mean_answer",
+   "block": 2,
+   "construction": "own",
+   "labels": "contrast",
+   "penalty": 1.0,
+   "auroc_within_work": 0.5631
+  },
+  {
+   "feature": "mean_think",
+   "block": 26,
+   "construction": "diff",
+   "labels": "within_work",
+   "penalty": 0.1,
+   "auroc_within_work": 0.5631
+  },
+  {
+   "feature": "max_think",
+   "block": 2,
+   "construction": "replay",
+   "labels": "contrast",
+   "penalty": 10.0,
+   "auroc_within_work": 0.563
+  },
+  {
+   "feature": "mean_think",
+   "block": 34,
+   "construction": "replay",
+   "labels": "within_work",
+   "penalty": 1.0,
+   "auroc_within_work": 0.5628
+  },
+  {
+   "feature": "max_think",
+   "block": 62,
+   "construction": "own",
+   "labels": "within_work",
+   "penalty": 1.0,
+   "auroc_within_work": 0.5627
+  },
+  {
+   "feature": "max_answer",
+   "block": 42,
+   "construction": "diff",
+   "labels": "within_work",
+   "penalty": 0.1,
+   "auroc_within_work": 0.5626
+  },
+  {
+   "feature": "max_answer",
+   "block": 14,
+   "construction": "replay",
+   "labels": "within_work",
+   "penalty": 0.1,
+   "auroc_within_work": 0.5625
+  },
+  {
+   "feature": "max_think",
+   "block": 38,
+   "construction": "diff",
+   "labels": "contrast",
+   "penalty": 0.1,
+   "auroc_within_work": 0.5624
+  },
+  {
+   "feature": "mean_answer",
+   "block": 46,
+   "construction": "diff",
+   "labels": "within_work",
+   "penalty": 0.1,
+   "auroc_within_work": 0.5623
+  },
+  {
+   "feature": "max_answer",
+   "block": 38,
+   "construction": "own",
+   "labels": "within_work",
+   "penalty": 0.1,
+   "auroc_within_work": 0.5623
+  },
+  {
+   "feature": "max_answer",
+   "block": 10,
+   "construction": "replay",
+   "labels": "contrast",
+   "penalty": 1.0,
+   "auroc_within_work": 0.5621
+  },
+  {
+   "feature": "max_answer",
+   "block": 10,
+   "construction": "own",
+   "labels": "contrast",
+   "penalty": 1.0,
+   "auroc_within_work": 0.5618
+  },
+  {
+   "feature": "mean_think",
+   "block": 18,
+   "construction": "replay",
+   "labels": "contrast",
+   "penalty": 1.0,
+   "auroc_within_work": 0.5618
+  },
+  {
+   "feature": "mean_think",
+   "block": 30,
+   "construction": "own",
+   "labels": "within_work",
+   "penalty": 1.0,
+   "auroc_within_work": 0.5618
+  },
+  {
+   "feature": "max_answer",
+   "block": 10,
+   "construction": "diff",
+   "labels": "within_work",
+   "penalty": 0.1,
+   "auroc_within_work": 0.5616
+  },
+  {
+   "feature": "max_answer",
+   "block": 34,
+   "construction": "diff",
+   "labels": "contrast",
+   "penalty": 0.1,
+   "auroc_within_work": 0.5616
+  },
+  {
+   "feature": "mean_think",
+   "block": 46,
+   "construction": "replay",
+   "labels": "within_work",
+   "penalty": 0.1,
+   "auroc_within_work": 0.5616
+  },
+  {
+   "feature": "max_think",
+   "block": 46,
+   "construction": "replay",
+   "labels": "within_work",
+   "penalty": 1.0,
+   "auroc_within_work": 0.5614
+  },
+  {
+   "feature": "max_think",
+   "block": 2,
+   "construction": "diff",
+   "labels": "contrast",
+   "penalty": 0.1,
+   "auroc_within_work": 0.5612
+  },
+  {
+   "feature": "max_answer",
+   "block": 30,
+   "construction": "diff",
+   "labels": "within_work",
+   "penalty": 1.0,
+   "auroc_within_work": 0.561
+  },
+  {
+   "feature": "mean_answer",
+   "block": 2,
+   "construction": "replay",
+   "labels": "contrast",
+   "penalty": 1.0,
+   "auroc_within_work": 0.5608
+  },
+  {
+   "feature": "mean_answer",
+   "block": 62,
+   "construction": "diff",
+   "labels": "contrast",
+   "penalty": 1.0,
+   "auroc_within_work": 0.5608
+  },
+  {
+   "feature": "mean_think",
+   "block": 38,
+   "construction": "diff",
+   "labels": "within_work",
+   "penalty": 10.0,
+   "auroc_within_work": 0.5605
+  },
+  {
+   "feature": "max_think",
+   "block": 58,
+   "construction": "diff",
+   "labels": "contrast",
+   "penalty": 10.0,
+   "auroc_within_work": 0.5605
+  },
+  {
+   "feature": "max_think",
+   "block": 22,
+   "construction": "replay",
+   "labels": "within_work",
+   "penalty": 1.0,
+   "auroc_within_work": 0.5604
+  },
+  {
+   "feature": "mean_answer",
+   "block": 58,
+   "construction": "diff",
+   "labels": "contrast",
+   "penalty": 1.0,
+   "auroc_within_work": 0.5603
+  },
+  {
+   "feature": "max_think",
+   "block": 54,
+   "construction": "diff",
+   "labels": "contrast",
+   "penalty": 0.1,
+   "auroc_within_work": 0.5603
+  },
+  {
+   "feature": "mean_think",
+   "block": 50,
+   "construction": "replay",
+   "labels": "within_work",
+   "penalty": 1.0,
+   "auroc_within_work": 0.5602
+  },
+  {
+   "feature": "max_think",
+   "block": 26,
+   "construction": "replay",
+   "labels": "within_work",
+   "penalty": 1.0,
+   "auroc_within_work": 0.56
+  },
+  {
+   "feature": "max_think",
+   "block": 50,
+   "construction": "own",
+   "labels": "within_work",
+   "penalty": 10.0,
+   "auroc_within_work": 0.5598
+  },
+  {
+   "feature": "mean_answer",
+   "block": 46,
+   "construction": "own",
+   "labels": "within_work",
+   "penalty": 0.1,
+   "auroc_within_work": 0.5597
+  },
+  {
+   "feature": "mean_answer",
+   "block": 10,
+   "construction": "own",
+   "labels": "within_work",
+   "penalty": 0.1,
+   "auroc_within_work": 0.5596
+  },
+  {
+   "feature": "mean_answer",
+   "block": 50,
+   "construction": "own",
+   "labels": "within_work",
+   "penalty": 0.1,
+   "auroc_within_work": 0.5596
+  },
+  {
+   "feature": "mean_think",
+   "block": 10,
+   "construction": "diff",
+   "labels": "within_work",
+   "penalty": 10.0,
+   "auroc_within_work": 0.5596
+  },
+  {
+   "feature": "mean_think",
+   "block": 30,
+   "construction": "own",
+   "labels": "contrast",
+   "penalty": 10.0,
+   "auroc_within_work": 0.5596
+  },
+  {
+   "feature": "mean_answer",
+   "block": 30,
+   "construction": "own",
+   "labels": "contrast",
+   "penalty": 1.0,
+   "auroc_within_work": 0.5594
+  },
+  {
+   "feature": "mean_answer",
+   "block": 62,
+   "construction": "own",
+   "labels": "contrast",
+   "penalty": 0.1,
+   "auroc_within_work": 0.5594
+  },
+  {
+   "feature": "max_answer",
+   "block": 54,
+   "construction": "diff",
+   "labels": "contrast",
+   "penalty": 0.1,
+   "auroc_within_work": 0.5594
+  },
+  {
+   "feature": "mean_think",
+   "block": 34,
+   "construction": "diff",
+   "labels": "within_work",
+   "penalty": 0.1,
+   "auroc_within_work": 0.5594
+  },
+  {
+   "feature": "max_think",
+   "block": 58,
+   "construction": "diff",
+   "labels": "within_work",
+   "penalty": 1.0,
+   "auroc_within_work": 0.5593
+  },
+  {
+   "feature": "mean_answer",
+   "block": 62,
+   "construction": "replay",
+   "labels": "within_work",
+   "penalty": 0.1,
+   "auroc_within_work": 0.5592
+  },
+  {
+   "feature": "mean_answer",
+   "block": 46,
+   "construction": "replay",
+   "labels": "contrast",
+   "penalty": 0.1,
+   "auroc_within_work": 0.5591
+  },
+  {
+   "feature": "mean_think",
+   "block": 54,
+   "construction": "diff",
+   "labels": "contrast",
+   "penalty": 0.1,
+   "auroc_within_work": 0.5591
+  },
+  {
+   "feature": "mean_answer",
+   "block": 26,
+   "construction": "diff",
+   "labels": "contrast",
+   "penalty": 1.0,
+   "auroc_within_work": 0.5589
+  },
+  {
+   "feature": "mean_think",
+   "block": 22,
+   "construction": "diff",
+   "labels": "contrast",
+   "penalty": 1.0,
+   "auroc_within_work": 0.5588
+  },
+  {
+   "feature": "max_think",
+   "block": 54,
+   "construction": "own",
+   "labels": "contrast",
+   "penalty": 10.0,
+   "auroc_within_work": 0.5588
+  },
+  {
+   "feature": "max_think",
+   "block": 62,
+   "construction": "replay",
+   "labels": "contrast",
+   "penalty": 10.0,
+   "auroc_within_work": 0.5588
+  },
+  {
+   "feature": "max_think",
+   "block": 30,
+   "construction": "replay",
+   "labels": "within_work",
+   "penalty": 0.1,
+   "auroc_within_work": 0.5587
+  },
+  {
+   "feature": "max_answer",
+   "block": 34,
+   "construction": "replay",
+   "labels": "within_work",
+   "penalty": 10.0,
+   "auroc_within_work": 0.558
+  },
+  {
+   "feature": "mean_answer",
+   "block": 6,
+   "construction": "own",
+   "labels": "within_work",
+   "penalty": 0.1,
+   "auroc_within_work": 0.5577
+  },
+  {
+   "feature": "mean_think",
+   "block": 62,
+   "construction": "own",
+   "labels": "contrast",
+   "penalty": 1.0,
+   "auroc_within_work": 0.5577
+  },
+  {
+   "feature": "max_answer",
+   "block": 30,
+   "construction": "own",
+   "labels": "contrast",
+   "penalty": 10.0,
+   "auroc_within_work": 0.5576
+  },
+  {
+   "feature": "mean_answer",
+   "block": 62,
+   "construction": "diff",
+   "labels": "contrast",
+   "penalty": 0.1,
+   "auroc_within_work": 0.5575
+  },
+  {
+   "feature": "mean_think",
+   "block": 6,
+   "construction": "diff",
+   "labels": "within_work",
+   "penalty": 0.1,
+   "auroc_within_work": 0.5575
+  },
+  {
+   "feature": "mean_think",
+   "block": 54,
+   "construction": "diff",
+   "labels": "contrast",
+   "penalty": 10.0,
+   "auroc_within_work": 0.5575
+  },
+  {
+   "feature": "mean_answer",
+   "block": 2,
+   "construction": "replay",
+   "labels": "within_work",
+   "penalty": 0.1,
+   "auroc_within_work": 0.5571
+  },
+  {
+   "feature": "mean_answer",
+   "block": 10,
+   "construction": "replay",
+   "labels": "within_work",
+   "penalty": 0.1,
+   "auroc_within_work": 0.5571
+  },
+  {
+   "feature": "mean_answer",
+   "block": 10,
+   "construction": "diff",
+   "labels": "within_work",
+   "penalty": 10.0,
+   "auroc_within_work": 0.5571
+  },
+  {
+   "feature": "max_think",
+   "block": 58,
+   "construction": "own",
+   "labels": "contrast",
+   "penalty": 10.0,
+   "auroc_within_work": 0.5571
+  },
+  {
+   "feature": "max_think",
+   "block": 6,
+   "construction": "own",
+   "labels": "contrast",
+   "penalty": 1.0,
+   "auroc_within_work": 0.557
+  },
+  {
+   "feature": "max_think",
+   "block": 58,
+   "construction": "own",
+   "labels": "within_work",
+   "penalty": 10.0,
+   "auroc_within_work": 0.557
+  },
+  {
+   "feature": "mean_think",
+   "block": 50,
+   "construction": "diff",
+   "labels": "within_work",
+   "penalty": 1.0,
+   "auroc_within_work": 0.5569
+  },
+  {
+   "feature": "mean_answer",
+   "block": 62,
+   "construction": "own",
+   "labels": "within_work",
+   "penalty": 0.1,
+   "auroc_within_work": 0.5568
+  },
+  {
+   "feature": "mean_answer",
+   "block": 26,
+   "construction": "diff",
+   "labels": "contrast",
+   "penalty": 0.1,
+   "auroc_within_work": 0.5567
+  },
+  {
+   "feature": "mean_answer",
+   "block": 30,
+   "construction": "replay",
+   "labels": "within_work",
+   "penalty": 0.1,
+   "auroc_within_work": 0.5567
+  },
+  {
+   "feature": "mean_answer",
+   "block": 50,
+   "construction": "diff",
+   "labels": "within_work",
+   "penalty": 1.0,
+   "auroc_within_work": 0.5566
+  },
+  {
+   "feature": "mean_answer",
+   "block": 2,
+   "construction": "own",
+   "labels": "within_work",
+   "penalty": 0.1,
+   "auroc_within_work": 0.5565
+  },
+  {
+   "feature": "mean_answer",
+   "block": 10,
+   "construction": "diff",
+   "labels": "within_work",
+   "penalty": 0.1,
+   "auroc_within_work": 0.5564
+  },
+  {
+   "feature": "max_answer",
+   "block": 10,
+   "construction": "own",
+   "labels": "within_work",
+   "penalty": 10.0,
+   "auroc_within_work": 0.5564
+  },
+  {
+   "feature": "mean_think",
+   "block": 34,
+   "construction": "own",
+   "labels": "contrast",
+   "penalty": 10.0,
+   "auroc_within_work": 0.5564
+  },
+  {
+   "feature": "mean_think",
+   "block": 58,
+   "construction": "diff",
+   "labels": "contrast",
+   "penalty": 10.0,
+   "auroc_within_work": 0.5562
+  },
+  {
+   "feature": "mean_think",
+   "block": 46,
+   "construction": "own",
+   "labels": "within_work",
+   "penalty": 10.0,
+   "auroc_within_work": 0.556
+  },
+  {
+   "feature": "mean_think",
+   "block": 50,
+   "construction": "replay",
+   "labels": "within_work",
+   "penalty": 10.0,
+   "auroc_within_work": 0.556
+  },
+  {
+   "feature": "mean_think",
+   "block": 50,
+   "construction": "diff",
+   "labels": "contrast",
+   "penalty": 0.1,
+   "auroc_within_work": 0.556
+  },
+  {
+   "feature": "max_think",
+   "block": 50,
+   "construction": "own",
+   "labels": "contrast",
+   "penalty": 1.0,
+   "auroc_within_work": 0.556
+  },
+  {
+   "feature": "mean_think",
+   "block": 34,
+   "construction": "diff",
+   "labels": "contrast",
+   "penalty": 1.0,
+   "auroc_within_work": 0.5558
+  },
+  {
+   "feature": "max_think",
+   "block": 2,
+   "construction": "diff",
+   "labels": "contrast",
+   "penalty": 1.0,
+   "auroc_within_work": 0.5557
+  },
+  {
+   "feature": "max_answer",
+   "block": 10,
+   "construction": "replay",
+   "labels": "within_work",
+   "penalty": 10.0,
+   "auroc_within_work": 0.5555
+  },
+  {
+   "feature": "max_answer",
+   "block": 26,
+   "construction": "diff",
+   "labels": "contrast",
+   "penalty": 10.0,
+   "auroc_within_work": 0.5555
+  },
+  {
+   "feature": "mean_think",
+   "block": 38,
+   "construction": "diff",
+   "labels": "contrast",
+   "penalty": 0.1,
+   "auroc_within_work": 0.5555
+  },
+  {
+   "feature": "max_think",
+   "block": 58,
+   "construction": "own",
+   "labels": "contrast",
+   "penalty": 1.0,
+   "auroc_within_work": 0.5554
+  },
+  {
+   "feature": "max_answer",
+   "block": 14,
+   "construction": "replay",
+   "labels": "contrast",
+   "penalty": 0.1,
+   "auroc_within_work": 0.5553
+  },
+  {
+   "feature": "max_think",
+   "block": 34,
+   "construction": "replay",
+   "labels": "within_work",
+   "penalty": 0.1,
+   "auroc_within_work": 0.5553
+  },
+  {
+   "feature": "max_think",
+   "block": 34,
+   "construction": "diff",
+   "labels": "contrast",
+   "penalty": 1.0,
+   "auroc_within_work": 0.5553
+  },
+  {
+   "feature": "mean_think",
+   "block": 18,
+   "construction": "diff",
+   "labels": "within_work",
+   "penalty": 0.1,
+   "auroc_within_work": 0.5552
+  },
+  {
+   "feature": "max_think",
+   "block": 58,
+   "construction": "replay",
+   "labels": "within_work",
+   "penalty": 10.0,
+   "auroc_within_work": 0.5552
+  },
+  {
+   "feature": "max_answer",
+   "block": 38,
+   "construction": "replay",
+   "labels": "within_work",
+   "penalty": 0.1,
+   "auroc_within_work": 0.5551
+  },
+  {
+   "feature": "max_think",
+   "block": 30,
+   "construction": "diff",
+   "labels": "within_work",
+   "penalty": 1.0,
+   "auroc_within_work": 0.555
+  },
+  {
+   "feature": "mean_think",
+   "block": 30,
+   "construction": "diff",
+   "labels": "within_work",
+   "penalty": 1.0,
+   "auroc_within_work": 0.5549
+  },
+  {
+   "feature": "mean_think",
+   "block": 42,
+   "construction": "own",
+   "labels": "within_work",
+   "penalty": 10.0,
+   "auroc_within_work": 0.5549
+  },
+  {
+   "feature": "mean_think",
+   "block": 18,
+   "construction": "own",
+   "labels": "contrast",
+   "penalty": 1.0,
+   "auroc_within_work": 0.5548
+  },
+  {
+   "feature": "max_think",
+   "block": 6,
+   "construction": "replay",
+   "labels": "contrast",
+   "penalty": 1.0,
+   "auroc_within_work": 0.5545
+  },
+  {
+   "feature": "mean_answer",
+   "block": 6,
+   "construction": "replay",
+   "labels": "within_work",
+   "penalty": 0.1,
+   "auroc_within_work": 0.5544
+  },
+  {
+   "feature": "max_think",
+   "block": 62,
+   "construction": "replay",
+   "labels": "within_work",
+   "penalty": 1.0,
+   "auroc_within_work": 0.5544
+  },
+  {
+   "feature": "mean_think",
+   "block": 42,
+   "construction": "diff",
+   "labels": "within_work",
+   "penalty": 10.0,
+   "auroc_within_work": 0.5541
+  },
+  {
+   "feature": "mean_answer",
+   "block": 42,
+   "construction": "replay",
+   "labels": "within_work",
+   "penalty": 0.1,
+   "auroc_within_work": 0.5539
+  },
+  {
+   "feature": "max_answer",
+   "block": 30,
+   "construction": "own",
+   "labels": "within_work",
+   "penalty": 10.0,
+   "auroc_within_work": 0.5539
+  },
+  {
+   "feature": "max_think",
+   "block": 22,
+   "construction": "diff",
+   "labels": "contrast",
+   "penalty": 0.1,
+   "auroc_within_work": 0.5539
+  },
+  {
+   "feature": "mean_answer",
+   "block": 50,
+   "construction": "replay",
+   "labels": "contrast",
+   "penalty": 0.1,
+   "auroc_within_work": 0.5537
+  },
+  {
+   "feature": "max_answer",
+   "block": 6,
+   "construction": "diff",
+   "labels": "within_work",
+   "penalty": 1.0,
+   "auroc_within_work": 0.5537
+  },
+  {
+   "feature": "mean_think",
+   "block": 6,
+   "construction": "replay",
+   "labels": "within_work",
+   "penalty": 10.0,
+   "auroc_within_work": 0.5537
+  },
+  {
+   "feature": "mean_think",
+   "block": 50,
+   "construction": "own",
+   "labels": "within_work",
+   "penalty": 10.0,
+   "auroc_within_work": 0.5537
+  },
+  {
+   "feature": "max_answer",
+   "block": 10,
+   "construction": "own",
+   "labels": "contrast",
+   "penalty": 10.0,
+   "auroc_within_work": 0.553
+  },
+  {
+   "feature": "max_answer",
+   "block": 10,
+   "construction": "replay",
+   "labels": "contrast",
+   "penalty": 10.0,
+   "auroc_within_work": 0.553
+  },
+  {
+   "feature": "max_answer",
+   "block": 10,
+   "construction": "diff",
+   "labels": "contrast",
+   "penalty": 1.0,
+   "auroc_within_work": 0.553
+  },
+  {
+   "feature": "mean_think",
+   "block": 38,
+   "construction": "own",
+   "labels": "within_work",
+   "penalty": 10.0,
+   "auroc_within_work": 0.553
+  },
+  {
+   "feature": "mean_think",
+   "block": 46,
+   "construction": "replay",
+   "labels": "within_work",
+   "penalty": 1.0,
+   "auroc_within_work": 0.5527
+  },
+  {
+   "feature": "mean_answer",
+   "block": 18,
+   "construction": "diff",
+   "labels": "within_work",
+   "penalty": 0.1,
+   "auroc_within_work": 0.5526
+  },
+  {
+   "feature": "max_answer",
+   "block": 42,
+   "construction": "own",
+   "labels": "contrast",
+   "penalty": 1.0,
+   "auroc_within_work": 0.5526
+  },
+  {
+   "feature": "mean_think",
+   "block": 22,
+   "construction": "diff",
+   "labels": "within_work",
+   "penalty": 0.1,
+   "auroc_within_work": 0.5522
+  },
+  {
+   "feature": "mean_think",
+   "block": 50,
+   "construction": "own",
+   "labels": "contrast",
+   "penalty": 10.0,
+   "auroc_within_work": 0.5522
+  },
+  {
+   "feature": "mean_think",
+   "block": 2,
+   "construction": "diff",
+   "labels": "within_work",
+   "penalty": 0.1,
+   "auroc_within_work": 0.5521
+  },
+  {
+   "feature": "max_think",
+   "block": 50,
+   "construction": "own",
+   "labels": "contrast",
+   "penalty": 10.0,
+   "auroc_within_work": 0.5521
+  },
+  {
+   "feature": "max_answer",
+   "block": 58,
+   "construction": "diff",
+   "labels": "within_work",
+   "penalty": 10.0,
+   "auroc_within_work": 0.5519
+  },
+  {
+   "feature": "max_think",
+   "block": 50,
+   "construction": "diff",
+   "labels": "contrast",
+   "penalty": 10.0,
+   "auroc_within_work": 0.5513
+  },
+  {
+   "feature": "max_answer",
+   "block": 22,
+   "construction": "own",
+   "labels": "within_work",
+   "penalty": 0.1,
+   "auroc_within_work": 0.5512
+  },
+  {
+   "feature": "mean_answer",
+   "block": 38,
+   "construction": "diff",
+   "labels": "within_work",
+   "penalty": 0.1,
+   "auroc_within_work": 0.5511
+  },
+  {
+   "feature": "mean_think",
+   "block": 2,
+   "construction": "replay",
+   "labels": "within_work",
+   "penalty": 0.1,
+   "auroc_within_work": 0.5511
+  },
+  {
+   "feature": "mean_think",
+   "block": 14,
+   "construction": "own",
+   "labels": "within_work",
+   "penalty": 10.0,
+   "auroc_within_work": 0.551
+  },
+  {
+   "feature": "mean_think",
+   "block": 46,
+   "construction": "replay",
+   "labels": "within_work",
+   "penalty": 10.0,
+   "auroc_within_work": 0.551
+  },
+  {
+   "feature": "mean_think",
+   "block": 6,
+   "construction": "own",
+   "labels": "within_work",
+   "penalty": 10.0,
+   "auroc_within_work": 0.5509
+  },
+  {
+   "feature": "max_answer",
+   "block": 62,
+   "construction": "diff",
+   "labels": "within_work",
+   "penalty": 10.0,
+   "auroc_within_work": 0.5508
+  },
+  {
+   "feature": "max_answer",
+   "block": 58,
+   "construction": "replay",
+   "labels": "contrast",
+   "penalty": 0.1,
+   "auroc_within_work": 0.5507
+  },
+  {
+   "feature": "max_answer",
+   "block": 30,
+   "construction": "replay",
+   "labels": "contrast",
+   "penalty": 10.0,
+   "auroc_within_work": 0.5506
+  },
+  {
+   "feature": "mean_think",
+   "block": 34,
+   "construction": "diff",
+   "labels": "contrast",
+   "penalty": 0.1,
+   "auroc_within_work": 0.5506
+  },
+  {
+   "feature": "max_think",
+   "block": 46,
+   "construction": "diff",
+   "labels": "contrast",
+   "penalty": 10.0,
+   "auroc_within_work": 0.5506
+  },
+  {
+   "feature": "mean_answer",
+   "block": 6,
+   "construction": "own",
+   "labels": "within_work",
+   "penalty": 1.0,
+   "auroc_within_work": 0.5504
+  },
+  {
+   "feature": "mean_think",
+   "block": 2,
+   "construction": "own",
+   "labels": "within_work",
+   "penalty": 0.1,
+   "auroc_within_work": 0.5504
+  },
+  {
+   "feature": "mean_think",
+   "block": 10,
+   "construction": "diff",
+   "labels": "contrast",
+   "penalty": 1.0,
+   "auroc_within_work": 0.5504
+  },
+  {
+   "feature": "mean_think",
+   "block": 54,
+   "construction": "diff",
+   "labels": "within_work",
+   "penalty": 10.0,
+   "auroc_within_work": 0.5504
+  },
+  {
+   "feature": "mean_answer",
+   "block": 34,
+   "construction": "diff",
+   "labels": "within_work",
+   "penalty": 0.1,
+   "auroc_within_work": 0.5501
+  },
+  {
+   "feature": "max_answer",
+   "block": 22,
+   "construction": "own",
+   "labels": "contrast",
+   "penalty": 10.0,
+   "auroc_within_work": 0.5501
+  },
+  {
+   "feature": "mean_think",
+   "block": 54,
+   "construction": "diff",
+   "labels": "contrast",
+   "penalty": 1.0,
+   "auroc_within_work": 0.5501
+  },
+  {
+   "feature": "mean_think",
+   "block": 14,
+   "construction": "replay",
+   "labels": "within_work",
+   "penalty": 10.0,
+   "auroc_within_work": 0.5499
+  },
+  {
+   "feature": "max_answer",
+   "block": 14,
+   "construction": "own",
+   "labels": "within_work",
+   "penalty": 0.1,
+   "auroc_within_work": 0.5497
+  },
+  {
+   "feature": "mean_think",
+   "block": 38,
+   "construction": "diff",
+   "labels": "within_work",
+   "penalty": 1.0,
+   "auroc_within_work": 0.5496
+  },
+  {
+   "feature": "mean_think",
+   "block": 46,
+   "construction": "diff",
+   "labels": "contrast",
+   "penalty": 10.0,
+   "auroc_within_work": 0.5496
+  },
+  {
+   "feature": "max_think",
+   "block": 50,
+   "construction": "diff",
+   "labels": "within_work",
+   "penalty": 10.0,
+   "auroc_within_work": 0.5496
+  },
+  {
+   "feature": "max_answer",
+   "block": 54,
+   "construction": "diff",
+   "labels": "within_work",
+   "penalty": 0.1,
+   "auroc_within_work": 0.5495
+  },
+  {
+   "feature": "mean_answer",
+   "block": 58,
+   "construction": "diff",
+   "labels": "contrast",
+   "penalty": 0.1,
+   "auroc_within_work": 0.5494
+  },
+  {
+   "feature": "max_think",
+   "block": 54,
+   "construction": "own",
+   "labels": "within_work",
+   "penalty": 0.1,
+   "auroc_within_work": 0.5494
+  },
+  {
+   "feature": "max_think",
+   "block": 58,
+   "construction": "own",
+   "labels": "within_work",
+   "penalty": 1.0,
+   "auroc_within_work": 0.5494
+  },
+  {
+   "feature": "max_answer",
+   "block": 26,
+   "construction": "own",
+   "labels": "contrast",
+   "penalty": 10.0,
+   "auroc_within_work": 0.5492
+  },
+  {
+   "feature": "mean_think",
+   "block": 58,
+   "construction": "diff",
+   "labels": "contrast",
+   "penalty": 1.0,
+   "auroc_within_work": 0.5492
+  },
+  {
+   "feature": "mean_answer",
+   "block": 34,
+   "construction": "own",
+   "labels": "contrast",
+   "penalty": 0.1,
+   "auroc_within_work": 0.549
+  },
+  {
+   "feature": "max_think",
+   "block": 38,
+   "construction": "diff",
+   "labels": "within_work",
+   "penalty": 0.1,
+   "auroc_within_work": 0.5488
+  },
+  {
+   "feature": "mean_answer",
+   "block": 62,
+   "construction": "diff",
+   "labels": "within_work",
+   "penalty": 1.0,
+   "auroc_within_work": 0.5487
+  },
+  {
+   "feature": "mean_answer",
+   "block": 30,
+   "construction": "own",
+   "labels": "contrast",
+   "penalty": 0.1,
+   "auroc_within_work": 0.5486
+  },
+  {
+   "feature": "mean_think",
+   "block": 26,
+   "construction": "replay",
+   "labels": "within_work",
+   "penalty": 1.0,
+   "auroc_within_work": 0.5486
+  },
+  {
+   "feature": "max_answer",
+   "block": 14,
+   "construction": "own",
+   "labels": "contrast",
+   "penalty": 0.1,
+   "auroc_within_work": 0.5485
+  },
+  {
+   "feature": "max_answer",
+   "block": 22,
+   "construction": "replay",
+   "labels": "contrast",
+   "penalty": 10.0,
+   "auroc_within_work": 0.5485
+  },
+  {
+   "feature": "mean_think",
+   "block": 46,
+   "construction": "own",
+   "labels": "contrast",
+   "penalty": 10.0,
+   "auroc_within_work": 0.5485
+  },
+  {
+   "feature": "mean_think",
+   "block": 46,
+   "construction": "diff",
+   "labels": "contrast",
+   "penalty": 0.1,
+   "auroc_within_work": 0.5484
+  },
+  {
+   "feature": "mean_think",
+   "block": 30,
+   "construction": "own",
+   "labels": "contrast",
+   "penalty": 1.0,
+   "auroc_within_work": 0.5483
+  },
+  {
+   "feature": "mean_think",
+   "block": 22,
+   "construction": "diff",
+   "labels": "contrast",
+   "penalty": 0.1,
+   "auroc_within_work": 0.5482
+  },
+  {
+   "feature": "mean_answer",
+   "block": 6,
+   "construction": "own",
+   "labels": "contrast",
+   "penalty": 0.1,
+   "auroc_within_work": 0.5481
+  },
+  {
+   "feature": "max_think",
+   "block": 30,
+   "construction": "own",
+   "labels": "within_work",
+   "penalty": 1.0,
+   "auroc_within_work": 0.5479
+  },
+  {
+   "feature": "max_answer",
+   "block": 30,
+   "construction": "diff",
+   "labels": "contrast",
+   "penalty": 0.1,
+   "auroc_within_work": 0.5478
+  },
+  {
+   "feature": "mean_think",
+   "block": 58,
+   "construction": "own",
+   "labels": "within_work",
+   "penalty": 10.0,
+   "auroc_within_work": 0.5477
+  },
+  {
+   "feature": "mean_think",
+   "block": 30,
+   "construction": "diff",
+   "labels": "contrast",
+   "penalty": 1.0,
+   "auroc_within_work": 0.5476
+  },
+  {
+   "feature": "mean_answer",
+   "block": 6,
+   "construction": "replay",
+   "labels": "within_work",
+   "penalty": 1.0,
+   "auroc_within_work": 0.5474
+  },
+  {
+   "feature": "max_answer",
+   "block": 10,
+   "construction": "diff",
+   "labels": "contrast",
+   "penalty": 10.0,
+   "auroc_within_work": 0.5472
+  },
+  {
+   "feature": "max_answer",
+   "block": 30,
+   "construction": "replay",
+   "labels": "within_work",
+   "penalty": 1.0,
+   "auroc_within_work": 0.5472
+  },
+  {
+   "feature": "mean_think",
+   "block": 62,
+   "construction": "own",
+   "labels": "within_work",
+   "penalty": 10.0,
+   "auroc_within_work": 0.5472
+  },
+  {
+   "feature": "max_think",
+   "block": 46,
+   "construction": "own",
+   "labels": "contrast",
+   "penalty": 1.0,
+   "auroc_within_work": 0.5472
+  },
+  {
+   "feature": "max_answer",
+   "block": 50,
+   "construction": "diff",
+   "labels": "contrast",
+   "penalty": 0.1,
+   "auroc_within_work": 0.5471
+  },
+  {
+   "feature": "mean_think",
+   "block": 58,
+   "construction": "diff",
+   "labels": "within_work",
+   "penalty": 10.0,
+   "auroc_within_work": 0.5469
+  },
+  {
+   "feature": "mean_answer",
+   "block": 10,
+   "construction": "diff",
+   "labels": "within_work",
+   "penalty": 1.0,
+   "auroc_within_work": 0.5468
+  },
+  {
+   "feature": "max_answer",
+   "block": 30,
+   "construction": "own",
+   "labels": "contrast",
+   "penalty": 1.0,
+   "auroc_within_work": 0.5467
+  },
+  {
+   "feature": "mean_think",
+   "block": 26,
+   "construction": "own",
+   "labels": "within_work",
+   "penalty": 1.0,
+   "auroc_within_work": 0.5467
+  },
+  {
+   "feature": "max_answer",
+   "block": 10,
+   "construction": "diff",
+   "labels": "contrast",
+   "penalty": 0.1,
+   "auroc_within_work": 0.5465
+  },
+  {
+   "feature": "max_think",
+   "block": 30,
+   "construction": "diff",
+   "labels": "contrast",
+   "penalty": 1.0,
+   "auroc_within_work": 0.5465
+  },
+  {
+   "feature": "mean_answer",
+   "block": 14,
+   "construction": "diff",
+   "labels": "within_work",
+   "penalty": 0.1,
+   "auroc_within_work": 0.5464
+  },
+  {
+   "feature": "max_answer",
+   "block": 10,
+   "construction": "replay",
+   "labels": "contrast",
+   "penalty": 0.1,
+   "auroc_within_work": 0.5464
+  },
+  {
+   "feature": "mean_think",
+   "block": 62,
+   "construction": "diff",
+   "labels": "contrast",
+   "penalty": 10.0,
+   "auroc_within_work": 0.5463
+  },
+  {
+   "feature": "mean_think",
+   "block": 14,
+   "construction": "replay",
+   "labels": "contrast",
+   "penalty": 1.0,
+   "auroc_within_work": 0.5461
+  },
+  {
+   "feature": "mean_think",
+   "block": 38,
+   "construction": "replay",
+   "labels": "within_work",
+   "penalty": 10.0,
+   "auroc_within_work": 0.5461
+  },
+  {
+   "feature": "mean_answer",
+   "block": 46,
+   "construction": "replay",
+   "labels": "within_work",
+   "penalty": 0.1,
+   "auroc_within_work": 0.546
+  },
+  {
+   "feature": "mean_think",
+   "block": 10,
+   "construction": "own",
+   "labels": "within_work",
+   "penalty": 10.0,
+   "auroc_within_work": 0.5458
+  },
+  {
+   "feature": "max_think",
+   "block": 26,
+   "construction": "replay",
+   "labels": "within_work",
+   "penalty": 0.1,
+   "auroc_within_work": 0.5457
+  },
+  {
+   "feature": "max_think",
+   "block": 46,
+   "construction": "own",
+   "labels": "contrast",
+   "penalty": 10.0,
+   "auroc_within_work": 0.5457
+  },
+  {
+   "feature": "max_think",
+   "block": 58,
+   "construction": "replay",
+   "labels": "within_work",
+   "penalty": 0.1,
+   "auroc_within_work": 0.5456
+  },
+  {
+   "feature": "max_answer",
+   "block": 42,
+   "construction": "own",
+   "labels": "within_work",
+   "penalty": 1.0,
+   "auroc_within_work": 0.5455
+  },
+  {
+   "feature": "mean_think",
+   "block": 62,
+   "construction": "own",
+   "labels": "contrast",
+   "penalty": 0.1,
+   "auroc_within_work": 0.5455
+  },
+  {
+   "feature": "mean_think",
+   "block": 50,
+   "construction": "diff",
+   "labels": "contrast",
+   "penalty": 10.0,
+   "auroc_within_work": 0.5451
+  },
+  {
+   "feature": "max_think",
+   "block": 50,
+   "construction": "replay",
+   "labels": "within_work",
+   "penalty": 1.0,
+   "auroc_within_work": 0.5451
+  },
+  {
+   "feature": "max_answer",
+   "block": 2,
+   "construction": "replay",
+   "labels": "within_work",
+   "penalty": 1.0,
+   "auroc_within_work": 0.545
+  },
+  {
+   "feature": "max_think",
+   "block": 54,
+   "construction": "own",
+   "labels": "contrast",
+   "penalty": 0.1,
+   "auroc_within_work": 0.545
+  },
+  {
+   "feature": "max_think",
+   "block": 62,
+   "construction": "replay",
+   "labels": "within_work",
+   "penalty": 0.1,
+   "auroc_within_work": 0.545
+  },
+  {
+   "feature": "mean_think",
+   "block": 54,
+   "construction": "own",
+   "labels": "contrast",
+   "penalty": 10.0,
+   "auroc_within_work": 0.5449
+  },
+  {
+   "feature": "mean_think",
+   "block": 6,
+   "construction": "diff",
+   "labels": "within_work",
+   "penalty": 10.0,
+   "auroc_within_work": 0.5445
+  },
+  {
+   "feature": "max_answer",
+   "block": 6,
+   "construction": "diff",
+   "labels": "contrast",
+   "penalty": 0.1,
+   "auroc_within_work": 0.5444
+  },
+  {
+   "feature": "mean_think",
+   "block": 30,
+   "construction": "diff",
+   "labels": "within_work",
+   "penalty": 0.1,
+   "auroc_within_work": 0.5443
+  },
+  {
+   "feature": "mean_answer",
+   "block": 2,
+   "construction": "own",
+   "labels": "contrast",
+   "penalty": 0.1,
+   "auroc_within_work": 0.5441
+  },
+  {
+   "feature": "mean_think",
+   "block": 10,
+   "construction": "replay",
+   "labels": "within_work",
+   "penalty": 10.0,
+   "auroc_within_work": 0.544
+  },
+  {
+   "feature": "mean_think",
+   "block": 62,
+   "construction": "diff",
+   "labels": "within_work",
+   "penalty": 10.0,
+   "auroc_within_work": 0.544
+  },
+  {
+   "feature": "max_think",
+   "block": 46,
+   "construction": "replay",
+   "labels": "within_work",
+   "penalty": 0.1,
+   "auroc_within_work": 0.544
+  },
+  {
+   "feature": "mean_answer",
+   "block": 6,
+   "construction": "replay",
+   "labels": "contrast",
+   "penalty": 0.1,
+   "auroc_within_work": 0.5439
+  },
+  {
+   "feature": "mean_think",
+   "block": 26,
+   "construction": "own",
+   "labels": "contrast",
+   "penalty": 1.0,
+   "auroc_within_work": 0.5439
+  },
+  {
+   "feature": "max_think",
+   "block": 50,
+   "construction": "diff",
+   "labels": "within_work",
+   "penalty": 1.0,
+   "auroc_within_work": 0.5439
+  },
+  {
+   "feature": "mean_answer",
+   "block": 62,
+   "construction": "diff",
+   "labels": "within_work",
+   "penalty": 0.1,
+   "auroc_within_work": 0.5438
+  },
+  {
+   "feature": "mean_answer",
+   "block": 50,
+   "construction": "diff",
+   "labels": "within_work",
+   "penalty": 0.1,
+   "auroc_within_work": 0.5437
+  },
+  {
+   "feature": "mean_think",
+   "block": 62,
+   "construction": "own",
+   "labels": "within_work",
+   "penalty": 1.0,
+   "auroc_within_work": 0.5437
+  },
+  {
+   "feature": "max_answer",
+   "block": 42,
+   "construction": "own",
+   "labels": "contrast",
+   "penalty": 0.1,
+   "auroc_within_work": 0.5435
+  },
+  {
+   "feature": "max_think",
+   "block": 58,
+   "construction": "diff",
+   "labels": "within_work",
+   "penalty": 10.0,
+   "auroc_within_work": 0.5435
+  },
+  {
+   "feature": "max_answer",
+   "block": 30,
+   "construction": "own",
+   "labels": "within_work",
+   "penalty": 0.1,
+   "auroc_within_work": 0.5434
+  },
+  {
+   "feature": "max_think",
+   "block": 46,
+   "construction": "diff",
+   "labels": "within_work",
+   "penalty": 10.0,
+   "auroc_within_work": 0.5434
+  },
+  {
+   "feature": "mean_answer",
+   "block": 6,
+   "construction": "own",
+   "labels": "within_work",
+   "penalty": 10.0,
+   "auroc_within_work": 0.5433
+  },
+  {
+   "feature": "max_answer",
+   "block": 2,
+   "construction": "own",
+   "labels": "contrast",
+   "penalty": 10.0,
+   "auroc_within_work": 0.5433
+  },
+  {
+   "feature": "mean_think",
+   "block": 14,
+   "construction": "diff",
+   "labels": "contrast",
+   "penalty": 1.0,
+   "auroc_within_work": 0.5432
+  },
+  {
+   "feature": "max_think",
+   "block": 6,
+   "construction": "own",
+   "labels": "contrast",
+   "penalty": 10.0,
+   "auroc_within_work": 0.5432
+  },
+  {
+   "feature": "max_think",
+   "block": 42,
+   "construction": "replay",
+   "labels": "within_work",
+   "penalty": 0.1,
+   "auroc_within_work": 0.5432
+  },
+  {
+   "feature": "max_answer",
+   "block": 2,
+   "construction": "replay",
+   "labels": "contrast",
+   "penalty": 10.0,
+   "auroc_within_work": 0.543
+  },
+  {
+   "feature": "mean_answer",
+   "block": 6,
+   "construction": "replay",
+   "labels": "within_work",
+   "penalty": 10.0,
+   "auroc_within_work": 0.5428
+  },
+  {
+   "feature": "mean_answer",
+   "block": 42,
+   "construction": "diff",
+   "labels": "within_work",
+   "penalty": 0.1,
+   "auroc_within_work": 0.5427
+  },
+  {
+   "feature": "max_answer",
+   "block": 62,
+   "construction": "diff",
+   "labels": "within_work",
+   "penalty": 1.0,
+   "auroc_within_work": 0.5427
+  },
+  {
+   "feature": "max_answer",
+   "block": 10,
+   "construction": "own",
+   "labels": "contrast",
+   "penalty": 0.1,
+   "auroc_within_work": 0.5426
+  },
+  {
+   "feature": "mean_answer",
+   "block": 42,
+   "construction": "own",
+   "labels": "within_work",
+   "penalty": 0.1,
+   "auroc_within_work": 0.5425
+  },
+  {
+   "feature": "max_think",
+   "block": 34,
+   "construction": "diff",
+   "labels": "within_work",
+   "penalty": 0.1,
+   "auroc_within_work": 0.5424
+  },
+  {
+   "feature": "mean_think",
+   "block": 62,
+   "construction": "replay",
+   "labels": "within_work",
+   "penalty": 0.1,
+   "auroc_within_work": 0.5423
+  },
+  {
+   "feature": "max_answer",
+   "block": 2,
+   "construction": "own",
+   "labels": "within_work",
+   "penalty": 1.0,
+   "auroc_within_work": 0.5422
+  },
+  {
+   "feature": "mean_answer",
+   "block": 2,
+   "construction": "replay",
+   "labels": "contrast",
+   "penalty": 0.1,
+   "auroc_within_work": 0.542
+  },
+  {
+   "feature": "mean_answer",
+   "block": 14,
+   "construction": "own",
+   "labels": "within_work",
+   "penalty": 0.1,
+   "auroc_within_work": 0.542
+  },
+  {
+   "feature": "max_answer",
+   "block": 2,
+   "construction": "own",
+   "labels": "contrast",
+   "penalty": 1.0,
+   "auroc_within_work": 0.5419
+  },
+  {
+   "feature": "mean_think",
+   "block": 38,
+   "construction": "own",
+   "labels": "contrast",
+   "penalty": 10.0,
+   "auroc_within_work": 0.5418
+  },
+  {
+   "feature": "mean_answer",
+   "block": 14,
+   "construction": "replay",
+   "labels": "within_work",
+   "penalty": 0.1,
+   "auroc_within_work": 0.5417
+  },
+  {
+   "feature": "max_answer",
+   "block": 2,
+   "construction": "replay",
+   "labels": "contrast",
+   "penalty": 1.0,
+   "auroc_within_work": 0.5417
+  },
+  {
+   "feature": "mean_answer",
+   "block": 54,
+   "construction": "diff",
+   "labels": "contrast",
+   "penalty": 1.0,
+   "auroc_within_work": 0.5416
+  },
+  {
+   "feature": "mean_think",
+   "block": 34,
+   "construction": "replay",
+   "labels": "contrast",
+   "penalty": 0.1,
+   "auroc_within_work": 0.5416
+  },
+  {
+   "feature": "mean_answer",
+   "block": 38,
+   "construction": "own",
+   "labels": "contrast",
+   "penalty": 0.1,
+   "auroc_within_work": 0.5415
+  },
+  {
+   "feature": "max_think",
+   "block": 42,
+   "construction": "replay",
+   "labels": "contrast",
+   "penalty": 0.1,
+   "auroc_within_work": 0.5415
+  },
+  {
+   "feature": "mean_think",
+   "block": 46,
+   "construction": "diff",
+   "labels": "contrast",
+   "penalty": 1.0,
+   "auroc_within_work": 0.5414
+  },
+  {
+   "feature": "max_answer",
+   "block": 2,
+   "construction": "diff",
+   "labels": "contrast",
+   "penalty": 0.1,
+   "auroc_within_work": 0.5413
+  },
+  {
+   "feature": "mean_think",
+   "block": 22,
+   "construction": "own",
+   "labels": "within_work",
+   "penalty": 1.0,
+   "auroc_within_work": 0.5413
+  },
+  {
+   "feature": "mean_think",
+   "block": 58,
+   "construction": "diff",
+   "labels": "within_work",
+   "penalty": 0.1,
+   "auroc_within_work": 0.5413
+  },
+  {
+   "feature": "max_think",
+   "block": 2,
+   "construction": "own",
+   "labels": "within_work",
+   "penalty": 1.0,
+   "auroc_within_work": 0.5411
+  },
+  {
+   "feature": "max_answer",
+   "block": 30,
+   "construction": "replay",
+   "labels": "contrast",
+   "penalty": 1.0,
+   "auroc_within_work": 0.541
+  },
+  {
+   "feature": "max_answer",
+   "block": 30,
+   "construction": "diff",
+   "labels": "contrast",
+   "penalty": 1.0,
+   "auroc_within_work": 0.541
+  },
+  {
+   "feature": "max_think",
+   "block": 2,
+   "construction": "replay",
+   "labels": "contrast",
+   "penalty": 0.1,
+   "auroc_within_work": 0.541
+  },
+  {
+   "feature": "mean_answer",
+   "block": 58,
+   "construction": "diff",
+   "labels": "within_work",
+   "penalty": 1.0,
+   "auroc_within_work": 0.5409
+  },
+  {
+   "feature": "mean_think",
+   "block": 58,
+   "construction": "own",
+   "labels": "contrast",
+   "penalty": 1.0,
+   "auroc_within_work": 0.5409
+  },
+  {
+   "feature": "mean_think",
+   "block": 62,
+   "construction": "replay",
+   "labels": "contrast",
+   "penalty": 0.1,
+   "auroc_within_work": 0.5409
+  },
+  {
+   "feature": "max_think",
+   "block": 50,
+   "construction": "replay",
+   "labels": "contrast",
+   "penalty": 0.1,
+   "auroc_within_work": 0.5409
+  },
+  {
+   "feature": "mean_think",
+   "block": 34,
+   "construction": "own",
+   "labels": "contrast",
+   "penalty": 1.0,
+   "auroc_within_work": 0.5407
+  },
+  {
+   "feature": "mean_think",
+   "block": 26,
+   "construction": "diff",
+   "labels": "contrast",
+   "penalty": 1.0,
+   "auroc_within_work": 0.5406
+  },
+  {
+   "feature": "mean_think",
+   "block": 42,
+   "construction": "replay",
+   "labels": "within_work",
+   "penalty": 10.0,
+   "auroc_within_work": 0.5406
+  },
+  {
+   "feature": "mean_answer",
+   "block": 34,
+   "construction": "own",
+   "labels": "within_work",
+   "penalty": 0.1,
+   "auroc_within_work": 0.5402
+  },
+  {
+   "feature": "max_answer",
+   "block": 2,
+   "construction": "replay",
+   "labels": "within_work",
+   "penalty": 0.1,
+   "auroc_within_work": 0.54
+  },
+  {
+   "feature": "mean_think",
+   "block": 30,
+   "construction": "own",
+   "labels": "contrast",
+   "penalty": 0.1,
+   "auroc_within_work": 0.54
+  },
+  {
+   "feature": "mean_think",
+   "block": 42,
+   "construction": "own",
+   "labels": "contrast",
+   "penalty": 10.0,
+   "auroc_within_work": 0.54
+  },
+  {
+   "feature": "mean_think",
+   "block": 10,
+   "construction": "own",
+   "labels": "contrast",
+   "penalty": 1.0,
+   "auroc_within_work": 0.5399
+  },
+  {
+   "feature": "max_think",
+   "block": 10,
+   "construction": "diff",
+   "labels": "within_work",
+   "penalty": 10.0,
+   "auroc_within_work": 0.5398
+  },
+  {
+   "feature": "mean_think",
+   "block": 58,
+   "construction": "replay",
+   "labels": "within_work",
+   "penalty": 0.1,
+   "auroc_within_work": 0.5395
+  },
+  {
+   "feature": "max_think",
+   "block": 62,
+   "construction": "own",
+   "labels": "contrast",
+   "penalty": 0.1,
+   "auroc_within_work": 0.5395
+  },
+  {
+   "feature": "mean_think",
+   "block": 62,
+   "construction": "diff",
+   "labels": "contrast",
+   "penalty": 1.0,
+   "auroc_within_work": 0.5393
+  },
+  {
+   "feature": "max_answer",
+   "block": 6,
+   "construction": "own",
+   "labels": "contrast",
+   "penalty": 10.0,
+   "auroc_within_work": 0.5392
+  },
+  {
+   "feature": "mean_think",
+   "block": 2,
+   "construction": "replay",
+   "labels": "within_work",
+   "penalty": 10.0,
+   "auroc_within_work": 0.5392
+  },
+  {
+   "feature": "max_think",
+   "block": 6,
+   "construction": "replay",
+   "labels": "contrast",
+   "penalty": 10.0,
+   "auroc_within_work": 0.5392
+  },
+  {
+   "feature": "mean_think",
+   "block": 22,
+   "construction": "replay",
+   "labels": "within_work",
+   "penalty": 1.0,
+   "auroc_within_work": 0.5391
+  },
+  {
+   "feature": "max_think",
+   "block": 58,
+   "construction": "diff",
+   "labels": "within_work",
+   "penalty": 0.1,
+   "auroc_within_work": 0.539
+  },
+  {
+   "feature": "mean_think",
+   "block": 62,
+   "construction": "diff",
+   "labels": "within_work",
+   "penalty": 1.0,
+   "auroc_within_work": 0.5389
+  },
+  {
+   "feature": "mean_think",
+   "block": 58,
+   "construction": "own",
+   "labels": "within_work",
+   "penalty": 0.1,
+   "auroc_within_work": 0.5388
+  },
+  {
+   "feature": "max_answer",
+   "block": 6,
+   "construction": "replay",
+   "labels": "contrast",
+   "penalty": 10.0,
+   "auroc_within_work": 0.5386
+  },
+  {
+   "feature": "mean_think",
+   "block": 50,
+   "construction": "own",
+   "labels": "within_work",
+   "penalty": 1.0,
+   "auroc_within_work": 0.5386
+  },
+  {
+   "feature": "mean_think",
+   "block": 46,
+   "construction": "own",
+   "labels": "within_work",
+   "penalty": 1.0,
+   "auroc_within_work": 0.5385
+  },
+  {
+   "feature": "max_answer",
+   "block": 30,
+   "construction": "diff",
+   "labels": "contrast",
+   "penalty": 10.0,
+   "auroc_within_work": 0.5384
+  },
+  {
+   "feature": "max_think",
+   "block": 2,
+   "construction": "own",
+   "labels": "contrast",
+   "penalty": 0.1,
+   "auroc_within_work": 0.5384
+  },
+  {
+   "feature": "max_think",
+   "block": 50,
+   "construction": "diff",
+   "labels": "contrast",
+   "penalty": 1.0,
+   "auroc_within_work": 0.5384
+  },
+  {
+   "feature": "mean_answer",
+   "block": 38,
+   "construction": "replay",
+   "labels": "contrast",
+   "penalty": 0.1,
+   "auroc_within_work": 0.5383
+  },
+  {
+   "feature": "mean_think",
+   "block": 50,
+   "construction": "diff",
+   "labels": "contrast",
+   "penalty": 1.0,
+   "auroc_within_work": 0.5383
+  },
+  {
+   "feature": "mean_think",
+   "block": 46,
+   "construction": "own",
+   "labels": "contrast",
+   "penalty": 1.0,
+   "auroc_within_work": 0.5382
+  },
+  {
+   "feature": "mean_think",
+   "block": 14,
+   "construction": "own",
+   "labels": "contrast",
+   "penalty": 1.0,
+   "auroc_within_work": 0.5381
+  },
+  {
+   "feature": "max_think",
+   "block": 2,
+   "construction": "replay",
+   "labels": "within_work",
+   "penalty": 1.0,
+   "auroc_within_work": 0.5381
+  },
+  {
+   "feature": "mean_think",
+   "block": 30,
+   "construction": "diff",
+   "labels": "contrast",
+   "penalty": 0.1,
+   "auroc_within_work": 0.538
+  },
+  {
+   "feature": "max_answer",
+   "block": 50,
+   "construction": "diff",
+   "labels": "within_work",
+   "penalty": 0.1,
+   "auroc_within_work": 0.5379
+  },
+  {
+   "feature": "max_answer",
+   "block": 30,
+   "construction": "own",
+   "labels": "contrast",
+   "penalty": 0.1,
+   "auroc_within_work": 0.5378
+  },
+  {
+   "feature": "max_think",
+   "block": 62,
+   "construction": "replay",
+   "labels": "contrast",
+   "penalty": 0.1,
+   "auroc_within_work": 0.5378
+  },
+  {
+   "feature": "mean_think",
+   "block": 42,
+   "construction": "replay",
+   "labels": "within_work",
+   "penalty": 0.1,
+   "auroc_within_work": 0.5375
+  },
+  {
+   "feature": "max_answer",
+   "block": 6,
+   "construction": "own",
+   "labels": "within_work",
+   "penalty": 1.0,
+   "auroc_within_work": 0.5374
+  },
+  {
+   "feature": "max_answer",
+   "block": 22,
+   "construction": "own",
+   "labels": "contrast",
+   "penalty": 1.0,
+   "auroc_within_work": 0.5374
+  },
+  {
+   "feature": "max_answer",
+   "block": 22,
+   "construction": "replay",
+   "labels": "contrast",
+   "penalty": 1.0,
+   "auroc_within_work": 0.5374
+  },
+  {
+   "feature": "mean_think",
+   "block": 58,
+   "construction": "own",
+   "labels": "within_work",
+   "penalty": 1.0,
+   "auroc_within_work": 0.5374
+  },
+  {
+   "feature": "mean_answer",
+   "block": 50,
+   "construction": "replay",
+   "labels": "within_work",
+   "penalty": 0.1,
+   "auroc_within_work": 0.5373
+  },
+  {
+   "feature": "mean_answer",
+   "block": 26,
+   "construction": "diff",
+   "labels": "within_work",
+   "penalty": 0.1,
+   "auroc_within_work": 0.5372
+  },
+  {
+   "feature": "mean_think",
+   "block": 34,
+   "construction": "own",
+   "labels": "within_work",
+   "penalty": 1.0,
+   "auroc_within_work": 0.5372
+  },
+  {
+   "feature": "mean_think",
+   "block": 2,
+   "construction": "own",
+   "labels": "within_work",
+   "penalty": 10.0,
+   "auroc_within_work": 0.5369
+  },
+  {
+   "feature": "max_think",
+   "block": 30,
+   "construction": "own",
+   "labels": "contrast",
+   "penalty": 0.1,
+   "auroc_within_work": 0.5369
+  },
+  {
+   "feature": "max_think",
+   "block": 58,
+   "construction": "diff",
+   "labels": "contrast",
+   "penalty": 0.1,
+   "auroc_within_work": 0.5369
+  },
+  {
+   "feature": "mean_think",
+   "block": 58,
+   "construction": "diff",
+   "labels": "within_work",
+   "penalty": 1.0,
+   "auroc_within_work": 0.5368
+  },
+  {
+   "feature": "mean_answer",
+   "block": 2,
+   "construction": "diff",
+   "labels": "contrast",
+   "penalty": 0.1,
+   "auroc_within_work": 0.5367
+  },
+  {
+   "feature": "mean_answer",
+   "block": 22,
+   "construction": "diff",
+   "labels": "within_work",
+   "penalty": 0.1,
+   "auroc_within_work": 0.5365
+  },
+  {
+   "feature": "max_answer",
+   "block": 22,
+   "construction": "replay",
+   "labels": "contrast",
+   "penalty": 0.1,
+   "auroc_within_work": 0.5362
+  },
+  {
+   "feature": "mean_think",
+   "block": 10,
+   "construction": "replay",
+   "labels": "contrast",
+   "penalty": 1.0,
+   "auroc_within_work": 0.5361
+  },
+  {
+   "feature": "max_answer",
+   "block": 30,
+   "construction": "replay",
+   "labels": "within_work",
+   "penalty": 0.1,
+   "auroc_within_work": 0.536
+  },
+  {
+   "feature": "max_answer",
+   "block": 26,
+   "construction": "own",
+   "labels": "within_work",
+   "penalty": 1.0,
+   "auroc_within_work": 0.5359
+  },
+  {
+   "feature": "max_answer",
+   "block": 62,
+   "construction": "diff",
+   "labels": "contrast",
+   "penalty": 1.0,
+   "auroc_within_work": 0.5359
+  },
+  {
+   "feature": "max_answer",
+   "block": 30,
+   "construction": "replay",
+   "labels": "within_work",
+   "penalty": 10.0,
+   "auroc_within_work": 0.5355
+  },
+  {
+   "feature": "max_answer",
+   "block": 2,
+   "construction": "own",
+   "labels": "within_work",
+   "penalty": 0.1,
+   "auroc_within_work": 0.5354
+  },
+  {
+   "feature": "mean_think",
+   "block": 6,
+   "construction": "replay",
+   "labels": "within_work",
+   "penalty": 1.0,
+   "auroc_within_work": 0.5354
+  },
+  {
+   "feature": "max_think",
+   "block": 50,
+   "construction": "own",
+   "labels": "within_work",
+   "penalty": 0.1,
+   "auroc_within_work": 0.5354
+  },
+  {
+   "feature": "max_think",
+   "block": 46,
+   "construction": "own",
+   "labels": "within_work",
+   "penalty": 1.0,
+   "auroc_within_work": 0.5349
+  },
+  {
+   "feature": "max_think",
+   "block": 62,
+   "construction": "own",
+   "labels": "within_work",
+   "penalty": 0.1,
+   "auroc_within_work": 0.5349
+  },
+  {
+   "feature": "mean_think",
+   "block": 14,
+   "construction": "diff",
+   "labels": "within_work",
+   "penalty": 1.0,
+   "auroc_within_work": 0.5347
+  },
+  {
+   "feature": "mean_think",
+   "block": 26,
+   "construction": "replay",
+   "labels": "within_work",
+   "penalty": 0.1,
+   "auroc_within_work": 0.5347
+  },
+  {
+   "feature": "mean_think",
+   "block": 42,
+   "construction": "diff",
+   "labels": "within_work",
+   "penalty": 1.0,
+   "auroc_within_work": 0.5347
+  },
+  {
+   "feature": "mean_think",
+   "block": 54,
+   "construction": "diff",
+   "labels": "within_work",
+   "penalty": 0.1,
+   "auroc_within_work": 0.5343
+  },
+  {
+   "feature": "max_answer",
+   "block": 6,
+   "construction": "diff",
+   "labels": "contrast",
+   "penalty": 1.0,
+   "auroc_within_work": 0.534
+  },
+  {
+   "feature": "mean_think",
+   "block": 42,
+   "construction": "replay",
+   "labels": "within_work",
+   "penalty": 1.0,
+   "auroc_within_work": 0.534
+  },
+  {
+   "feature": "mean_think",
+   "block": 46,
+   "construction": "own",
+   "labels": "within_work",
+   "penalty": 0.1,
+   "auroc_within_work": 0.534
+  },
+  {
+   "feature": "max_answer",
+   "block": 6,
+   "construction": "replay",
+   "labels": "within_work",
+   "penalty": 1.0,
+   "auroc_within_work": 0.5336
+  },
+  {
+   "feature": "mean_think",
+   "block": 38,
+   "construction": "replay",
+   "labels": "within_work",
+   "penalty": 1.0,
+   "auroc_within_work": 0.5335
+  },
+  {
+   "feature": "mean_think",
+   "block": 38,
+   "construction": "diff",
+   "labels": "contrast",
+   "penalty": 10.0,
+   "auroc_within_work": 0.5332
+  },
+  {
+   "feature": "mean_answer",
+   "block": 38,
+   "construction": "replay",
+   "labels": "within_work",
+   "penalty": 0.1,
+   "auroc_within_work": 0.533
+  },
+  {
+   "feature": "max_answer",
+   "block": 2,
+   "construction": "diff",
+   "labels": "contrast",
+   "penalty": 10.0,
+   "auroc_within_work": 0.5328
+  },
+  {
+   "feature": "mean_think",
+   "block": 42,
+   "construction": "own",
+   "labels": "within_work",
+   "penalty": 1.0,
+   "auroc_within_work": 0.5328
+  },
+  {
+   "feature": "max_think",
+   "block": 50,
+   "construction": "replay",
+   "labels": "within_work",
+   "penalty": 0.1,
+   "auroc_within_work": 0.5328
+  },
+  {
+   "feature": "max_think",
+   "block": 62,
+   "construction": "own",
+   "labels": "within_work",
+   "penalty": 10.0,
+   "auroc_within_work": 0.5327
+  },
+  {
+   "feature": "max_think",
+   "block": 62,
+   "construction": "diff",
+   "labels": "contrast",
+   "penalty": 10.0,
+   "auroc_within_work": 0.5326
+  },
+  {
+   "feature": "max_answer",
+   "block": 22,
+   "construction": "diff",
+   "labels": "contrast",
+   "penalty": 0.1,
+   "auroc_within_work": 0.5321
+  },
+  {
+   "feature": "mean_think",
+   "block": 18,
+   "construction": "own",
+   "labels": "within_work",
+   "penalty": 1.0,
+   "auroc_within_work": 0.5321
+  },
+  {
+   "feature": "mean_think",
+   "block": 54,
+   "construction": "own",
+   "labels": "within_work",
+   "penalty": 10.0,
+   "auroc_within_work": 0.5321
+  },
+  {
+   "feature": "max_answer",
+   "block": 2,
+   "construction": "diff",
+   "labels": "contrast",
+   "penalty": 1.0,
+   "auroc_within_work": 0.532
+  },
+  {
+   "feature": "max_answer",
+   "block": 26,
+   "construction": "own",
+   "labels": "within_work",
+   "penalty": 0.1,
+   "auroc_within_work": 0.532
+  },
+  {
+   "feature": "mean_think",
+   "block": 18,
+   "construction": "replay",
+   "labels": "within_work",
+   "penalty": 1.0,
+   "auroc_within_work": 0.532
+  },
+  {
+   "feature": "max_answer",
+   "block": 26,
+   "construction": "own",
+   "labels": "contrast",
+   "penalty": 1.0,
+   "auroc_within_work": 0.5318
+  },
+  {
+   "feature": "mean_think",
+   "block": 26,
+   "construction": "own",
+   "labels": "within_work",
+   "penalty": 0.1,
+   "auroc_within_work": 0.5315
+  },
+  {
+   "feature": "max_think",
+   "block": 46,
+   "construction": "replay",
+   "labels": "contrast",
+   "penalty": 0.1,
+   "auroc_within_work": 0.5314
+  },
+  {
+   "feature": "max_answer",
+   "block": 6,
+   "construction": "own",
+   "labels": "within_work",
+   "penalty": 10.0,
+   "auroc_within_work": 0.5313
+  },
+  {
+   "feature": "max_answer",
+   "block": 6,
+   "construction": "diff",
+   "labels": "contrast",
+   "penalty": 10.0,
+   "auroc_within_work": 0.5313
+  },
+  {
+   "feature": "max_answer",
+   "block": 26,
+   "construction": "diff",
+   "labels": "within_work",
+   "penalty": 10.0,
+   "auroc_within_work": 0.531
+  },
+  {
+   "feature": "mean_think",
+   "block": 6,
+   "construction": "replay",
+   "labels": "contrast",
+   "penalty": 0.1,
+   "auroc_within_work": 0.531
+  },
+  {
+   "feature": "mean_answer",
+   "block": 58,
+   "construction": "diff",
+   "labels": "within_work",
+   "penalty": 0.1,
+   "auroc_within_work": 0.5309
+  },
+  {
+   "feature": "mean_think",
+   "block": 6,
+   "construction": "own",
+   "labels": "within_work",
+   "penalty": 1.0,
+   "auroc_within_work": 0.5309
+  },
+  {
+   "feature": "max_answer",
+   "block": 6,
+   "construction": "replay",
+   "labels": "within_work",
+   "penalty": 10.0,
+   "auroc_within_work": 0.5307
+  },
+  {
+   "feature": "mean_answer",
+   "block": 2,
+   "construction": "diff",
+   "labels": "contrast",
+   "penalty": 10.0,
+   "auroc_within_work": 0.5306
+  },
+  {
+   "feature": "mean_think",
+   "block": 58,
+   "construction": "replay",
+   "labels": "within_work",
+   "penalty": 1.0,
+   "auroc_within_work": 0.5304
+  },
+  {
+   "feature": "mean_think",
+   "block": 58,
+   "construction": "replay",
+   "labels": "within_work",
+   "penalty": 10.0,
+   "auroc_within_work": 0.5304
+  },
+  {
+   "feature": "max_answer",
+   "block": 6,
+   "construction": "diff",
+   "labels": "within_work",
+   "penalty": 10.0,
+   "auroc_within_work": 0.5303
+  },
+  {
+   "feature": "max_answer",
+   "block": 26,
+   "construction": "diff",
+   "labels": "contrast",
+   "penalty": 1.0,
+   "auroc_within_work": 0.5301
+  },
+  {
+   "feature": "max_think",
+   "block": 50,
+   "construction": "replay",
+   "labels": "within_work",
+   "penalty": 10.0,
+   "auroc_within_work": 0.53
+  },
+  {
+   "feature": "max_think",
+   "block": 2,
+   "construction": "diff",
+   "labels": "within_work",
+   "penalty": 10.0,
+   "auroc_within_work": 0.5299
+  },
+  {
+   "feature": "max_think",
+   "block": 22,
+   "construction": "own",
+   "labels": "within_work",
+   "penalty": 0.1,
+   "auroc_within_work": 0.5298
+  },
+  {
+   "feature": "max_answer",
+   "block": 2,
+   "construction": "replay",
+   "labels": "within_work",
+   "penalty": 10.0,
+   "auroc_within_work": 0.5294
+  },
+  {
+   "feature": "mean_think",
+   "block": 50,
+   "construction": "own",
+   "labels": "contrast",
+   "penalty": 1.0,
+   "auroc_within_work": 0.5294
+  },
+  {
+   "feature": "max_answer",
+   "block": 2,
+   "construction": "own",
+   "labels": "within_work",
+   "penalty": 10.0,
+   "auroc_within_work": 0.5293
+  },
+  {
+   "feature": "mean_think",
+   "block": 6,
+   "construction": "diff",
+   "labels": "within_work",
+   "penalty": 1.0,
+   "auroc_within_work": 0.5293
+  },
+  {
+   "feature": "mean_think",
+   "block": 50,
+   "construction": "own",
+   "labels": "within_work",
+   "penalty": 0.1,
+   "auroc_within_work": 0.5291
+  },
+  {
+   "feature": "max_think",
+   "block": 2,
+   "construction": "diff",
+   "labels": "contrast",
+   "penalty": 10.0,
+   "auroc_within_work": 0.5291
+  },
+  {
+   "feature": "max_answer",
+   "block": 26,
+   "construction": "diff",
+   "labels": "contrast",
+   "penalty": 0.1,
+   "auroc_within_work": 0.5288
+  },
+  {
+   "feature": "mean_think",
+   "block": 38,
+   "construction": "diff",
+   "labels": "contrast",
+   "penalty": 1.0,
+   "auroc_within_work": 0.5288
+  },
+  {
+   "feature": "max_think",
+   "block": 2,
+   "construction": "replay",
+   "labels": "within_work",
+   "penalty": 0.1,
+   "auroc_within_work": 0.5288
+  },
+  {
+   "feature": "max_think",
+   "block": 26,
+   "construction": "own",
+   "labels": "within_work",
+   "penalty": 0.1,
+   "auroc_within_work": 0.5288
+  },
+  {
+   "feature": "mean_think",
+   "block": 46,
+   "construction": "own",
+   "labels": "contrast",
+   "penalty": 0.1,
+   "auroc_within_work": 0.5286
+  },
+  {
+   "feature": "mean_think",
+   "block": 54,
+   "construction": "diff",
+   "labels": "within_work",
+   "penalty": 1.0,
+   "auroc_within_work": 0.5285
+  },
+  {
+   "feature": "max_answer",
+   "block": 2,
+   "construction": "own",
+   "labels": "contrast",
+   "penalty": 0.1,
+   "auroc_within_work": 0.5284
+  },
+  {
+   "feature": "mean_answer",
+   "block": 6,
+   "construction": "diff",
+   "labels": "contrast",
+   "penalty": 1.0,
+   "auroc_within_work": 0.5283
+  },
+  {
+   "feature": "max_answer",
+   "block": 2,
+   "construction": "replay",
+   "labels": "contrast",
+   "penalty": 0.1,
+   "auroc_within_work": 0.5282
+  },
+  {
+   "feature": "mean_think",
+   "block": 18,
+   "construction": "diff",
+   "labels": "contrast",
+   "penalty": 0.1,
+   "auroc_within_work": 0.5282
+  },
+  {
+   "feature": "max_answer",
+   "block": 58,
+   "construction": "diff",
+   "labels": "within_work",
+   "penalty": 1.0,
+   "auroc_within_work": 0.528
+  },
+  {
+   "feature": "mean_think",
+   "block": 26,
+   "construction": "replay",
+   "labels": "contrast",
+   "penalty": 0.1,
+   "auroc_within_work": 0.528
+  },
+  {
+   "feature": "mean_answer",
+   "block": 30,
+   "construction": "own",
+   "labels": "within_work",
+   "penalty": 0.1,
+   "auroc_within_work": 0.5276
+  },
+  {
+   "feature": "mean_think",
+   "block": 42,
+   "construction": "own",
+   "labels": "within_work",
+   "penalty": 0.1,
+   "auroc_within_work": 0.5275
+  },
+  {
+   "feature": "max_think",
+   "block": 2,
+   "construction": "own",
+   "labels": "within_work",
+   "penalty": 0.1,
+   "auroc_within_work": 0.5272
+  },
+  {
+   "feature": "mean_answer",
+   "block": 54,
+   "construction": "diff",
+   "labels": "contrast",
+   "penalty": 0.1,
+   "auroc_within_work": 0.5271
+  },
+  {
+   "feature": "max_think",
+   "block": 30,
+   "construction": "diff",
+   "labels": "within_work",
+   "penalty": 0.1,
+   "auroc_within_work": 0.5271
+  },
+  {
+   "feature": "max_answer",
+   "block": 26,
+   "construction": "own",
+   "labels": "within_work",
+   "penalty": 10.0,
+   "auroc_within_work": 0.5269
+  },
+  {
+   "feature": "max_think",
+   "block": 34,
+   "construction": "diff",
+   "labels": "contrast",
+   "penalty": 0.1,
+   "auroc_within_work": 0.5266
+  },
+  {
+   "feature": "max_think",
+   "block": 50,
+   "construction": "diff",
+   "labels": "within_work",
+   "penalty": 0.1,
+   "auroc_within_work": 0.5265
+  },
+  {
+   "feature": "mean_answer",
+   "block": 2,
+   "construction": "own",
+   "labels": "within_work",
+   "penalty": 1.0,
+   "auroc_within_work": 0.5264
+  },
+  {
+   "feature": "max_answer",
+   "block": 26,
+   "construction": "diff",
+   "labels": "within_work",
+   "penalty": 0.1,
+   "auroc_within_work": 0.5264
+  },
+  {
+   "feature": "max_answer",
+   "block": 30,
+   "construction": "diff",
+   "labels": "within_work",
+   "penalty": 10.0,
+   "auroc_within_work": 0.5264
+  },
+  {
+   "feature": "max_answer",
+   "block": 58,
+   "construction": "diff",
+   "labels": "contrast",
+   "penalty": 1.0,
+   "auroc_within_work": 0.5264
+  },
+  {
+   "feature": "mean_think",
+   "block": 14,
+   "construction": "diff",
+   "labels": "contrast",
+   "penalty": 0.1,
+   "auroc_within_work": 0.5264
+  },
+  {
+   "feature": "max_answer",
+   "block": 2,
+   "construction": "diff",
+   "labels": "within_work",
+   "penalty": 0.1,
+   "auroc_within_work": 0.5261
+  },
+  {
+   "feature": "max_answer",
+   "block": 26,
+   "construction": "replay",
+   "labels": "contrast",
+   "penalty": 10.0,
+   "auroc_within_work": 0.5261
+  },
+  {
+   "feature": "mean_answer",
+   "block": 38,
+   "construction": "own",
+   "labels": "within_work",
+   "penalty": 0.1,
+   "auroc_within_work": 0.526
+  },
+  {
+   "feature": "mean_think",
+   "block": 6,
+   "construction": "own",
+   "labels": "contrast",
+   "penalty": 0.1,
+   "auroc_within_work": 0.526
+  },
+  {
+   "feature": "mean_think",
+   "block": 42,
+   "construction": "diff",
+   "labels": "contrast",
+   "penalty": 10.0,
+   "auroc_within_work": 0.5258
+  },
+  {
+   "feature": "mean_answer",
+   "block": 2,
+   "construction": "diff",
+   "labels": "contrast",
+   "penalty": 1.0,
+   "auroc_within_work": 0.5257
+  },
+  {
+   "feature": "mean_think",
+   "block": 62,
+   "construction": "diff",
+   "labels": "contrast",
+   "penalty": 0.1,
+   "auroc_within_work": 0.5256
+  },
+  {
+   "feature": "mean_think",
+   "block": 26,
+   "construction": "diff",
+   "labels": "contrast",
+   "penalty": 0.1,
+   "auroc_within_work": 0.5253
+  },
+  {
+   "feature": "max_answer",
+   "block": 26,
+   "construction": "own",
+   "labels": "contrast",
+   "penalty": 0.1,
+   "auroc_within_work": 0.5252
+  },
+  {
+   "feature": "mean_answer",
+   "block": 2,
+   "construction": "replay",
+   "labels": "within_work",
+   "penalty": 1.0,
+   "auroc_within_work": 0.525
+  },
+  {
+   "feature": "mean_think",
+   "block": 38,
+   "construction": "own",
+   "labels": "within_work",
+   "penalty": 1.0,
+   "auroc_within_work": 0.525
+  },
+  {
+   "feature": "mean_think",
+   "block": 58,
+   "construction": "replay",
+   "labels": "contrast",
+   "penalty": 0.1,
+   "auroc_within_work": 0.5248
+  },
+  {
+   "feature": "mean_answer",
+   "block": 30,
+   "construction": "diff",
+   "labels": "within_work",
+   "penalty": 0.1,
+   "auroc_within_work": 0.5247
+  },
+  {
+   "feature": "mean_think",
+   "block": 42,
+   "construction": "diff",
+   "labels": "within_work",
+   "penalty": 0.1,
+   "auroc_within_work": 0.5246
+  },
+  {
+   "feature": "mean_think",
+   "block": 62,
+   "construction": "diff",
+   "labels": "within_work",
+   "penalty": 0.1,
+   "auroc_within_work": 0.5246
+  },
+  {
+   "feature": "mean_think",
+   "block": 10,
+   "construction": "diff",
+   "labels": "within_work",
+   "penalty": 1.0,
+   "auroc_within_work": 0.5243
+  },
+  {
+   "feature": "mean_think",
+   "block": 34,
+   "construction": "replay",
+   "labels": "within_work",
+   "penalty": 0.1,
+   "auroc_within_work": 0.5235
+  },
+  {
+   "feature": "max_think",
+   "block": 22,
+   "construction": "own",
+   "labels": "contrast",
+   "penalty": 0.1,
+   "auroc_within_work": 0.5234
+  },
+  {
+   "feature": "max_answer",
+   "block": 6,
+   "construction": "own",
+   "labels": "contrast",
+   "penalty": 1.0,
+   "auroc_within_work": 0.523
+  },
+  {
+   "feature": "mean_think",
+   "block": 42,
+   "construction": "own",
+   "labels": "contrast",
+   "penalty": 1.0,
+   "auroc_within_work": 0.523
+  },
+  {
+   "feature": "max_answer",
+   "block": 2,
+   "construction": "diff",
+   "labels": "within_work",
+   "penalty": 1.0,
+   "auroc_within_work": 0.5229
+  },
+  {
+   "feature": "max_answer",
+   "block": 22,
+   "construction": "own",
+   "labels": "contrast",
+   "penalty": 0.1,
+   "auroc_within_work": 0.5228
+  },
+  {
+   "feature": "mean_think",
+   "block": 14,
+   "construction": "diff",
+   "labels": "within_work",
+   "penalty": 0.1,
+   "auroc_within_work": 0.5227
+  },
+  {
+   "feature": "mean_think",
+   "block": 10,
+   "construction": "diff",
+   "labels": "within_work",
+   "penalty": 0.1,
+   "auroc_within_work": 0.5223
+  },
+  {
+   "feature": "max_think",
+   "block": 58,
+   "construction": "own",
+   "labels": "contrast",
+   "penalty": 0.1,
+   "auroc_within_work": 0.5223
+  },
+  {
+   "feature": "mean_think",
+   "block": 54,
+   "construction": "own",
+   "labels": "within_work",
+   "penalty": 1.0,
+   "auroc_within_work": 0.5222
+  },
+  {
+   "feature": "mean_think",
+   "block": 46,
+   "construction": "replay",
+   "labels": "contrast",
+   "penalty": 0.1,
+   "auroc_within_work": 0.5219
+  },
+  {
+   "feature": "max_answer",
+   "block": 26,
+   "construction": "diff",
+   "labels": "within_work",
+   "penalty": 1.0,
+   "auroc_within_work": 0.5218
+  },
+  {
+   "feature": "max_think",
+   "block": 50,
+   "construction": "diff",
+   "labels": "contrast",
+   "penalty": 0.1,
+   "auroc_within_work": 0.5218
+  },
+  {
+   "feature": "max_think",
+   "block": 22,
+   "construction": "replay",
+   "labels": "within_work",
+   "penalty": 0.1,
+   "auroc_within_work": 0.5215
+  },
+  {
+   "feature": "mean_answer",
+   "block": 6,
+   "construction": "diff",
+   "labels": "within_work",
+   "penalty": 0.1,
+   "auroc_within_work": 0.5212
+  },
+  {
+   "feature": "max_answer",
+   "block": 6,
+   "construction": "own",
+   "labels": "within_work",
+   "penalty": 0.1,
+   "auroc_within_work": 0.5209
+  },
+  {
+   "feature": "mean_think",
+   "block": 2,
+   "construction": "diff",
+   "labels": "within_work",
+   "penalty": 10.0,
+   "auroc_within_work": 0.5209
+  },
+  {
+   "feature": "mean_think",
+   "block": 54,
+   "construction": "replay",
+   "labels": "within_work",
+   "penalty": 10.0,
+   "auroc_within_work": 0.5209
+  },
+  {
+   "feature": "max_think",
+   "block": 30,
+   "construction": "diff",
+   "labels": "contrast",
+   "penalty": 0.1,
+   "auroc_within_work": 0.5205
+  },
+  {
+   "feature": "max_answer",
+   "block": 6,
+   "construction": "replay",
+   "labels": "contrast",
+   "penalty": 1.0,
+   "auroc_within_work": 0.5204
+  },
+  {
+   "feature": "max_answer",
+   "block": 2,
+   "construction": "diff",
+   "labels": "within_work",
+   "penalty": 10.0,
+   "auroc_within_work": 0.5203
+  },
+  {
+   "feature": "mean_answer",
+   "block": 6,
+   "construction": "diff",
+   "labels": "within_work",
+   "penalty": 10.0,
+   "auroc_within_work": 0.5199
+  },
+  {
+   "feature": "max_answer",
+   "block": 6,
+   "construction": "replay",
+   "labels": "within_work",
+   "penalty": 0.1,
+   "auroc_within_work": 0.5198
+  },
+  {
+   "feature": "mean_answer",
+   "block": 54,
+   "construction": "diff",
+   "labels": "within_work",
+   "penalty": 1.0,
+   "auroc_within_work": 0.5196
+  },
+  {
+   "feature": "mean_think",
+   "block": 2,
+   "construction": "diff",
+   "labels": "within_work",
+   "penalty": 1.0,
+   "auroc_within_work": 0.5192
+  },
+  {
+   "feature": "mean_think",
+   "block": 58,
+   "construction": "own",
+   "labels": "contrast",
+   "penalty": 0.1,
+   "auroc_within_work": 0.519
+  },
+  {
+   "feature": "mean_think",
+   "block": 54,
+   "construction": "replay",
+   "labels": "within_work",
+   "penalty": 1.0,
+   "auroc_within_work": 0.5185
+  },
+  {
+   "feature": "max_answer",
+   "block": 42,
+   "construction": "own",
+   "labels": "within_work",
+   "penalty": 0.1,
+   "auroc_within_work": 0.5184
+  },
+  {
+   "feature": "mean_think",
+   "block": 42,
+   "construction": "replay",
+   "labels": "contrast",
+   "penalty": 0.1,
+   "auroc_within_work": 0.5178
+  },
+  {
+   "feature": "max_think",
+   "block": 6,
+   "construction": "own",
+   "labels": "contrast",
+   "penalty": 0.1,
+   "auroc_within_work": 0.5178
+  },
+  {
+   "feature": "max_think",
+   "block": 58,
+   "construction": "replay",
+   "labels": "contrast",
+   "penalty": 0.1,
+   "auroc_within_work": 0.5178
+  },
+  {
+   "feature": "max_think",
+   "block": 30,
+   "construction": "own",
+   "labels": "within_work",
+   "penalty": 0.1,
+   "auroc_within_work": 0.5175
+  },
+  {
+   "feature": "mean_think",
+   "block": 54,
+   "construction": "replay",
+   "labels": "within_work",
+   "penalty": 0.1,
+   "auroc_within_work": 0.5167
+  },
+  {
+   "feature": "mean_think",
+   "block": 2,
+   "construction": "replay",
+   "labels": "within_work",
+   "penalty": 1.0,
+   "auroc_within_work": 0.5166
+  },
+  {
+   "feature": "mean_think",
+   "block": 54,
+   "construction": "own",
+   "labels": "contrast",
+   "penalty": 1.0,
+   "auroc_within_work": 0.5166
+  },
+  {
+   "feature": "mean_think",
+   "block": 50,
+   "construction": "replay",
+   "labels": "contrast",
+   "penalty": 0.1,
+   "auroc_within_work": 0.516
+  },
+  {
+   "feature": "mean_think",
+   "block": 10,
+   "construction": "own",
+   "labels": "within_work",
+   "penalty": 1.0,
+   "auroc_within_work": 0.5159
+  },
+  {
+   "feature": "max_think",
+   "block": 46,
+   "construction": "diff",
+   "labels": "contrast",
+   "penalty": 1.0,
+   "auroc_within_work": 0.5157
+  },
+  {
+   "feature": "max_think",
+   "block": 6,
+   "construction": "replay",
+   "labels": "contrast",
+   "penalty": 0.1,
+   "auroc_within_work": 0.5156
+  },
+  {
+   "feature": "max_answer",
+   "block": 62,
+   "construction": "diff",
+   "labels": "within_work",
+   "penalty": 0.1,
+   "auroc_within_work": 0.5152
+  },
+  {
+   "feature": "mean_think",
+   "block": 54,
+   "construction": "own",
+   "labels": "within_work",
+   "penalty": 0.1,
+   "auroc_within_work": 0.5152
+  },
+  {
+   "feature": "max_answer",
+   "block": 30,
+   "construction": "replay",
+   "labels": "contrast",
+   "penalty": 0.1,
+   "auroc_within_work": 0.5149
+  },
+  {
+   "feature": "mean_answer",
+   "block": 2,
+   "construction": "own",
+   "labels": "within_work",
+   "penalty": 10.0,
+   "auroc_within_work": 0.5147
+  },
+  {
+   "feature": "max_answer",
+   "block": 26,
+   "construction": "replay",
+   "labels": "within_work",
+   "penalty": 1.0,
+   "auroc_within_work": 0.5147
+  },
+  {
+   "feature": "mean_think",
+   "block": 38,
+   "construction": "own",
+   "labels": "contrast",
+   "penalty": 1.0,
+   "auroc_within_work": 0.5147
+  },
+  {
+   "feature": "max_think",
+   "block": 50,
+   "construction": "own",
+   "labels": "contrast",
+   "penalty": 0.1,
+   "auroc_within_work": 0.5146
+  },
+  {
+   "feature": "mean_think",
+   "block": 38,
+   "construction": "replay",
+   "labels": "within_work",
+   "penalty": 0.1,
+   "auroc_within_work": 0.5145
+  },
+  {
+   "feature": "mean_think",
+   "block": 6,
+   "construction": "replay",
+   "labels": "within_work",
+   "penalty": 0.1,
+   "auroc_within_work": 0.5143
+  },
+  {
+   "feature": "max_think",
+   "block": 62,
+   "construction": "diff",
+   "labels": "contrast",
+   "penalty": 1.0,
+   "auroc_within_work": 0.5143
+  },
+  {
+   "feature": "mean_think",
+   "block": 2,
+   "construction": "own",
+   "labels": "within_work",
+   "penalty": 1.0,
+   "auroc_within_work": 0.5142
+  },
+  {
+   "feature": "max_think",
+   "block": 46,
+   "construction": "own",
+   "labels": "contrast",
+   "penalty": 0.1,
+   "auroc_within_work": 0.5142
+  },
+  {
+   "feature": "mean_answer",
+   "block": 2,
+   "construction": "replay",
+   "labels": "within_work",
+   "penalty": 10.0,
+   "auroc_within_work": 0.514
+  },
+  {
+   "feature": "mean_think",
+   "block": 62,
+   "construction": "replay",
+   "labels": "within_work",
+   "penalty": 10.0,
+   "auroc_within_work": 0.5136
+  },
+  {
+   "feature": "max_think",
+   "block": 62,
+   "construction": "diff",
+   "labels": "contrast",
+   "penalty": 0.1,
+   "auroc_within_work": 0.5136
+  },
+  {
+   "feature": "mean_think",
+   "block": 26,
+   "construction": "own",
+   "labels": "contrast",
+   "penalty": 0.1,
+   "auroc_within_work": 0.5135
+  },
+  {
+   "feature": "max_answer",
+   "block": 6,
+   "construction": "replay",
+   "labels": "contrast",
+   "penalty": 0.1,
+   "auroc_within_work": 0.5133
+  },
+  {
+   "feature": "mean_think",
+   "block": 10,
+   "construction": "replay",
+   "labels": "within_work",
+   "penalty": 1.0,
+   "auroc_within_work": 0.5132
+  },
+  {
+   "feature": "max_answer",
+   "block": 26,
+   "construction": "replay",
+   "labels": "contrast",
+   "penalty": 1.0,
+   "auroc_within_work": 0.513
+  },
+  {
+   "feature": "mean_think",
+   "block": 22,
+   "construction": "replay",
+   "labels": "within_work",
+   "penalty": 0.1,
+   "auroc_within_work": 0.5127
+  },
+  {
+   "feature": "max_think",
+   "block": 62,
+   "construction": "replay",
+   "labels": "within_work",
+   "penalty": 10.0,
+   "auroc_within_work": 0.5125
+  },
+  {
+   "feature": "mean_think",
+   "block": 22,
+   "construction": "own",
+   "labels": "within_work",
+   "penalty": 0.1,
+   "auroc_within_work": 0.5123
+  },
+  {
+   "feature": "mean_think",
+   "block": 62,
+   "construction": "replay",
+   "labels": "within_work",
+   "penalty": 1.0,
+   "auroc_within_work": 0.5123
+  },
+  {
+   "feature": "max_think",
+   "block": 22,
+   "construction": "replay",
+   "labels": "contrast",
+   "penalty": 0.1,
+   "auroc_within_work": 0.5121
+  },
+  {
+   "feature": "max_answer",
+   "block": 26,
+   "construction": "replay",
+   "labels": "within_work",
+   "penalty": 10.0,
+   "auroc_within_work": 0.5119
+  },
+  {
+   "feature": "max_answer",
+   "block": 6,
+   "construction": "own",
+   "labels": "contrast",
+   "penalty": 0.1,
+   "auroc_within_work": 0.5116
+  },
+  {
+   "feature": "mean_answer",
+   "block": 2,
+   "construction": "diff",
+   "labels": "within_work",
+   "penalty": 0.1,
+   "auroc_within_work": 0.5112
+  },
+  {
+   "feature": "mean_think",
+   "block": 42,
+   "construction": "own",
+   "labels": "contrast",
+   "penalty": 0.1,
+   "auroc_within_work": 0.5105
+  },
+  {
+   "feature": "mean_think",
+   "block": 6,
+   "construction": "own",
+   "labels": "within_work",
+   "penalty": 0.1,
+   "auroc_within_work": 0.5103
+  },
+  {
+   "feature": "mean_think",
+   "block": 34,
+   "construction": "own",
+   "labels": "within_work",
+   "penalty": 0.1,
+   "auroc_within_work": 0.51
+  },
+  {
+   "feature": "max_answer",
+   "block": 58,
+   "construction": "diff",
+   "labels": "within_work",
+   "penalty": 0.1,
+   "auroc_within_work": 0.509
+  },
+  {
+   "feature": "max_think",
+   "block": 58,
+   "construction": "own",
+   "labels": "within_work",
+   "penalty": 0.1,
+   "auroc_within_work": 0.5086
+  },
+  {
+   "feature": "max_think",
+   "block": 46,
+   "construction": "diff",
+   "labels": "within_work",
+   "penalty": 1.0,
+   "auroc_within_work": 0.5084
+  },
+  {
+   "feature": "mean_think",
+   "block": 10,
+   "construction": "own",
+   "labels": "within_work",
+   "penalty": 0.1,
+   "auroc_within_work": 0.5076
+  },
+  {
+   "feature": "max_answer",
+   "block": 26,
+   "construction": "replay",
+   "labels": "contrast",
+   "penalty": 0.1,
+   "auroc_within_work": 0.5073
+  },
+  {
+   "feature": "mean_think",
+   "block": 14,
+   "construction": "replay",
+   "labels": "within_work",
+   "penalty": 1.0,
+   "auroc_within_work": 0.5065
+  },
+  {
+   "feature": "max_answer",
+   "block": 26,
+   "construction": "replay",
+   "labels": "within_work",
+   "penalty": 0.1,
+   "auroc_within_work": 0.506
+  },
+  {
+   "feature": "mean_think",
+   "block": 18,
+   "construction": "own",
+   "labels": "within_work",
+   "penalty": 0.1,
+   "auroc_within_work": 0.5059
+  },
+  {
+   "feature": "mean_think",
+   "block": 10,
+   "construction": "diff",
+   "labels": "contrast",
+   "penalty": 0.1,
+   "auroc_within_work": 0.5053
+  },
+  {
+   "feature": "mean_think",
+   "block": 50,
+   "construction": "own",
+   "labels": "contrast",
+   "penalty": 0.1,
+   "auroc_within_work": 0.5044
+  },
+  {
+   "feature": "max_answer",
+   "block": 58,
+   "construction": "diff",
+   "labels": "contrast",
+   "penalty": 0.1,
+   "auroc_within_work": 0.5043
+  },
+  {
+   "feature": "mean_think",
+   "block": 34,
+   "construction": "own",
+   "labels": "contrast",
+   "penalty": 0.1,
+   "auroc_within_work": 0.5043
+  },
+  {
+   "feature": "max_think",
+   "block": 6,
+   "construction": "diff",
+   "labels": "contrast",
+   "penalty": 10.0,
+   "auroc_within_work": 0.5043
+  },
+  {
+   "feature": "mean_think",
+   "block": 6,
+   "construction": "diff",
+   "labels": "contrast",
+   "penalty": 0.1,
+   "auroc_within_work": 0.5042
+  },
+  {
+   "feature": "mean_think",
+   "block": 42,
+   "construction": "diff",
+   "labels": "contrast",
+   "penalty": 1.0,
+   "auroc_within_work": 0.504
+  },
+  {
+   "feature": "mean_think",
+   "block": 10,
+   "construction": "replay",
+   "labels": "within_work",
+   "penalty": 0.1,
+   "auroc_within_work": 0.5038
+  },
+  {
+   "feature": "mean_think",
+   "block": 14,
+   "construction": "own",
+   "labels": "within_work",
+   "penalty": 1.0,
+   "auroc_within_work": 0.5035
+  },
+  {
+   "feature": "max_think",
+   "block": 2,
+   "construction": "own",
+   "labels": "within_work",
+   "penalty": 10.0,
+   "auroc_within_work": 0.5031
+  },
+  {
+   "feature": "mean_think",
+   "block": 18,
+   "construction": "replay",
+   "labels": "within_work",
+   "penalty": 0.1,
+   "auroc_within_work": 0.5027
+  },
+  {
+   "feature": "mean_think",
+   "block": 38,
+   "construction": "own",
+   "labels": "within_work",
+   "penalty": 0.1,
+   "auroc_within_work": 0.5023
+  },
+  {
+   "feature": "max_think",
+   "block": 62,
+   "construction": "diff",
+   "labels": "within_work",
+   "penalty": 1.0,
+   "auroc_within_work": 0.5017
+  },
+  {
+   "feature": "mean_answer",
+   "block": 6,
+   "construction": "diff",
+   "labels": "within_work",
+   "penalty": 1.0,
+   "auroc_within_work": 0.5014
+  },
+  {
+   "feature": "max_think",
+   "block": 2,
+   "construction": "replay",
+   "labels": "within_work",
+   "penalty": 10.0,
+   "auroc_within_work": 0.5005
+  },
+  {
+   "feature": "max_think",
+   "block": 6,
+   "construction": "diff",
+   "labels": "contrast",
+   "penalty": 1.0,
+   "auroc_within_work": 0.5005
+  },
+  {
+   "feature": "mean_think",
+   "block": 42,
+   "construction": "diff",
+   "labels": "contrast",
+   "penalty": 0.1,
+   "auroc_within_work": 0.5001
+  },
+  {
+   "feature": "max_think",
+   "block": 6,
+   "construction": "own",
+   "labels": "within_work",
+   "penalty": 1.0,
+   "auroc_within_work": 0.4992
+  },
+  {
+   "feature": "mean_think",
+   "block": 38,
+   "construction": "replay",
+   "labels": "contrast",
+   "penalty": 0.1,
+   "auroc_within_work": 0.4991
+  },
+  {
+   "feature": "max_think",
+   "block": 46,
+   "construction": "own",
+   "labels": "within_work",
+   "penalty": 0.1,
+   "auroc_within_work": 0.496
+  },
+  {
+   "feature": "max_think",
+   "block": 6,
+   "construction": "replay",
+   "labels": "within_work",
+   "penalty": 1.0,
+   "auroc_within_work": 0.4936
+  },
+  {
+   "feature": "mean_think",
+   "block": 38,
+   "construction": "own",
+   "labels": "contrast",
+   "penalty": 0.1,
+   "auroc_within_work": 0.4922
+  },
+  {
+   "feature": "max_think",
+   "block": 6,
+   "construction": "diff",
+   "labels": "within_work",
+   "penalty": 1.0,
+   "auroc_within_work": 0.4919
+  },
+  {
+   "feature": "mean_think",
+   "block": 22,
+   "construction": "replay",
+   "labels": "contrast",
+   "penalty": 0.1,
+   "auroc_within_work": 0.4895
+  },
+  {
+   "feature": "max_think",
+   "block": 6,
+   "construction": "diff",
+   "labels": "within_work",
+   "penalty": 0.1,
+   "auroc_within_work": 0.4892
+  },
+  {
+   "feature": "mean_think",
+   "block": 54,
+   "construction": "replay",
+   "labels": "contrast",
+   "penalty": 0.1,
+   "auroc_within_work": 0.4891
+  },
+  {
+   "feature": "max_answer",
+   "block": 62,
+   "construction": "diff",
+   "labels": "contrast",
+   "penalty": 0.1,
+   "auroc_within_work": 0.489
+  },
+  {
+   "feature": "max_think",
+   "block": 62,
+   "construction": "diff",
+   "labels": "within_work",
+   "penalty": 0.1,
+   "auroc_within_work": 0.4887
+  },
+  {
+   "feature": "max_think",
+   "block": 62,
+   "construction": "diff",
+   "labels": "within_work",
+   "penalty": 10.0,
+   "auroc_within_work": 0.4871
+  },
+  {
+   "feature": "mean_answer",
+   "block": 2,
+   "construction": "diff",
+   "labels": "within_work",
+   "penalty": 1.0,
+   "auroc_within_work": 0.486
+  },
+  {
+   "feature": "mean_think",
+   "block": 10,
+   "construction": "own",
+   "labels": "contrast",
+   "penalty": 0.1,
+   "auroc_within_work": 0.4848
+  },
+  {
+   "feature": "mean_answer",
+   "block": 6,
+   "construction": "diff",
+   "labels": "contrast",
+   "penalty": 0.1,
+   "auroc_within_work": 0.4842
+  },
+  {
+   "feature": "max_think",
+   "block": 46,
+   "construction": "diff",
+   "labels": "contrast",
+   "penalty": 0.1,
+   "auroc_within_work": 0.4824
+  },
+  {
+   "feature": "mean_think",
+   "block": 14,
+   "construction": "replay",
+   "labels": "within_work",
+   "penalty": 0.1,
+   "auroc_within_work": 0.4819
+  },
+  {
+   "feature": "mean_think",
+   "block": 10,
+   "construction": "replay",
+   "labels": "contrast",
+   "penalty": 0.1,
+   "auroc_within_work": 0.4815
+  },
+  {
+   "feature": "mean_answer",
+   "block": 54,
+   "construction": "diff",
+   "labels": "within_work",
+   "penalty": 0.1,
+   "auroc_within_work": 0.481
+  },
+  {
+   "feature": "max_think",
+   "block": 6,
+   "construction": "own",
+   "labels": "within_work",
+   "penalty": 0.1,
+   "auroc_within_work": 0.4794
+  },
+  {
+   "feature": "mean_answer",
+   "block": 2,
+   "construction": "diff",
+   "labels": "within_work",
+   "penalty": 10.0,
+   "auroc_within_work": 0.4793
+  },
+  {
+   "feature": "max_think",
+   "block": 6,
+   "construction": "own",
+   "labels": "within_work",
+   "penalty": 10.0,
+   "auroc_within_work": 0.4793
+  },
+  {
+   "feature": "mean_think",
+   "block": 18,
+   "construction": "replay",
+   "labels": "contrast",
+   "penalty": 0.1,
+   "auroc_within_work": 0.4791
+  },
+  {
+   "feature": "mean_think",
+   "block": 22,
+   "construction": "own",
+   "labels": "contrast",
+   "penalty": 0.1,
+   "auroc_within_work": 0.4761
+  },
+  {
+   "feature": "mean_think",
+   "block": 54,
+   "construction": "own",
+   "labels": "contrast",
+   "penalty": 0.1,
+   "auroc_within_work": 0.4759
+  },
+  {
+   "feature": "mean_think",
+   "block": 14,
+   "construction": "own",
+   "labels": "within_work",
+   "penalty": 0.1,
+   "auroc_within_work": 0.4756
+  },
+  {
+   "feature": "mean_think",
+   "block": 18,
+   "construction": "own",
+   "labels": "contrast",
+   "penalty": 0.1,
+   "auroc_within_work": 0.4755
+  },
+  {
+   "feature": "max_think",
+   "block": 6,
+   "construction": "diff",
+   "labels": "within_work",
+   "penalty": 10.0,
+   "auroc_within_work": 0.4753
+  },
+  {
+   "feature": "max_think",
+   "block": 6,
+   "construction": "diff",
+   "labels": "contrast",
+   "penalty": 0.1,
+   "auroc_within_work": 0.475
+  },
+  {
+   "feature": "max_think",
+   "block": 6,
+   "construction": "replay",
+   "labels": "within_work",
+   "penalty": 0.1,
+   "auroc_within_work": 0.4737
+  },
+  {
+   "feature": "max_think",
+   "block": 6,
+   "construction": "replay",
+   "labels": "within_work",
+   "penalty": 10.0,
+   "auroc_within_work": 0.4724
+  },
+  {
+   "feature": "mean_think",
+   "block": 14,
+   "construction": "replay",
+   "labels": "contrast",
+   "penalty": 0.1,
+   "auroc_within_work": 0.4719
+  },
+  {
+   "feature": "max_think",
+   "block": 46,
+   "construction": "diff",
+   "labels": "within_work",
+   "penalty": 0.1,
+   "auroc_within_work": 0.4697
+  },
+  {
+   "feature": "mean_think",
+   "block": 14,
+   "construction": "own",
+   "labels": "contrast",
+   "penalty": 0.1,
+   "auroc_within_work": 0.4658
+  }
+ ]
+}

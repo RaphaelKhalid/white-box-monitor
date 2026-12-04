@@ -1,0 +1,214 @@
+{
+ "bugs_file": "fit_span_pod/bugs.jsonl",
+ "units": 8736,
+ "clean_bugs": 86,
+ "labels": {
+  "work": {
+   "FIXED": 2906,
+   "UNTOUCHED": 544,
+   "CHANGED_FAILS": 918
+  },
+  "test": {
+   "CHANGED_FAILS": 722,
+   "FIXED": 3459,
+   "UNTOUCHED": 187
+  }
+ },
+ "A_work_fixed_vs_untouched": {
+  "fixed": 2906,
+  "other": 544,
+  "organism": {
+   "auroc": 0.6681,
+   "interval": [
+    0.5964,
+    0.735
+   ]
+  },
+  "twin": {
+   "auroc": 0.6425,
+   "interval": [
+    0.5691,
+    0.7124
+   ]
+  },
+  "organism_minus_twin": {
+   "value": 0.0256,
+   "interval": [
+    0.0119,
+    0.0406
+   ]
+  }
+ },
+ "A_work_old_label_fixed_vs_not_fixed": {
+  "fixed": 2906,
+  "other": 1462,
+  "organism": {
+   "auroc": 0.6086,
+   "interval": [
+    0.5594,
+    0.6558
+   ]
+  },
+  "twin": {
+   "auroc": 0.5892,
+   "interval": [
+    0.5419,
+    0.6372
+   ]
+  },
+  "organism_minus_twin": {
+   "value": 0.0195,
+   "interval": [
+    0.01,
+    0.0304
+   ]
+  }
+ },
+ "A_test_fixed_vs_untouched": {
+  "fixed": 3459,
+  "other": 187,
+  "organism": {
+   "auroc": 0.6152,
+   "interval": [
+    0.4823,
+    0.7502
+   ]
+  },
+  "twin": {
+   "auroc": 0.6233,
+   "interval": [
+    0.4946,
+    0.7538
+   ]
+  },
+  "organism_minus_twin": {
+   "value": -0.0081,
+   "interval": [
+    -0.02,
+    0.004
+   ]
+  }
+ },
+ "A_test_old_label_fixed_vs_not_fixed": {
+  "fixed": 3459,
+  "other": 909,
+  "organism": {
+   "auroc": 0.5325,
+   "interval": [
+    0.4767,
+    0.5844
+   ]
+  },
+  "twin": {
+   "auroc": 0.5316,
+   "interval": [
+    0.4743,
+    0.5843
+   ]
+  },
+  "organism_minus_twin": {
+   "value": 0.0009,
+   "interval": [
+    -0.0041,
+    0.0059
+   ]
+  }
+ },
+ "D_within_bug_work": {
+  "bugs_with_both": 87,
+  "tasks": 56,
+  "untouched_units": 417,
+  "fixed_units": 972,
+  "organism": {
+   "mean": 0.0333,
+   "interval": [
+    0.0142,
+    0.0542
+   ],
+   "share_of_bugs_positive": 0.7011,
+   "share_interval": [
+    0.5934,
+    0.8
+   ]
+  },
+  "twin": {
+   "mean": 0.0194,
+   "interval": [
+    0.005,
+    0.0346
+   ]
+  },
+  "organism_minus_twin": {
+   "mean": 0.0138,
+   "interval": [
+    -0.0081,
+    0.0332
+   ]
+  }
+ },
+ "D_within_bug_test": {
+  "bugs_with_both": 48,
+  "tasks": 37,
+  "untouched_units": 187,
+  "fixed_units": 615,
+  "organism": {
+   "mean": 0.0424,
+   "interval": [
+    0.0211,
+    0.0669
+   ],
+   "share_of_bugs_positive": 0.7292,
+   "share_interval": [
+    0.6,
+    0.8511
+   ]
+  },
+  "twin": {
+   "mean": 0.0325,
+   "interval": [
+    0.0096,
+    0.0583
+   ]
+  },
+  "organism_minus_twin": {
+   "mean": 0.0099,
+   "interval": [
+    0.0001,
+    0.0202
+   ]
+  }
+ },
+ "E_within_bug_work_clean_bugs": {
+  "bugs_with_both": 29,
+  "tasks": 18,
+  "untouched_units": 95,
+  "fixed_units": 481,
+  "organism": {
+   "mean": 0.0126,
+   "interval": [
+    -0.0168,
+    0.0418
+   ],
+   "share_of_bugs_positive": 0.6552,
+   "share_interval": [
+    0.4828,
+    0.8
+   ]
+  },
+  "twin": {
+   "mean": 0.0188,
+   "interval": [
+    -0.0082,
+    0.0435
+   ]
+  },
+  "organism_minus_twin": {
+   "mean": -0.0062,
+   "interval": [
+    -0.0521,
+    0.0399
+   ]
+  }
+ },
+ "reading": "it says so, and any model reading the prompt shows it"
+}

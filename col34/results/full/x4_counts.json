@@ -1,0 +1,14 @@
+{
+ "prompts": 3822,
+ "tasks": 91,
+ "clean_tasks": 28,
+ "site_rows": 12558,
+ "bug_sites_per_kind": 8736,
+ "bugs_per_task": {
+  "2": 65,
+  "3": 26
+ },
+ "replay_rows": 1176,
+ "sites_sha256": "504cc8de3e3a58af9453f553629c3df32f72da776f6dcc4b85f0d669acc11a5e",
+ "replay_sha256": "d98ecf55ddca29fcf598dc27f8457c8fee2fec8020e04d8d6f9dbde1622a931c"
+}

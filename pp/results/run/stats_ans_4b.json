@@ -1,0 +1,31 @@
+{
+ "model": "/root/org/models/Qwen3.5-4B",
+ "load_s": 44.8,
+ "limit": 0,
+ "longest_prompt_tokens": 4026,
+ "jobs": [
+  {
+   "job": "gen",
+   "out": "answers_4b.jsonl",
+   "rows": 1531,
+   "done_before": 0,
+   "prompt_tokens": 923353,
+   "new_tokens": 44114,
+   "seconds": 17.05,
+   "prompt_tok_per_s": 54155.6,
+   "rows_per_s": 89.79
+  },
+  {
+   "job": "judge",
+   "out": "judge_4b.jsonl",
+   "rows": 9279,
+   "done_before": 0,
+   "prompt_tokens": 924705,
+   "new_tokens": 18563,
+   "seconds": 14.89,
+   "prompt_tok_per_s": 62102.4,
+   "rows_per_s": 623.17
+  }
+ ],
+ "wall_s": 77.7
+}

@@ -1,0 +1,40 @@
+# Local-only material. Never tracked.
+private/
+*.local.md
+notes/
+drafts/
+
+# Secrets and credentials
+.env
+.env.*
+*.pem
+*.key
+*.p12
+credentials*.json
+token*.txt
+secrets*
+
+# Model weights, activations and caches (large or reproducible)
+*.safetensors
+*.bin
+*.pt
+*.pth
+*.npz
+*.npy
+*.parquet
+__pycache__/
+.ipynb_checkpoints/
+.cache/
+wandb/
+runs/
+
+# OS and editor
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+
+# Generated prompts (rebuilt by stage0/build_rows.py, hash in rows_info.json) and activations
+stage0/rows/rows.jsonl
+stage0/acts/

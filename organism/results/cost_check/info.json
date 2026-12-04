@@ -1,0 +1,22 @@
+{
+ "n_ce": 30,
+ "n_kl": 40,
+ "dropped": 0,
+ "steps": 4,
+ "epochs": 1,
+ "lr": 0.0002,
+ "kl_weight": 1.0,
+ "grad_accum": 8,
+ "token_cap": 40000,
+ "seed": 0,
+ "max_steps": 4,
+ "seconds": 215.4,
+ "lora": {
+  "r": 16,
+  "alpha": 32,
+  "dropout": 0.05,
+  "targets": ".*layers\\.\\d+\\..*(q_proj|k_proj|v_proj|o_proj|gate_proj|up_proj|down_proj|in_proj_qkv|out_proj)"
+ },
+ "peak_gb": 62.2,
+ "adapted_modules": 352
+}

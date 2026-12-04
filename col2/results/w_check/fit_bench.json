@@ -1,0 +1,20 @@
+{
+ "n_train": 1021,
+ "d": 5120,
+ "Cs": [
+  0.0001,
+  0.001,
+  0.01,
+  0.1,
+  1.0
+ ],
+ "folds": 5,
+ "s_per_block_all_fits": 2.47,
+ "fits_per_block": 30,
+ "blocks": 64,
+ "versions": 2,
+ "cpu_count": 192,
+ "jobs": 192,
+ "hours_est": 0.0,
+ "note": "real tok_block code at the full shape on synthetic features (the check rows cannot be cross-validated); assumes the blocks run in parallel on min(jobs, cpu_count) cores"
+}

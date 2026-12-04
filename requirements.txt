@@ -1,0 +1,5 @@
+# Laptop side: grading, statistics, audits and second computations (Python 3.12).
+# The GPU environment is pinned in requirements-pod.txt.
+numpy==2.5.2
+scipy==1.18.1
+scikit-learn==1.9.1

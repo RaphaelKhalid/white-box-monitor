@@ -1,0 +1,24 @@
+{
+ "rows_sha256": "0d4c586a79d70324c4fd887eabd20dd813054899fb46eeb34f349fe50c9cd452",
+ "pass1_manifest_sha256": "84e8d86e90db6b5c15d54303e74d60616ed2de5f814b94909712f87034729d48",
+ "train_pool": "tchoice",
+ "versions": [
+  "comments",
+  "stripped"
+ ],
+ "folds": 5,
+ "Cs": [
+  0.0001,
+  0.001,
+  0.01,
+  0.1,
+  1.0
+ ],
+ "blocks": 64,
+ "d": 5120,
+ "source": "ucand",
+ "layout": "probe index p = f * nC + c; f < folds: fit without fold f (scores fold f's rows); f = folds: all training rows",
+ "solver": "sklearn LogisticRegression lbfgs, tol 1e-6, max_iter 5000, standardized mean-pooled features",
+ "seconds": 355.8,
+ "sha256": "11d4395945dc349142a329bc249d0343e4e250907ea9ba48719ef1bf495e3730"
+}
